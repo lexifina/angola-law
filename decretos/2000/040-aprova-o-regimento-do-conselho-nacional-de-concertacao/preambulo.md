@@ -1,0 +1,1 @@
+Considerando a necessidade de tornar o Conselho Nacional de Concertação Social num instrumento mais consentâneo e eficaz de parceria e negociação com os parceiros sociais. Nos termos das disposições combinadas da alínea f) do artigo 112.º e do artigo 113.º, ambos da Lei Constitucional, o Governo decreta o seguinte:
