@@ -1,0 +1,6 @@
+- CAPÍTULO | (antes do art-001)
+- CAPÍTULO H (antes do art-006)
+- parte deles, o Estado pode efeciuar a respectiva expro- (antes do art-010)
+- CAPÍTULO III (antes do art-018)
+- título de licença dominial, contrato de concessão dominial (antes do art-020)
+- CAPÍTULO |V (antes do art-047)
