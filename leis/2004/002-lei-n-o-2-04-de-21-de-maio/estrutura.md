@@ -1,0 +1,4 @@
+- CAPÍTULO] (antes do art-001)
+- CAPÍTULO TF (antes do art-009)
+- CAPÍTULO IT (antes do art-014)
+- CAPÍTULO IV (antes do art-019)
