@@ -1,0 +1,4 @@
+- CAPÍTULO | (antes do art-001)
+- CAPÍTULO Il (antes do art-004)
+- CAPÍTULO [1 (antes do art-010)
+- CAPÍTULO. IV (antes do art-012)
