@@ -1,0 +1,2 @@
+O Presidente da República, Jos& EDUARDO DOS SANTOS. RAM NM
+CONSELHO DE MINISTROS
