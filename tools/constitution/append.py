@@ -87,5 +87,150 @@ def main():
     print('notes', len(data['notes']), 'repealed', len(data['status']))
 
 
-if __name__ == '__main__':
+if __name__ == '__main__' and '--art26' not in sys.argv:
     main()
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# Reference texts named by Art. 26.º, n.º 2: the Universal Declaration of Human Rights and the African Charter on
+# Human and Peoples' Rights.
+#
+#     python -X utf8 tools/constitution/append.py --art26
+#
+# Fetches each instrument from its official publisher and writes international/<name>/: README.md, preamble,
+# one file per article and (Charter) estrutura.md with the Part and Chapter headings and the article each precedes.
+# The UDHR is taken in English from un.org (Portuguese is not a United Nations official language); the Charter
+# in Portuguese, an official language of the African Union, from the African Commission on Human and Peoples'
+# Rights. Each article file is checked against the fetched page (whitespace normalised) and the files joined must
+# equal the source text; the script prints "N/N match". Commit each instrument on its own: Kind: reference,
+# author the adopting body, author date noon on the adoption day (UDHR 1948-12-10, clamped to 1970-01-01) or the
+# entry-into-force day (Charter 1986-10-21).
+# ---------------------------------------------------------------------------------------------------------------
+import hashlib
+import html as htmllib
+import urllib.request
+
+UDHR_URL = 'https://www.un.org/en/about-us/universal-declaration-of-human-rights'
+ACHPR_URL = 'https://achpr.au.int/pt/charter/carta-africana-dos-direitos-humanos-e-dos-povos'
+BLOCK = r'</?(?:p|div|br|h[1-6]|li|ul|ol|tr|td|th|table|section|article|header|footer|nav|span class="field)[^>]*>'
+
+
+def page_text(raw):
+    s = raw.decode('utf-8', 'replace')
+    s = re.sub(r'(?is)<(script|style)\b.*?</\1>', '', s)
+    s = re.sub(r'(?i)' + BLOCK, '\n', s)
+    s = re.sub(r'<[^>]+>', '', s)
+    s = htmllib.unescape(s).replace(' ', ' ')
+    return '\n'.join(line.strip() for line in s.split('\n') if line.strip())
+
+
+def fetch_raw(url):
+    req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
+    with urllib.request.urlopen(req, timeout=120) as r:
+        return r.read()
+
+
+def norm(s):
+    return re.sub(r'\s+', ' ', s).strip()
+
+
+def udhr_units(t):
+    a = t.index('\nPreamble\n') + 1
+    b = t.index('\nUniversal Declaration of Human Rights (UDHR)', a)
+    body = t[a:b]
+    parts = re.split(r'\n(?=Article \d+\n)', body)
+    files = {'preambulo': '# Preamble\n\n' + '\n\n'.join(parts[0].split('\n')[1:]) + '\n'}
+    for p in parts[1:]:
+        head, _, txt = p.partition('\n')
+        files['art-%03d' % int(head.split()[1])] = '# %s\n\n%s\n' % (head, '\n\n'.join(txt.split('\n')))
+    return files, body
+
+
+def achpr_units(t):
+    a = t.index('PREAMBULO')
+    b = t.index('\npt\nRatification Table', a)
+    body = t[a:b]
+    files, heads = {}, []
+    parts = re.split(r'\n(?=Artigo \d+º\s*\n)', body)
+    pre = parts[0].split('\n')
+    files['preambulo'] = '# Preâmbulo\n\n' + '\n\n'.join(
+        line for line in pre[1:] if not re.match(r'^(PARTE|Capítulo) ', line)) + '\n'
+    pending = [line for line in pre[1:] if re.match(r'^(PARTE|Capítulo) ', line)]
+    for p in parts[1:]:
+        lines = p.split('\n')
+        num = int(re.match(r'Artigo (\d+)º', lines[0]).group(1))
+        for h in pending:
+            heads.append('- %s (antes do artigo %dº)' % (h, num))
+        txt = [line for line in lines[1:] if not re.match(r'^(PARTE|Capítulo) ', line)]
+        pending = [line for line in lines[1:] if re.match(r'^(PARTE|Capítulo) ', line)]
+        files['art-%03d' % num] = '# Artigo %dº\n\n%s\n' % (num, '\n\n'.join(txt))
+    files['estrutura'] = '# Estrutura\n\n' + '\n'.join(heads) + '\n'
+    return files, body
+
+
+def check(files, body, order):
+    src = norm(body)
+    ok = 0
+    joined = []
+    for k in order:
+        txt = files[k].split('\n', 1)[1]
+        piece = norm(txt)
+        ok += piece in src
+        joined.append(piece)
+    if ' '.join(joined) != norm(re.sub(r'(?m)^(Preamble|PREAMBULO|Article \d+|Artigo \d+º|PARTE .*|Capítulo .*)$', '',
+                                       body)):
+        return 0, len(order)
+    return ok, len(order)
+
+
+UDHR_README = """# Universal Declaration of Human Rights
+
+Reference text named by the Constitution, Art. 26.º, n.º 2 ("Declaração Universal dos Direitos do Homem"):
+fundamental-rights provisions are read in harmony with it. It is not Angolan legislation.
+
+- Adopted by the United Nations General Assembly, resolution 217 A (III), Paris, 1948-12-10.
+- Text: English, from the United Nations ({url}), retrieved {day}. Portuguese is not a United Nations official
+  language.
+- One file per unit: preamble (with the proclamation) and Articles 1-30.
+- Source page sha256: {sha}
+"""
+ACHPR_README = """# African Charter on Human and Peoples' Rights (Carta Africana dos Direitos Humanos e dos Povos)
+
+Reference text named by the Constitution, Art. 26.º, n.º 2 ("Carta Africana dos Direitos do Homem e dos Povos"):
+fundamental-rights provisions are read in harmony with it. It is not Angolan legislation.
+
+- Adopted by the Assembly of Heads of State and Government of the Organization of African Unity, Nairobi,
+  1981-06-27; in force 1986-10-21. Angola: signed and ratified 1990-03-02, deposited 1990-10-09 (ratification
+  table on the source page).
+- Text: Portuguese (an official language of the African Union), from the African Commission on Human and Peoples'
+  Rights ({url}), retrieved {day}.
+- One file per unit: preamble, Articles 1-68, and estrutura.md with the Part and Chapter headings.
+- Source page sha256: {sha}
+"""
+
+
+def art26():
+    import datetime
+    day = datetime.date.today().isoformat()
+    out = {}
+    for name, url, fn, readme in (('universal-declaration-of-human-rights', UDHR_URL, udhr_units, UDHR_README),
+                                  ('african-charter-on-human-and-peoples-rights', ACHPR_URL, achpr_units,
+                                   ACHPR_README)):
+        raw = fetch_raw(url)
+        files, body = fn(page_text(raw))
+        order = ['preambulo'] + sorted(k for k in files if k.startswith('art-'))
+        ok, n = check(files, body, order)
+        print(name, '%d/%d match' % (ok, n))
+        if ok != n:
+            sys.exit(1)
+        files['README'] = readme.format(url=url, day=day, sha=hashlib.sha256(raw).hexdigest())
+        d = ROOT / 'international' / name
+        d.mkdir(parents=True, exist_ok=True)
+        for k, md in files.items():
+            (d / (k + '.md')).write_text(md, encoding='utf-8', newline='\n')
+        out[name] = len(files)
+    print(out)
+
+
+if __name__ == '__main__' and '--art26' in sys.argv:
+    art26()
