@@ -1,0 +1,8 @@
+- CAPÍTULO (antes do art-001)
+- CAPÍTULO TI (antes do art-002)
+- CAPÍTULO TI (antes do art-008)
+- parte superior da faixa de omamentos horizontal, liget- (antes do art-009)
+- parte superior da faixa de ornamentos horizontal, (antes do art-009)
+- parte superior da faixa de ornamentos horizontal, ligei- (antes do art-009)
+- parte superior da faixa de ormamentos horizontal, (antes do art-009)
+- CAPÍTULO IY (antes do art-009)
