@@ -1,0 +1,7 @@
+- CAPÍTULO 1! (antes do art-001)
+- CAPÍTULO | (antes do art-002)
+- CAPÍTULO (antes do art-005)
+- parte superior da faixa de ornamentos horizontal, ligeira- (antes do art-005)
+- parte superior da faixa de omamentos horizental, ligeira- (antes do art-005)
+- parte superior da faixa de ornamentos horizontal, ligeira- (antes do art-005)
+- parte superior da faixa de ornamentos horizontal, ligeira- (antes do art-005)
