@@ -1,0 +1,7 @@
+- CAPÍTULO | (antes do art-001)
+- CAPÍTULO 1 (antes do art-001)
+- CAPÍTULO 11 (antes do art-003)
+- CAPÍTULO IH (antes do art-008)
+- parte superior da faixa de ornamentos horizontal, ligeira- (antes do art-009)
+- parte superior da faixa de ornamentos horizontal, ligeira- (antes do art-009)
+- CAPÍTULO IV (antes do art-009)
