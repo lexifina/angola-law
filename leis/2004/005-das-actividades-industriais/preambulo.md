@@ -1,0 +1,3 @@
+O quadro económico-social vigente no País coloca-o perante os desafios da globalização, dos mercados de livre concorrência e das exigências decorrentes da sua integração económica regional. É assim imperioso que o Estado assuma políticas de reabilitação e desenvolvimento industrial que estimulem o surgimento significativo e diversificado de indústrias, capazes de criar riqueza, bem-estar social, independência e uma economia estável e sustentada, capaz de competir nos mercados nacional, regional e internacional. Nestes termos, ao abrigo da alínea b) do artigo 88.º da Lei Constitucional, a Assembleia Nacional aprova a seguinte.
+LEI DAS ACTIVIDADES INDUSTRIAIS
+CAPÍTULO I DISPOSIÇÕES GERAIS
