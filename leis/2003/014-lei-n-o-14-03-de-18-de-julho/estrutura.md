@@ -1,0 +1,8 @@
+- CAPÍTULO | (antes do art-001)
+- CAPÍTULO 1 (antes do art-012)
+- SECÇÃO | (antes do art-012)
+- título individual. a titularidade de um direito real ou social (antes do art-019)
+- título familtar &« titularidade de um difeito real ou social de (antes do art-019)
+- SECÇÃO 11 (antes do art-032)
+- parte dê imvestidores estrangeiros, dos seus (antes do art-032)
+- CAPÍTULO II (antes do art-033)
