@@ -1,0 +1,1 @@
+- título de propriedade ou de gestão dos respectivos meios, (antes do art-010)
