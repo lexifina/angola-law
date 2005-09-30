@@ -1,0 +1,4 @@
+A Lei n.º 1/99, de 23 de Abril - Lei de Instituições Financeiras, estabelece os princípios fundamentais reguladores do mercado financeiro angolano. Cornudo, o sistema financeiro nacional vem sofrendo uma profunda transformação que implica não só uma maior operacionalidade do sistema, como também maior diversidade de operações a serem desenvolvidas pela actividade financeira, procurando-se assim satisfazer aos desafios de uma economia em mutação permanente. A experiência adquirida ao longo dos últimos anos demonstra que, para se atingir o supracitado objectivo, há necessidade de se alterar alguns princípios e procedimentos definidos no quadro jurídico financeiro vigente, procedendo-se assim a revisão da Lei n.º 1/99, de 23 de Abril - Lei de Instituições Financeiras. Nestes termos, ao abrigo da alínea b) do artigo 88.º da Lei Constitucional, a Assembleia Nacional aprova a seguinte:
+LEI DAS INSTITUIÇÕES FINANCEIRAS
+CAPÍTULO I
+DISPOSIÇÕES GERAIS
