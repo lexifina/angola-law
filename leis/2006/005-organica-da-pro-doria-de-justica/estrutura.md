@@ -1,0 +1,7 @@
+- CAPÍTULO | (antes do art-001)
+- CAPÍTULO ]1 (antes do art-001)
+- CAPÍTULO 1 (antes do art-004)
+- Secção, respectivamente. (antes do art-011)
+- secção. (antes do art-014)
+- CAPÍTULO TI (antes do art-014)
+- CAPÍTULO TV (antes do art-018)
