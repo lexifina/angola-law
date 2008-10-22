@@ -1,0 +1,6 @@
+- CAPÍTULO I PRINCÍPIOS GERAIS (antes do art-004)
+- CAPÍTULO II CARREIRAS (antes do anexo/art-004)
+- CAPÍTULO III CARREIRAS DE INVESTIGAÇÃO CRIMINAL (antes do anexo/art-029)
+- CAPÍTULO IV PROGRESSÃO, PROMOÇÃO E GRADUAÇÃO (antes do anexo/art-030)
+- CAPÍTULO V ANTIGUIDADE E HIERARQUIA (antes do anexo/art-041)
+- CAPÍTULO VI DISPOSIÇÕES FINAIS E TRANSITÓRIAS (antes do anexo/art-043)
