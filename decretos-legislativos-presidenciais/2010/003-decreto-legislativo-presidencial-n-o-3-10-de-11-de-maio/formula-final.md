@@ -1,0 +1,6 @@
+Publique-se. Luanda, aos 10 de Maio de 2010.
+O Presidente da República, José EDUARDO DOS SANTOS.
+REGIMENTO DO CONSELHO NACIONAL DE CONCERTAÇÃO SOCIAL
+Disposições Gerais
+O Presidente da República, JosÉ EDUARDO DOS SANTOS.
+MINISTÉRIOS DA JUVENTUDE E DESPORTOS E DAS FINANÇAS
