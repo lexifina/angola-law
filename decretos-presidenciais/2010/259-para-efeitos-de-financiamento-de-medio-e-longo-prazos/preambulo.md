@@ -1,0 +1,3 @@
+Considerando que incumbe ao Poder Executivo definir as condições complementares a que devem obedecer a negociação, contratação e emissão de Obrigações do Tesouro:
+- Havendo necessidade de ajustar os diplomas que regulamentam os artigos 5.º e 8.º da Lei n.º 16/02, de 5 de Dezembro, Lei Quadro da Dívida Pública à nova Constituição e ao figurino de Poder Executivo dele decorrente. O Presidente da República decreta, nos termos das disposições combinadas das alíneas d) e l) do artigo 120.º e do n.º 3 do artigo 125.º da Constituição da República de Angola, o seguinte:
+CAPÍTULO I OBRIGAÇÕES DO TESOURO
