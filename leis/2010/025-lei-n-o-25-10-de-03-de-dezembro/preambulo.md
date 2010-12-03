@@ -1,0 +1,2 @@
+Havendo a necessidade de ajustamento à Constituição da República de Angola, vigente desde 5 de Fevereiro de 2010, da Lei n.º 3/08, de 17 de Junho - Lei Orgânica do Processo o Tribunal Constitucional:
+- A Assembleia Nacional aprova, por mandato do povo, nos termos das disposições combinadas da alínea b) do artigo 161.º, das alíneas d) e h) do artigo 164.º, da alínea d) do n.º 2 do artigo 166.º e n.º 1 do artigo 167.º, todos da Constituição da República de Angola, a seguinte: LEI DE ALTERAÇÃO À LEI N.º 3/08, DE 17 DE JUNHO - LEI ORGÂNICA DO PROCESSO DO TRIBUNAL CONSTITUCIONAL
