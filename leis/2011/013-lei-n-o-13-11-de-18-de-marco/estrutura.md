@@ -1,0 +1,6 @@
+- CAPÍTULO | (antes do art-001)
+- CAPÍTULO UI (antes do art-008)
+- CAPÍTULO III (antes do art-021)
+- Secção é feita, nos termos do disposto no número anterior. (antes do art-037)
+- CAPÍTULO IV (antes do art-040)
+- CAPÍTULO V (antes do art-046)
