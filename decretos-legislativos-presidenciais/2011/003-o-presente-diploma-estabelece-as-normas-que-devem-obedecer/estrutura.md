@@ -1,0 +1,5 @@
+- CAPÍTULO II REALIZAÇÃO DO CENSO (antes do art-003)
+- CAPÍTULO III ÓRGÃOS E COMPETÊNCIAS (antes do art-009)
+- CAPÍTULO IV ORÇAMENTO (antes do art-016)
+- CAPÍTULO V COMUNICAÇÃO E DIFUSÃO (antes do art-020)
+- CAPÍTULO VI DISPOSIÇÕES FINAIS (antes do art-022)
