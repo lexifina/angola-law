@@ -1,0 +1,4 @@
+O recenseamento da população e da habitação visam a contagem e caracterização da população residente, bem como o levantamento do parque habitacional, pelo que o presente diploma constitui a base para o Recenseamento Geral da População e da Habitação no País; Havendo necessidade de estabelecer e regular as condições necessárias para sua realização, bem como a organização e funcionamento dos órgãos responsáveis pela sua concepção e execução e no uso da autorização legislativa concedida ao Titular do Poder Executivo, pela Lei de Autorização Legislativa n.º 19/11, de 20 de Maio.
+O Presidente da República decreta, nos termos do n.º 1 do artigo 125.º e do n.º 2 do artigo 165.º da Constituição da República de Angola, o seguinte:
+BASES GERAIS PARA A REALIZAÇÃO DO RECENSEAMENTO GERAL DA POPULAÇÃO E DA HABITAÇÃO
+CAPÍTULO 1 DISPOSIÇÕES GERAIS
