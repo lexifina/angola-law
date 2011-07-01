@@ -1,0 +1,2 @@
+Considerando a necessidade de se estabelecer regras de protecção ao consumidor dos produtos e serviços financeiros em Angola: Nos termos das disposições combinadas da alínea f) do n.º 1 do artigo 21.º e alínea d) do n.º 1 do artigo 51.º ambos da Lei n.º 16/10, de 15 de Julho, Lei do Banco Nacional de Angola, conjugados com os artigos 55.º, 56.º, 57.º, 58.º e 70.º da Lei n.º 13/05, de 30 de Setembro - Lei das Instituições Financeiras, determino:
+CAPÍTULO I DISPOSIÇÕES GERAIS
