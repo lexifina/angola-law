@@ -1,0 +1,7 @@
+Decreto Legislativo Presidencial n.º S/11 de 30 de Dezembro
+Considerando que o actual Código do Imposto sobre a Aplicação de Capitais inclui um largo elenco de isenções, criando dúvidas e ineficiências relativamente à tributação efectiva de juros decorrentes dos depósitos a ordem e os depósitos a prazo, bem como os decorrentes dos bilhetes do tesouro, obrigações de tesouro e títulos do Banco Central;
+Tendo em conta, por outro lado, o crescimento inevitável e cada vez maior do circuito financeiro em Angola, com a iminência da entrada em funcionamento do mercado de capitais e a consequente fluidez nas respectivas operações, havendo a necessidade de potenciar as receitas a arrecadar,
+bem como a implementação de um sistema de tributação Justa, em sede deste imposto;
+Sendo necessário adaptar os procedimentos tendentes ao apuramento da matéria colectável, liquidação e pagamento de imposto actualmente vigentes e sem aplicação prática nas repartições fiscais;
+Face à presente realidade económica e social em Angola, preconizando a efectivação dos propósitos impregnados no programa de reforma tributária em curso.
+O Presidente da República decreta, no uso da autorização legislativa concedida pela Assembleia Nacional ao abrigo do artigo 1.º da Lei n.º 35/11, de 16 de Dezembro e nos termos do n.º 1 do artigo 102.º, do n.º 1 do artigo 125.º, da alínea o) do artigo 165.º e do n.º 4 do artigo 170.º, todos da Constituição da República de Angola, o seguinte:
