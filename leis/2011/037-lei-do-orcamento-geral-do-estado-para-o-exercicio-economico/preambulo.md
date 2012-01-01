@@ -1,0 +1,2 @@
+O Orçamento Geral do Estado é o principal Instrumento da política económica e financeira que, expresso em termos de valores para um período de tempo definido, demonstra o programa de operações do Executivo e as fontes de financiamento desse programa. A Assembleia Nacional aprova, por mandato do povo, nos termos das disposições combinadas da alínea e) do artigo 161.º e da alínea d) do n.º 2 do artigo 166.º, ambos da Constituição da República de Angola, a seguinte:
+LEI DO ORÇAMENTO GERAL DO ESTADO PARA O EXERCÍCIO ECONÓMICO DE 2012 CAPÍTULO I CONSTITUIÇÃO DO ORÇAMENTO
