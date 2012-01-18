@@ -1,0 +1,2 @@
+- Tornando-se necessário proceder a definição dos limites internos da Província do Bengo e das respectivas subdivisões, resultantes da alteração da Divisão Político-Administrativa de Luanda, aprovada pela Lei n.º 29/11, de 1 de Setembro: De acordo com o disposto no artigo 6.º da lei supra mencionada. A Assembleia Nacional aprova, por mandato do povo, nos termos da alínea b) do artigo 161.º da Constituição da República de Angola, a seguinte:
+LEI DE DELIMITAÇÃO DOS MUNICÍPIOS DA PROVÍNCIA DO BENGO
