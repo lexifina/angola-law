@@ -1,0 +1,2 @@
+Tornando-se necessário proceder a definição dos limites internos da Província de Luanda e das respectivas divisões, resultantes da alteração da Divisão Político-Administrativa de Luanda, aprovada pela Lei n.º 29/11, de 1 de Setembro: De acordo com o disposto no artigo 6.º da supra mencionada lei. A Assembleia Nacional aprova, por mandato do povo, nos termos da alínea b) do artigo 161.º da Constituição da República de Angola, a seguinte:
+LEI DE DELIMITAÇÃO DOS MUNICÍPIOS DA PROVÍNCIA DE LUANDA
