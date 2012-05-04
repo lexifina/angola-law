@@ -1,0 +1,4 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-003)
+- CAPÍTULO II (ACÇÕES) (antes do anexo/art-008)
+- CAPÍTULO III ACTIVIDADE (antes do anexo/art-013)
+- CAPÍTULO IV DISPOSIÇÕES FINAIS (antes do anexo/art-019)
