@@ -1,0 +1,2 @@
+Considerando a necessidade das sociedades de garantia de crédito desenvolverem a sua actividade com eficiência, assim como a necessidade dos agentes económicos obterem garantias no financiamento das suas operações: Considerando ainda que para o desempenho das sociedades de garantia de crédito, é necessário criar um fundo, que contribua para a necessária solvibilidade e consequentemente para o seu desenvolvimento:
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
