@@ -1,0 +1,7 @@
+- CAPÍTULO] (antes do art-001)
+- CAPÍTULO II (antes do art-013)
+- CAPÍTULO III (antes do art-015)
+- CAPÍTULO IV (antes do art-018)
+- parte da Deputada ou do cônjuge do Deputado; (antes do art-026)
+- CAPÍTULO V (antes do art-031)
+- CAPÍTULO VI (antes do art-033)
