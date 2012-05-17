@@ -1,0 +1,2 @@
+Tendo em conta a necessidade de se consolidar cada vez mais as relações de amizade e de cooperação económica com a República da Argentina: Considerando a importância que a República de Angola atribui aos Tratados Internacionais e sendo o Acordo de Supressão de Vistos em Passaportes Diplomáticos ou de Serviço um instrumento de grande valia para o aprofundamento das relações de cooperação:
+- O Presidente da República decreta, nos termos das alíneas a) e c) do artigo 121.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
