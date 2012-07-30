@@ -1,0 +1,5 @@
+A problemática da pessoa com deficiência tem sido objecto de preocupação dos Estados devido à situação da vulnerabilidade e do risco de marginalização em que se encontra. No caso particular da República de Angola, esta questão ganha especial relevo face à situação de guerra prolongada que o País viveu e que contribuiu, em grande medida, para o aumento acelerado de pessoas com deficiência e, consequentemente, a multiplicação de desafios aos problemas que em volta desse tema se levantam.
+A Constituição da República de Angola consagra princípios fundamentais, nomeadamente, os de que todos os cidadãos são iguais perante a lei e gozam dos mesmos direitos, não obstante a isso, torna-se imperioso aprovar uma lei ordinária e específica, com vista à assegurar um tratamento não discriminatório e equitativo no domínio dos direitos, garantias e liberdades fundamentais para a pessoa com deficiência.
+- A Assembleia Nacional aprova, por mandato do povo, ao abrigo das disposições combinadas das alíneas b) do artigo 161.º e d) do artigo 166.º, ambos da Constituição da República de Angola, a seguinte:
+LEI DA PESSOA COM DEFICIÊNCIA
+CAPÍTULO I DISPOSIÇÕES GERAIS
