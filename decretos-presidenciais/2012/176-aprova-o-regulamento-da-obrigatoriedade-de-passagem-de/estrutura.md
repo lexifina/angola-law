@@ -1,0 +1,2 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-004)
+- CAPÍTULO II PROCESSO DE PASSAGEM DE PASTAS (antes do anexo/art-003)
