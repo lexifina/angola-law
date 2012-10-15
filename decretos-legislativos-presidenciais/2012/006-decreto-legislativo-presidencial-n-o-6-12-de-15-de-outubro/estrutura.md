@@ -1,0 +1,2 @@
+- parte dos nossos assinantes de confirmarem o fornecimento (antes do art-056)
+- SECCÃO IV (antes do art-056)
