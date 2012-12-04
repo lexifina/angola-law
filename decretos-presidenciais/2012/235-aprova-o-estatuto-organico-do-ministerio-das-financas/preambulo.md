@@ -1,0 +1,2 @@
+Havendo necessidade de se proceder a ajustamentos no estatuto orgânico do Ministério das Finanças, aprovado pelo Decreto Presidencial n.º 93/10, de 7 de Junho, como decorrência da adequação da estrutura do Poder Executivo, estabelecida pelo Decreto Presidencial n.º 5/12, de 15 de Outubro:
+O Presidente da República decreta, nos termos da alínea g) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
