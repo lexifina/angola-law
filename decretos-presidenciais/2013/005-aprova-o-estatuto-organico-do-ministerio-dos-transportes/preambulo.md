@@ -1,0 +1,2 @@
+Havendo necessidade de se dotar o Ministério dos Transportes do respectivo Estatuto Orgânico, em conformidade com a Constituição da República de Angola de 5 de Fevereiro de 2010 e com o Decreto Legislativo Presidencial n.º 5/12, de 15 de Outubro, que aprova a Organização e Funcionamento dos Órgãos Auxiliares do Presidente da República:
+O Presidente da República decreta, nos termos, da alínea g) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
