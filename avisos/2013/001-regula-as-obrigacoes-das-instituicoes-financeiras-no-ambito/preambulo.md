@@ -1,0 +1,3 @@
+Considerando, a importância de existirem sólidos princípios de governação corporativa nas instituições financeiras supervisionadas pelo Banco Nacional de Angola, permitindo o adequado enquadramento regulamentar das matérias relativas à estrutura de capital, à estratégia, ao modelo de organização societária, à transparência das estruturas orgânicas e de capital, às políticas e processos de gestão do risco, à política de remuneração e aos conflitos de interesses;
+O presente Aviso estabelece as políticas e os processos que as instituições financeiras devem instituir no âmbito da governação corporativa; Nos termos das disposições constantes na Lei do Banco Nacional de Angola e na Lei das Instituições Financeiras, determino:
+CAPÍTULO I DISPOSIÇÕES GERAIS
