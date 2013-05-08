@@ -1,0 +1,2 @@
+Considerando a necessidade de se melhorar a condição de vida das famílias e das mulheres através de políticas e programas que privilegiem a moralização da família e da sociedade em geral: Havendo necessidade de aprovação de um Plano Executivo que integre as acções do Executivo para o combate à violência doméstica:
+O Presidente da República decreta, nos termos da alínea b) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
