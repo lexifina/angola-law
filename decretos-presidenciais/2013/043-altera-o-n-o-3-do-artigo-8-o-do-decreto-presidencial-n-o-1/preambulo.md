@@ -1,0 +1,2 @@
+Tendo em conta a importância política, social, cultural e histórica do Memorial Dr. António Agostinho Neto, para o povo angolano: Havendo necessidade de dotar os seus órgãos sociais de maior mobilidade para o desempenho das suas atribuições nos termos dos estatutos:
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
