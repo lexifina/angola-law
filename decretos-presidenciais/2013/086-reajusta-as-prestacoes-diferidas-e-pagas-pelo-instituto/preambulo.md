@@ -1,0 +1,2 @@
+Considerando que o n.º 2 do artigo 13.º da Lei n.º 7/04, de 15 de Outubro, estabelece a revisão periódica das prestações tendo em conta as variações salariais: Havendo necessidade de se proceder o reajustamento do montante das prestações diferidas e pagas pelo Instituto Nacional de Segurança Social:
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
