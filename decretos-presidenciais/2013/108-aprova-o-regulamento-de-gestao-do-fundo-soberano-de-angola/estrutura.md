@@ -1,0 +1,4 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-003)
+- CAPÍTULO II FUNCIONAMENTO E GESTÃO (antes do anexo/art-003)
+- CAPÍTULO III DEVER DE PRESTAR INFORMAÇÃO (antes do anexo/art-005)
+- CAPÍTULO IV DISPOSIÇÕES FINAIS E TRANSITÓRIAS (antes do anexo/art-006)
