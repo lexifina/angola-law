@@ -1,0 +1,2 @@
+Tendo em conta que o Fundo Soberano de Angola contribui para a realização de uma fonte de riqueza adicional para o País, de forma a beneficiar tanto a geração actual como as futuras gerações: Havendo necessidade de se aprovar o Regulamento de Gestão do Fundo Soberano de Angola com a finalidade de reger o funcionamento do referido Fundo:
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
