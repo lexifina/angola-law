@@ -1,0 +1,3 @@
+Considerando a necessidade de se regulamentar o procedimento a observar na formação dos titulares de cargos de direcção e chefia na Administração do Estado, quer directa, quer indirecta: Atendendo que a formação deve abranger não apenas aqueles que estão providos em cargos de direcção e chefia ou os candidatos imediatos, mas também capacitar gradualmente uma bolsa de funcionários públicos como potenciais responsáveis, com vista a contribuir para a melhoria do serviço público:
+O Presidente da República decreta, nos termos da alínea l) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
+FORMAÇÃO PROFISSIONAL DOS TITULARES DE CARGOS DE DIRECÇÃO E CHEFIA DA ADMINISTRAÇÃO DO ESTADO
