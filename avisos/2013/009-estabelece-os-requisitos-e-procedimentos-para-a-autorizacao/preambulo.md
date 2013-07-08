@@ -1,0 +1,2 @@
+Havendo a necessidade de se adequar a regulamentação sobre a instrução de pedidos de autorização para a constituição de instituições financeiras bancárias às práticas internacionalmente aceites; Convindo definir os requisitos e procedimentos para a autorização de constituição de instituições financeiras bancárias; Nos termos das disposições constantes na Lei do Banco Nacional de Angola e na Lei das Instituições Financeiras, determino:
+CAPÍTULO I DISPOSIÇÕES GERAIS
