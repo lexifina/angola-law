@@ -1,0 +1,9 @@
+O Governador, José de Lima Massano.
+ANEXO I - PARTICIPAÇÃO
+ANEXO II - ACCIONISTAS
+ANEXO II - ACCIONISTAS
+Banco Nacional de Angola Participações
+ANEXO III – PLANOS DE NEGÓCIOS
+ANEXO IV – ESTRUTURA SOCIETÁRIA
+ANEXO V – REQUERIMENTO PARA FUSÃO OU CISÃO
+O Governador, José de Lima Massano.
