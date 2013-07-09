@@ -1,0 +1,2 @@
+Havendo a necessidade de se adequar a regulamentação sobre a aquisição ou aumento de participações qualificadas das instituições financeiras às práticas internacionais: Convindo estabelecer os requisitos e procedimentos para a aquisição ou aumento de participações, bem como para a fusão ou a cisão de instituições sob a supervisão do Banco Nacional de Angola; Nos termos das disposições constantes na Lei do Banco Nacional de Angola e na Lei das Instituições Financeiras, determino:
+CAPÍTULO I DISPOSIÇÕES GERAIS
