@@ -1,0 +1,2 @@
+Considerando a necessidade de se adequar a estrutura actual do Ministério do Planeamento a sua nova designação, Ministério do Planeamento e do Desenvolvimento Territorial, bem como ajustá-lo à nova Orgânica dos Serviços da Administração Central do Estado, conforme o disposto no Decreto Legislativo Presidencial n.º 5/12, de 15 de Outubro:
+O Presidente da República decreta, nos termos da alínea g) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
