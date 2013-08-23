@@ -1,0 +1,6 @@
+- CAPÍTULO I OBJECTO E ÂMBITO DE APLICAÇÃO (antes do art-004)
+- CAPÍTULO II PESSOAL DE DIRECÇÃO E DE CHEFIA (antes do anexo/art-003)
+- CAPÍTULO III CARREIRA TRIBUTÁRIA (antes do anexo/art-006)
+- CAPÍTULO IV FORMAÇÃO (antes do anexo/art-018)
+- CAPÍTULO V ESTATUTO REMUNERATÓRIO (antes do anexo/art-019)
+- CAPÍTULO VI REGIME TRANSITÓRIO (antes do anexo/art-021)
