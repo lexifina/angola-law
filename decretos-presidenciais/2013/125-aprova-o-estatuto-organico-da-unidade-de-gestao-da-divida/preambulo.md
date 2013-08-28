@@ -1,0 +1,3 @@
+Considerando que, no quadro do processo de reestruturação da Administração Pública, o Decreto Presidencial n.º 169/10, de 9 de Agosto, criou a Unidade Técnica de Gestão da Dívida Pública como serviço personalizado do Estado encarregue de reforçar a concepção estratégica, a coordenação, o controlo, a gestão, a execução e a fiscalização da dívida pública:
+Havendo necessidade de dotar a Unidade de Gestão da Dívida Pública de instrumentos que garantam o cumprimento eficiente das suas atribuições, adequando o seu regime jurídico e conformando-o com a legislação aplicável:
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
