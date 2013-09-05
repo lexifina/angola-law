@@ -1,0 +1,3 @@
+Havendo necessidade de se proceder à simplificação dos procedimentos para a realização de operações cambiais de invisíveis correntes, estabelecidas pelo Decreto n.º 21/98, de 24 de Julho, visando conferir maior eficiência e flexibilidade à realização de pagamentos e transferências para o exterior, alinhando-os à nova conjuntura económica, sem prejuízo do monitoramento por parte da Autoridade Cambial. Ao abrigo das disposições conjugadas do n.º 2 do artigo 28.º da Lei n.º 5/97, de 27 de Junho - Lei Cambial e do artigo 40.º da Lei n.º 16/10, de 15 de Julho, Lei do Banco Nacional de Angola, determino:
+CAPÍTULO I DISPOSIÇÕES GERAIS E COMUNS
+SECÇÃO I OBJECTO, ÂMBITO, DEFINIÇÕES E CLASSIFICAÇÃO
