@@ -1,0 +1,2 @@
+Considerando a necessidade de se prorrogar a vigência do Decreto n.º 6/08, de 10 de Abril, de forma a dar oportunidade de ingresso na função pública a cidadãos com idade superior a 35 anos, cujo perfil técnico e experiência profissional se reconheça para o bom desempenho do sector público administrativo:
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
