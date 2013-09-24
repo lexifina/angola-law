@@ -1,0 +1,4 @@
+- CAPÍTULO DISPOSIÇÕES GERAIS (antes do art-004)
+- CAPÍTULO II MERENDA (antes do anexo/art-004)
+- CAPÍTULO III COMPETÊNCIA DOS ÓRGÃOS (antes do anexo/art-009)
+- CAPÍTULO IV DISPOSIÇÕES FINAIS (antes do anexo/art-017)
