@@ -1,0 +1,72 @@
+# Decreto Presidencial n.º 141/13 de 27 de setembro
+
+Cria a Agência Angolana de Regulação e Supervisão de Seguros, adiante abreviadamente designada por ARSEG, e aprova o seu Estatuto Orgânico. - Revoga toda a legislação que contrarie o disposto no presente Decreto Presidencial, nomeadamente o Decreto n.º 63/04, de 28 de Setembro.
+
+- Publicação: Diário da República Iª Série n.º 186 de 27 de Setembro de 2013 (Pág. 2538)
+- Entrada em vigor: 2013-09-27
+- Texto: LEX.AO, https://lex.ao/docs/presidente-da-republica/2013/decreto-presidencial-n-o-141-13-de-27-de-setembro/
+- PDF do Diário da República (via LEX.AO): https://files.lex.ao/presidente-da-republica/2013/decreto-presidencial-n-o-141-13-de-27-de-setembro/download/decreto-presidencial-n-o-141-13-de-27-de-setembro_presidente-da-republica_lex-ao.pdf
+
+| Ficheiro | Disposição |
+| --- | --- |
+| [preambulo](preambulo.md) | Considerando que o Executivo angolano tem vindo a tomar medidas para a reestruturação do sistema financeiro nacional, on |
+| [art-001](art-001.md) | Artigo 1.º |
+| [art-002](art-002.md) | Artigo 2.º |
+| [art-003](art-003.md) | Artigo 3.º |
+| [art-004](art-004.md) | Artigo 4.º |
+| [art-005](art-005.md) | Artigo 5.º |
+| [art-006](art-006.md) | Artigo 6.º |
+| [art-007](art-007.md) | Artigo 7.º |
+| [anexo/art-001](anexo/art-001.md) | Artigo 1.º (Natureza Jurídica e Objecto) |
+| [anexo/art-002](anexo/art-002.md) | Artigo 2.º (Superintendência e Tutela) |
+| [anexo/art-003](anexo/art-003.md) | Artigo 3.º (Conteúdo da Superintendência) |
+| [anexo/art-004](anexo/art-004.md) | Artigo 4.º (Conteúdo da Tutela) |
+| [anexo/art-005](anexo/art-005.md) | Artigo 5.º (Fiscalização do Tribunal de Contas) |
+| [anexo/art-006](anexo/art-006.md) | Artigo 6.º (Sede e Representações) |
+| [anexo/art-007](anexo/art-007.md) | Artigo 7.º (Legislação Aplicável) |
+| [anexo/art-008](anexo/art-008.md) | Artigo 8.º (Funções) |
+| [anexo/art-009](anexo/art-009.md) | Artigo 9.º (Atribuições) |
+| [anexo/art-010](anexo/art-010.md) | Artigo 10.º (Instrumentos Vinculativos) |
+| [anexo/art-011](anexo/art-011.md) | Artigo 11.º (Boletim e Outras Publicações) |
+| [anexo/art-012](anexo/art-012.md) | Artigo 12.º (Relações com Outros Organismos) |
+| [anexo/art-013](anexo/art-013.md) | Artigo 13.º (Prerrogativas) |
+| [anexo/art-014](anexo/art-014.md) | Artigo 14.º (Contexto de Eficiência) |
+| [anexo/art-015](anexo/art-015.md) | Artigo 15.º (Órgãos e Serviços) |
+| [anexo/art-016](anexo/art-016.md) | Artigo 16.º (Conselho de Administração) |
+| [anexo/art-017](anexo/art-017.md) | Artigo 17.º (Nomeação, Composição e Remuneração) |
+| [anexo/art-018](anexo/art-018.md) | Artigo 18.º (Duração e Cessação do Mandato) |
+| [anexo/art-019](anexo/art-019.md) | Artigo 19.º (Dissolução do Conselho de Administração) |
+| [anexo/art-020](anexo/art-020.md) | Artigo 20.º (Atribuições) |
+| [anexo/art-021](anexo/art-021.md) | Artigo 21.º (Divisão de Pelouros) |
+| [anexo/art-022](anexo/art-022.md) | Artigo 22.º (Funcionamento) |
+| [anexo/art-023](anexo/art-023.md) | Artigo 23.º (Competências do Presidente do Conselho de Administração) |
+| [anexo/art-024](anexo/art-024.md) | Artigo 24.º (Forma dos Actos) |
+| [anexo/art-025](anexo/art-025.md) | Artigo 25.º (Conselho Técnico) |
+| [anexo/art-026](anexo/art-026.md) | Artigo 26.º (Composição do Conselho Técnico) |
+| [anexo/art-027](anexo/art-027.md) | Artigo 27.º (Competência) |
+| [anexo/art-028](anexo/art-028.md) | Artigo 28.º (Funcionamento) |
+| [anexo/art-029](anexo/art-029.md) | Artigo 29.º (Conselho Fiscal) |
+| [anexo/art-030](anexo/art-030.md) | Artigo 30.º (Composição, Mandato e Remuneração) |
+| [anexo/art-031](anexo/art-031.md) | Artigo 31.º (Atribuições) |
+| [anexo/art-032](anexo/art-032.md) | Artigo 32.º (Gabinete de Apoio ao Conselho de Administração) |
+| [anexo/art-033](anexo/art-033.md) | Artigo 33.º (Gabinete de Estudos e Planeamento Estratégico) |
+| [anexo/art-034](anexo/art-034.md) | Artigo 34.º (Gabinete Jurídico) |
+| [anexo/art-035](anexo/art-035.md) | Artigo 35.º (Gabinete de Auditoria Interna) |
+| [anexo/art-036](anexo/art-036.md) | Artigo 36.º (Gabinete de Tecnologias de Informação e Comunicação) |
+| [anexo/art-037](anexo/art-037.md) | Artigo 37.º (Direcção de Supervisão e Inspecção) |
+| [anexo/art-038](anexo/art-038.md) | Artigo 38.º (Direcção de Recursos Humanos) |
+| [anexo/art-039](anexo/art-039.md) | Artigo 39.º (Direcção de Administração e Finanças) |
+| [anexo/art-040](anexo/art-040.md) | Artigo 40.º (Princípios de Gestão) |
+| [anexo/art-041](anexo/art-041.md) | Artigo 41.º (Património e Aquisição de Bens) |
+| [anexo/art-042](anexo/art-042.md) | Artigo 42.º (Receitas) |
+| [anexo/art-043](anexo/art-043.md) | Artigo 43.º (Despesas) |
+| [anexo/art-044](anexo/art-044.md) | Artigo 44.º (Estatuto Laboral, Quadro de Pessoal e Remuneração) |
+| [anexo/art-045](anexo/art-045.md) | Artigo 45.º (Segurança Social) |
+| [anexo/art-046](anexo/art-046.md) | Artigo 46.º (Certidões) |
+| [anexo/art-047](anexo/art-047.md) | Artigo 47.º (Dever de Sigilo) |
+| [anexo/art-048](anexo/art-048.md) | Artigo 48.º (Incompatibilidades) |
+| [anexo/art-049](anexo/art-049.md) | Artigo 49.º (Reclamação e Recurso) |
+| [anexo/art-050](anexo/art-050.md) | Artigo 50.º (Página Electrónica) |
+| [anexo/art-051](anexo/art-051.md) | Artigo 51.º (Regulamentação) |
+| [estrutura](estrutura.md) | - CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-007) |
+| [formula-final](formula-final.md) | O Presidente da República, José Eduardo dos Santos. |
