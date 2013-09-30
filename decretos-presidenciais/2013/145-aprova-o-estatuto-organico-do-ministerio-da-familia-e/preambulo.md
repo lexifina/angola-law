@@ -1,0 +1,2 @@
+Considerando a necessidade de adequar o Estatuto Orgânico do Ministério da Família e Promoção da Mulher à nova estrutura organizativa do Executivo, aprovada pelo Decreto Legislativo Presidencial n.º 5/12, de 15 de Outubro, sobre a Organização e Funcionamento dos Órgãos Auxiliares do Presidente da República;
+O Presidente da República decreta, nos termos da alínea g) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
