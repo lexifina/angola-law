@@ -1,0 +1,2 @@
+Considerando que o Estatuto Orgânico do Guiché Único da Empresa, bem como o seu quadro de pessoal, não correspondem às necessidades da realidade actual, nem às perspectivas de expansão e crescimento em curso: Havendo a necessidade de criar um quadro normativo que responda à realidade:
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
