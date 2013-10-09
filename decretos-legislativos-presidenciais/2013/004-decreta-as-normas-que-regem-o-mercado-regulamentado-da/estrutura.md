@@ -1,0 +1,7 @@
+- CAPÍTULO II GESTÃO E SUPERVISÃO (antes do art-002)
+- CAPÍTULO III ORGANIZAÇÃO DO MERCADO (antes do art-004)
+- SECÇÃO I NEGOCIAÇÃO (antes do art-004)
+- SECÇÃO II MEMBROS (antes do art-009)
+- SECÇÃO III ACTUAÇÃO DA ENTIDADE GESTORA (antes do art-012)
+- CAPÍTULO IV FUNCIONAMENTO DO MERCADO (antes do art-018)
+- CAPÍTULO V DISPOSIÇÕES FINAIS (antes do art-022)
