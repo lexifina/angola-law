@@ -1,0 +1,2 @@
+Considerando que através do Decreto Presidencial n.º 52/04, de 23 de Julho, foi criado o Gabinete do Pólo de Desenvolvimento Turístico do Futungo de Belas: Havendo necessidade de alterar a denominação do referido Gabinete:
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte: Decreto Presidencial que altera o Decreto Presidencial n.º 52/04, de 23 de Julho.
