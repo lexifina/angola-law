@@ -1,0 +1,5 @@
+A Lei n.º 12/05, de 23 de Setembro, sobre Valores Mobiliários, estruturou o mercado regulamentado angolano a partir de dois mecanismos de negociação distintos, nomeadamente a bolsa de valores e o mercado de balcão organizado, tendo ainda sido criado o Mercado Regulamentado da Dívida Pública, destinado à negociação de títulos de dívida:
+A gestão de mercados regulamentados é feita por uma sociedade gestora à qual cabe a admissão dos membros do mercado e dos instrumentos financeiros admitidos à negociação. É também a sociedade gestora o garante da credibilidade, transparência e segurança dos próprios mecanismos de negociação, desempenhando assim um importante papel sistémico no mercado financeiro angolano;
+O Presidente da República decreta, no uso da autorização legislativa concedida pela Assembleia Nacional ao abrigo do artigo 1.º da Lei n.º 7/13, de 3 de Setembro, e nos termos do n.º 2 do artigo 99.º e do n.º 1 do artigo 125.º, todos da Constituição da República de Angola, o seguinte:
+REGIME JURÍDICO DAS SOCIEDADES GESTORAS DE MERCADOS REGULAMENTADOS DE SERVIÇOS FINANCEIROS SOBRE VALORES MOBILIÁRIOS
+CAPÍTULO I DISPOSIÇÕES GERAIS
