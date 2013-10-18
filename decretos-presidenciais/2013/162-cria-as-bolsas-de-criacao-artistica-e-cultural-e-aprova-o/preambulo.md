@@ -1,0 +1,2 @@
+Reconhecendo a importância dos criadores nacionais para a construção de uma sociedade plural e culturalmente forte e convindo proporcionar condições para a dedicação exclusiva à criação artística e cultural: Convindo estimular e conceder incentivos directos aos criadores que apresentem projectos de trabalho artístico-cultural e de investigação e que se destaquem pelo mérito, pertinência e qualidade da obra:
+O Presidente da República decreta, nos termos da alínea l) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
