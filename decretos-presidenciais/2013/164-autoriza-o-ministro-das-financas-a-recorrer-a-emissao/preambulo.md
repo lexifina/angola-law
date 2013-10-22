@@ -1,0 +1,3 @@
+Considerando a necessidade de se regularizarem os atrasos decorrentes do processo de execução do Orçamento Geral do Estado de exercícios findos, em conformidade com o estabelecido na alínea a) do n.º 1 do artigo 11.º da Lei n.º 16/02, de 5 de Dezembro, “Lei Quadro da Dívida Pública Directa”:
+- Tendo em conta os poderes atribuídos ao Presidente da República para a adopção de medidas tendentes a assegurar a correcta gestão e o eficiente reconhecimento e tratamento da dívida pública, previstos nas alíneas a) e e) do artigo 5.º da Lei n.º 2/13, de 7 de Março, Lei do Orçamento Geral do Estado de 2013:
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º, e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
