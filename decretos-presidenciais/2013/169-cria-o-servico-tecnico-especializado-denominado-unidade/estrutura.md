@@ -1,0 +1,6 @@
+- CAPÍTULO I OBJECTO, NATUREZA, ÂMBITO DE APLICAÇÃO E FUNÇÕES (antes do art-004)
+- CAPÍTULO II UNIDADE TÉCNICA DE NEGOCIAÇÃO (antes do anexo/art-006)
+- SECÇÃO I ORGANIZAÇÃO (antes do anexo/art-006)
+- SECÇÃO II REGIME ORGÂNICO FUNCIONAL (antes do anexo/art-013)
+- SECÇÃO III REGIME PROCEDIMENTAL (antes do anexo/art-021)
+- CAPÍTULO III DISPOSIÇÕES FINAIS (antes do anexo/art-025)
