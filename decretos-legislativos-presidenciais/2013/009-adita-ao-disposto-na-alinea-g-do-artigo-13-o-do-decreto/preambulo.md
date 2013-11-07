@@ -1,0 +1,2 @@
+Havendo necessidade dos Órgãos Auxiliares do Presidente da República procederem ao melhor acompanhamento, intervenção activa e controlo, nos processos de contratação pública: Considerando que o Titular do Poder Executivo pretende através dos serviços de assessoria técnica da Casa Civil, empreender outra dinâmica no processo relativo à contratação pública:
+- O Presidente da República decreta, nos termos das alíneas e) e f) do artigo 120.º e do n.º 2 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
