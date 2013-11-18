@@ -1,0 +1,2 @@
+Considerando que com a publicação do Decreto Presidencial n.º 113/11, de 2 de Junho, procedeu-se à aprovação do Estatuto Orgânico da Agência Nacional para o Investimento Privado - ANIP: Havendo necessidade de se proceder a ajustes ao referido Estatuto Orgânico, face ao desenvolvimento económico e social do País e ao aumento do investimento privado:
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
