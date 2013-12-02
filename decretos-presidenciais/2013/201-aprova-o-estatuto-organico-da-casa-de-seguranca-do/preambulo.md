@@ -1,0 +1,2 @@
+Considerando que o Decreto Legislativo Presidencial n.º 5/12, de 15 de Outubro, define uma nova organização e funcionamento da Casa de Segurança do Presidente da República, enquanto órgão auxiliar do Presidente da República como Titular do Poder Executivo: Havendo necessidade de reajustar e actualizar a organização e funcionamento da Casa de Segurança do Presidente da República, e sua respectiva orgânica:
+O Presidente da República decreta, nos termos da alínea g) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
