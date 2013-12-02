@@ -1,0 +1,2 @@
+Considerando que o Regulamento Geral de Transportes e Tarifas, aprovado pela Portaria n.º 3.411/40, de 15 de Julho, se encontra desactualizado: Havendo necessidade de sua revisão, com vista a adequá-lo aos princípios estabelecidos na Lei n.º 20/03, de 19 de Agosto, Lei de Bases dos Transportes Terrestres:
+O Presidente da República decreta, nos termos da alínea l) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
