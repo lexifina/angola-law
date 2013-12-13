@@ -1,0 +1,4 @@
+Considerando que a Lei n.º 1/12, de 12 de Janeiro, carece de um esclarecimento dos dispositivos nela previsto, através de normas complementares e ainda dotar a ordem jurídica nacional de um regime sancionatório adequado que permita punir situações de incumprimento das sanções impostas pelas normas jurídicas internacionais emitidas pelo Conselho de Segurança da Organização das Nações Unidas; Havendo necessidade de regulamentar a Lei sobre a Designação e Execução de Actos Jurídicos Internacionais, Lei n.º 1/12, de 12 de Janeiro.
+O Presidente da República decreta, nos termos da alínea l) do artigo 120.º e do n.º 3 do artigo 125.º ambos da Constituição da República de Angola, bem como do artigo 65.º da Lei n.º 1/12, de 12 de Janeiro, o seguinte:
+REGULAMENTO DA DESIGNAÇÃO E EXECUÇÃO DE ACTOS JURÍDICOS INTERNACIONAIS
+CAPÍTULO I DISPOSIÇÕES GERAIS
