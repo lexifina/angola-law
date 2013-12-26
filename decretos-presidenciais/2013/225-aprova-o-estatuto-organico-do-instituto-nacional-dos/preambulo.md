@@ -1,0 +1,2 @@
+Havendo a necessidade de se adequar o Estatuto Orgânico do Instituto Nacional dos Cereais à luz do Decreto Legislativo Presidencial n.º 2/13, de 25 de Junho, que aprova as Regras de Criação, Estruturação e Funcionamento dos Institutos Públicos:
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
