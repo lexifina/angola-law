@@ -1,0 +1,2 @@
+Considerando a política de investimento para o desenvolvimento económico e social do País e o Plano de Acção do Sector de Águas para o quinquénio: Havendo necessidade de se implementar projectos de investimentos públicos integrados no Programa de Reforço do Sistema de Abastecimento de Água às Sedes Municipais:
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
