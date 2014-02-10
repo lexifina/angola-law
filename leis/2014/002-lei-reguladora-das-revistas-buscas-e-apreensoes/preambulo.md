@@ -1,0 +1,4 @@
+A publicação da Constituição da República de Angola em 2010 veio ampliar, reforçar e desenvolver as premissas constitucionais do Estado Democrático de Direito e proceder a um amplo reconhecimento dos direitos, liberdades e garantias dos cidadãos. Neste contexto urge adequar, desde já, a legislação que regula a matéria respeitante às revistas, buscas e apreensões, às mudanças ocorridas na organização do Estado e às alterações legislativas em curso que, no campo do direito processual penal, reforçam o papel do Ministério Público na instrução preparatória e conferem ao Juiz poderes para especificamente intervir em todas as situações em que possam estar em perigo os direitos, liberdades e garantias fundamentais dos cidadãos.
+A Assembleia Nacional aprova, por mandato do povo, nos termos da alínea c) do artigo 164.º da Constituição da República de Angola, a seguinte Lei:
+LEI REGULADORA DAS REVISTAS, BUSCAS E APREENSÕES
+CAPÍTULO I DAS REVISTAS E BUSCAS
