@@ -1,0 +1,4 @@
+O Presidente da República, José Eduardo dos Santos.
+ANEXO A COMPETÊNCIA PARA APLICAR AS PENAS PREVISTAS NO ARTIGO 23.º
+ANEXO B COMPETÊNCIA PARA ATRIBUIR RECOMPENSAS PREVISTAS NO ARTIGO 15.º
+O Presidente da República, José Eduardo dos Santos.
