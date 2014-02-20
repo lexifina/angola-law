@@ -1,0 +1,7 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-004)
+- CAPÍTULO II DA AVALIAÇÃO (antes do anexo/art-005)
+- CAPÍTULO III DOS SUJEITOS (antes do anexo/art-011)
+- CAPÍTULO IV DO PERÍODO E PRAZOS (antes do anexo/art-015)
+- CAPÍTULO V FICHA DE AVALIAÇÃO DE DESEMPENHO (antes do anexo/art-017)
+- CAPÍTULO VI IMPUGNAÇÃO (antes do anexo/art-024)
+- CAPÍTULO VII DISPOSIÇÃO FINAL (antes do anexo/art-028)
