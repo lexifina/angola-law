@@ -1,0 +1,3 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-004)
+- CAPÍTULO II LICENCIAMENTO (antes do anexo/art-002)
+- CAPÍTULO III DIREITOS E DEVERES (antes do anexo/art-010)
