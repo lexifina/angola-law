@@ -1,0 +1,2 @@
+Considerando que o artigo 180.º da Lei n.º 27/12, de 28 de Agosto, estabelece que as matérias referentes à Actividade do Agente de Navegação incluindo os requisitos e condições de acesso à actividade e ao seu exercício, bem como os direitos e deveres do Agente de Navegação são regulados por legislação específica da competência do Titular do Poder Executivo:
+O Presidente da República decreta, nos termos da alínea l) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
