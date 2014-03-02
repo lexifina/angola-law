@@ -1,0 +1,6 @@
+- CAPÍTULO II PERITOS AVALIADORES (antes do art-001)
+- SECÇÃO I REGISTO (antes do art-001)
+- SECÇÃO II DEVERES E PROIBIÇÕES (antes do art-001)
+- CAPÍTULO III AVALIAÇÃO DE IMÓVEIS (antes do art-001)
+- CAPÍTULO IV CERTIFICAÇÃO (antes do art-001)
+- CAPÍTULO V DISPOSIÇÕES FINAIS (antes do art-001)
