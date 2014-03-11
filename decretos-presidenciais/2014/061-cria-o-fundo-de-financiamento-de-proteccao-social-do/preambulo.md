@@ -1,0 +1,2 @@
+Atendendo que o Sistema de Protecção Social do Pessoal do Regime Especial das Carreiras do Ministério do Interior prevê a aprovação de instrumentos jurídicos para regular algumas matérias nele previstas: Tendo em conta que o Sistema de Protecção Social do Pessoal do Regime Especial das Carreiras do Ministério do Interior estabelece que as receitas e as despesas são reguladas por regulamento próprio:
+O Presidente da República decreta, nos termos da alínea l) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:

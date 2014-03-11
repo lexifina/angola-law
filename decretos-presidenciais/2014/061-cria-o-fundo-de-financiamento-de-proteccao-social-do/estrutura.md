@@ -1,0 +1,4 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-004)
+- CAPÍTULO II ORGANIZAÇÃO E COMPETÊNCIA (antes do anexo/art-003)
+- CAPÍTULO III REGRAS DE GESTÃO (antes do anexo/art-006)
+- CAPÍTULO IV SERVIÇOS PROVINCIAIS (antes do anexo/art-014)
