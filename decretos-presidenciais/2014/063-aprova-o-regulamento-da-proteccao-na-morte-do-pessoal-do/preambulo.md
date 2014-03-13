@@ -1,0 +1,2 @@
+Considerando que a protecção na morte visa compensar os familiares do segurado ou do pensionista pela perda dos rendimentos de trabalho, determinada pela sua morte, através da atribuição de prestações pecuniárias; Havendo necessidade de se regulamentar a atribuição da pensão de sobrevivência e do subsídio por morte do pessoal do Regime Especial das Carreiras do Ministério do Interior;
+O Presidente da República decreta, nos termos da alínea l) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
