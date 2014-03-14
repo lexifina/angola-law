@@ -1,0 +1,3 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-004)
+- CAPÍTULO II REGIME DE VINCULAÇÃO (antes do anexo/art-006)
+- CAPÍTULO III REGIME DE CONTRIBUIÇÕES (antes do anexo/art-012)
