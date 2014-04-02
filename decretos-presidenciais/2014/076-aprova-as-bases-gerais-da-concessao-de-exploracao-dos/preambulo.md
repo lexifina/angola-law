@@ -1,0 +1,4 @@
+Considerando que o artigo 13.º da Lei n.º 5/02, de 16 de Abril, da Delimitação de Sectores da Actividade Económica, consagra como área de reserva relativa à exploração de serviços aeroportuários, autorizando às entidades privadas a exploração de serviços aeroportuários, mediante concessão:
+Considerando a necessidade de definição do quadro legal para concessão de exploração de serviços aeroportuários de apoio à Aviação Civil, com a aprovação das bases da concessão e do modelo do contrato de concessão:
+Atendendo a necessidade de se desenvolver um modelo de gestão e exploração aeroportuária, bem como apontar um conjunto estável de regras que regulem, entre outros aspectos, o regime dos activos afectos à concessão e a interacção da concessionária com o Estado e com a autoridade reguladora:
+O Presidente da República decreta, nos termos da alínea l) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
