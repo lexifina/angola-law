@@ -1,0 +1,2 @@
+Havendo necessidade de proceder à alteração do regulamento do FENACULT, aprovado através do Decreto Presidencial n.º 71/12, de 30 de Abril, com objectivo de integrar no Comité de Honra diversas individualidades visando a livre expressão das diversas formas e manifestações artísticas e culturais:
+O Presidente da República decreta, nos termos da alínea l) do artigo 120.º e do n.º 3 do artigo do 125.º, ambos da Constituição da República de Angola, o seguinte:
