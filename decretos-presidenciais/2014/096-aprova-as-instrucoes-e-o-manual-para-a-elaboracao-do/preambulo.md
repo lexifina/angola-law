@@ -1,0 +1,2 @@
+O Orçamento Geral do Estado (OGE) é o instrumento programático aprovado por lei específica, de que se serve a Administração do Estado para gerir os recursos públicos, de acordo com os princípios da unidade, universalidade, anualidade e publicidade: Havendo necessidade de elaborar o Orçamento Geral do Estado para o exercício económico de 2015, de acordo com o artigo 19.º da Lei n.º 15/10, de 14 de Julho:
+O Presidente da República decreta, nos termos da alínea l) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
