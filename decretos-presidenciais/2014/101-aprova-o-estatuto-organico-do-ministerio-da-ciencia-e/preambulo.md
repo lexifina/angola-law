@@ -1,0 +1,2 @@
+Considerando a necessidade de se adequar a estrutura actual do Ministério da Ciência e Tecnologia ao novo quadro jurídico-legal da Administração do Estado, determinado pelo Decreto Legislativo Presidencial n.º 3/13, de 23 de Agosto, que estabelece as Regras de Criação, Estruturação, Organização e Extinção dos Órgãos e Serviços da Administração Central do Estado e dos demais organismos legalmente equiparados:
+O Presidente da República decreta, nos termos da alínea g) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
