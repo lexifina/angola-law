@@ -1,0 +1,2 @@
+Considerando a necessidade de se adequar o Estatuto Orgânico do Ministério da Comunicação Social com novo Estatuto Orgânico, a fim de adequar a sua orgânica funcional às exigências do Decreto Legislativo Presidencial n.º 3/13, de 23 de Agosto, que estabelece as novas Regras de Criação, Estruturação, Organização e Extinção dos Serviços da Administração Central do Estado e demais organismos legalmente equiparados;
+O Presidente da República decreta, nos termos da alínea g) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
