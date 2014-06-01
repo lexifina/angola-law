@@ -1,0 +1,2 @@
+Convindo reajustar as pensões atribuídas em regime especial aos antigos combatentes, deficientes de guerra e familiares de combatentes tombados ou perecidos, face ao incremento salarial da função pública, na ordem de 12%, de acordo com a inflação esperada:
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
