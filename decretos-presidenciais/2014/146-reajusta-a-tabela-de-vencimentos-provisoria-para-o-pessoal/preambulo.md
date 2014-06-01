@@ -1,0 +1,2 @@
+Considerando que o Estatuto Remuneratório do Pessoal do Tribunal de Contas está dependente da definição em Diploma Próprio do Regime de Carreiras Profissionais Específicas: Havendo necessidade de se reajustar a remuneração para o Pessoal do Tribunal de Contas que permita assegurar o processamento dos vencimentos, enquanto não for aprovado o referido Estatuto Remuneratório:
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
