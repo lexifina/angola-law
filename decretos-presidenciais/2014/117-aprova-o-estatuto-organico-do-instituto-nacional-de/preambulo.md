@@ -1,0 +1,2 @@
+Havendo necessidade de se adequar o Estatuto Orgânico do Instituto Nacional de Investigação Pesqueira, nos termos do n.º 1 do artigo 42.º do Decreto Legislativo Presidencial n.º 2/13, de 25 de Junho, sobre a Criação, Estruturação e Funcionamento dos Institutos Públicos:
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
