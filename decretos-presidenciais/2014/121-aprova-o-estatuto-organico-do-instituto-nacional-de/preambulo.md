@@ -1,0 +1,2 @@
+Havendo necessidade de se adequar o Estatuto Orgânico do Instituto Nacional de Habitação ao novo regime jurídico sobre os Institutos Públicos, nos termos do disposto no n.º 1 do artigo 42.º do Decreto Legislativo Presidencial n.º 2/13, de 25 de Junho:
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
