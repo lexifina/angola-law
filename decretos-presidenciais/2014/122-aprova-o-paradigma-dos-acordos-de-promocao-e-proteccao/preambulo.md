@@ -1,0 +1,2 @@
+Considerando que os Acordos sobre Promoção e Protecção Recíproca de Investimentos entre os Estados constituem um instrumento importante para o desenvolvimento das relações económicas e comerciais entre os diversos Países do mundo: Havendo necessidade de se instituir um quadro legal paradigmático dos Acordos desta natureza que a República de Angola estabeleça com os demais Estados:
+O Presidente da República decreta, nos termos da alínea a) do artigo 121.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
