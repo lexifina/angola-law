@@ -1,0 +1,2 @@
+Considerando a necessidade de se adoptarem medidas que visam atender a situações decorrentes da cessação de funções de chefia dos funcionários públicos, no âmbito da vigência do Decreto Legislativo Presidencial n.º 2/13, de 25 de Junho e o Decreto Legislativo Presidencial n.º 3/13, de 23 de Agosto, respectivamente:
+O Presidente da República decreta, nos termos da alínea g) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
