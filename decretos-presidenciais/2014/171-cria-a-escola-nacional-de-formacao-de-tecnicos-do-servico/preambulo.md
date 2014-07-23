@@ -1,0 +1,2 @@
+Havendo necessidade de se dinamizar a formação de quadros sociais de base, com o objectivo de imprimir mais eficiência e eficácia na gestão de equipamentos e prestação de serviços de assistência social voltada aos grupos vulneráveis, como sejam crianças, pessoas idosas e pessoas com deficiências sociais, bem como garantir a melhor execução das políticas de assistência social;
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
