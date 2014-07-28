@@ -1,0 +1,2 @@
+Havendo necessidade de se adequar a organização e o funcionamento do Ministério da Administração Pública, Trabalho e Segurança Social ao disposto no Decreto Legislativo Presidencial n.º 3/13, de 23 de Agosto, sobre a Criação, Estruturação, Organização e Extinção dos Serviços da Administração Central do Estado e dos demais organismos legalmente equiparados;
+O Presidente da República decreta, nos termos da alínea g) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
