@@ -1,0 +1,8 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-006)
+- CAPÍTULO II ORGANIZAÇÃO GERAL (antes do anexo/art-003)
+- CAPÍTULO III ORGANIZAÇÃO ESPECÍFICA (antes do anexo/art-004)
+- SECÇÃO I ÓRGÃOS DE DIRECÇÃO (antes do anexo/art-004)
+- SECÇÃO II ÓRGÃOS DE APOIO TÉCNICO E EXECUTIVOS (antes do anexo/art-005)
+- SECÇÃO III ÓRGÃOS DE APOIO INSTRUMENTAL (antes do anexo/art-008)
+- CAPÍTULO IV GESTÃO FINANCEIRA E QUADRO DE PESSOAL (antes do anexo/art-010)
+- CAPÍTULO VI DISPOSIÇÕES FINAIS E TRANSITÓRIAS (antes do anexo/art-013)
