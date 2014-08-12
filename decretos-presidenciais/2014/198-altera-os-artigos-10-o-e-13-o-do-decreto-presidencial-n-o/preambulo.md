@@ -1,0 +1,2 @@
+Considerando que através do Decreto Presidencial n.º 62/11, de 18 de Abril, foi aprovada as normas que estabelecem as Bases e o Regime de Organização Administrativa da Cidade do Kilamba: Convindo conferir à Administração da Cidade do Kilamba uma gestão mais eficiente, designadamente nas matérias sociais e orçamentais:
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
