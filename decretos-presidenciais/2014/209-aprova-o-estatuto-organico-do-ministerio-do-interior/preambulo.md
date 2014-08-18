@@ -1,0 +1,2 @@
+Considerando a necessidade de se ajustar as atribuições e competências do Ministério do Interior ao actual contexto económico e social do País, no quadro da criação, estruturação e extinção dos órgãos e serviços da Administração Central do Estado: Tendo em conta as especificidades dos organismos de defesa e segurança:
+O Presidente da República decreta, nos termos da alínea g) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
