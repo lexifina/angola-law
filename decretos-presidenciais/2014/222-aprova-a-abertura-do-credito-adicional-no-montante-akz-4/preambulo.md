@@ -1,0 +1,2 @@
+Havendo necessidade de se proceder a autorização de crédito adicional no Orçamento Geral do Estado 2014, para o suporte das despesas relacionadas com o funcionamento do Ministério do Comércio: Tendo em conta que a Lei n.º 15/10, de 14 de Julho, Lei do Orçamento Geral do Estado, determina no n.º 1 do artigo 27.º que os créditos suplementares autorizados por lei são abertos por Decreto Presidencial:
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º l do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
