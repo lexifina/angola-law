@@ -1,0 +1,2 @@
+Considerando a necessidade da eliminação de alguns constrangimentos observados na aplicação das disposições normativas contidas no Decreto Presidencial n.º 154/10, de 26 de Julho, que aprova o Regulamento de Transportes Rodoviários Regulares de Passageiros: Havendo necessidade de se alterar a redacção do artigo 67.º do Diploma acima referido:
+O Presidente da República decreta, nos termos da alínea 1) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
