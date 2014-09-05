@@ -1,0 +1,2 @@
+Considerando a necessidade da eliminação de alguns constrangimentos observados na aplicabilidade das disposições normativas contidas no Decreto Presidencial n.º 160/10, de 30 de Julho, que aprova o Regulamento de Transportes Rodoviários de Mercadorias: Havendo necessidade de se aprovar a alteração feita ao artigo 14.º do Diploma acima referido:
+O Presidente da República decreta, nos termos da alínea 1) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
