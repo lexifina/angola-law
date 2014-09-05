@@ -1,0 +1,2 @@
+Considerando a necessidade da eliminação de alguns constrangimentos observados na aplicação das disposições normativas contidas no Decreto Presidencial n.º 128/10, de 6 de Julho, que aprova o Regulamento de Transportes Rodoviários Ocasionais de Passageiros: Havendo necessidade de se alterar a redacção dos artigos 10.º, 21.º e 55.º do Diploma acima referido:
+O Presidente da República decreta nos termos da alínea 1) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
