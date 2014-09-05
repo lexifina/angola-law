@@ -1,0 +1,3 @@
+O Presidente da República, José Eduardo dos Santos. ANEXO I QUADRO DE PESSOAL A QUE SE REFERE O ARTIGO 25.º ANEXO II QUADRO DE PESSOAL A NÍVEL LOCAL A QUE SE REFERE O ARTIGO 25.º
+ANEXO III ORGANIGRAMA A QUE SE REFERE O ARTIGO 25.°
+O Presidente da República, José Eduardo dos Santos.
