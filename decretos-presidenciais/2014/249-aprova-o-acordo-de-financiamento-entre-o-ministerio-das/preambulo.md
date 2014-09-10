@@ -1,0 +1,2 @@
+Considerando a necessidade de se implementar os projectos integrados no Programa de Investimento Público do exercício corrente, com vista à concretização da política de investimento para o desenvolvimento económico e social do País:
+O Presidente da República decreta, nos termos das disposições combinadas da alínea b) do artigo 120.º e do n.º 5 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
