@@ -1,0 +1,7 @@
+O Presidente da República, José Eduardo dos Santos.
+ANEXO A
+DESCRIÇÃO DA ÁREA DA CONCESSÃO
+A Área da Concessão do Bloco KON 2 apresentada no anexo é limitada pelas linhas definidas pelos pontos 1 a 4, está incluída no seguinte perímetro:
+- Começando com o ponto de intercepção entre o Paralelo 8º 40’ 53” S e a linha da costa, tendo em conta o nível médio das águas do mar, temos o ponto 1 com as coordenadas de Latitude 8º 40’ 53” S e Longitude o nível médio das águas do mar. Partindo deste ponto para a direcção Este, seguindo o Paralelo 8º 40’ 53” S até interceptar o Meridiano 13º 34’ 47” E, temos o ponto 2 com as coordenadas de Latitude 8º 40’ 53” S e Longitude 13º 34’ 47” E. Partindo deste ponto para a direcção Sul, seguindo o Meridiano 13º 34’ 47” E até interceptar o Paralelo 8º 58’ 14” S, temos o ponto 3 com as coordenadas de Latitude 8º 58’ 14” S e Longitude 13º 34’ 47” E. Partindo deste ponto para a direcção Oeste, seguindo o Paralelo 8º 58’ 14” S até interceptar a linha da costa, considerando o nível médio das águas do mar, temos o ponto 4 com as coordenadas de Latitude 8º 58’ 14” S e Longitude o nível médio das águas do mar. Finalmente 1.partindo deste ponto para a direcção Nordeste, seguindo a linha da costa até interceptar o ponto 2. As coordenadas acima citadas referem-se ao Datum de Camacupa no elipsóide de Clark 1880.
+ANEXO B
+O Presidente da República, José Eduardo dos Santos.
