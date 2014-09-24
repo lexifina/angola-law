@@ -1,0 +1,12 @@
+O Presidente da República, José Eduardo dos Santos.
+ANEXO I
+QUADRO DE PESSOAL A QUE SE REFERE O ARTIGO 30.º
+A. Quadro de Pessoal dos Serviços Centrais
+I - QUADRO DE PESSOAL DO REGIME GERAL
+II - QUADRO DE PESSOAL DO REGIME ESPECIAL
+B. Quadro de Pessoal dos Serviços Locais
+I - QUADRO DE PESSOAL DO REGIME GERAL
+II QUADRO DE PESSOAL DO REGIME ESPECIAL
+ANEXO II
+QUADRO DE PESSOAL A QUE SE REFERE O ARTIGO 31.º
+O Presidente da República, José Eduardo dos Santos.
