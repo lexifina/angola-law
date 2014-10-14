@@ -1,0 +1,2 @@
+Havendo necessidade de se criar no quadro constitucional em vigor e no âmbito do sistema financeiro uma nova entidade, sucessora das atribuições da Empresa Nacional de Lotarias de Angola, que seja o órgão regulador, supervisor e fiscalizador das actividades de jogos de fortuna ou azar e dotado de uma organização e mecanismos de intervenção mais eficazes ao cabal cumprimento das suas atribuições;
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
