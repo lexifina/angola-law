@@ -1,0 +1,8 @@
+- CAPÍTULO I (antes do art-004)
+- CAPÍTULO II (antes do anexo/art-003)
+- CAPÍTULO III (antes do anexo/art-009)
+- CAPÍTULO IV (antes do anexo/art-012)
+- SECÇÃO I (antes do anexo/art-012)
+- SECÇÃO II (antes do anexo/art-016)
+- CAPÍTULO V (antes do anexo/art-020)
+- CAPÍTULO VI (antes do anexo/art-022)
