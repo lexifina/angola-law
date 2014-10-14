@@ -1,0 +1,3 @@
+- SECÇÃO II TRIBUTAÇÃO INDIRECTA (antes do art-014)
+- SECÇÃO III PARTICIPANTES DOS OIC (antes do art-015)
+- CAPÍTULO II DISPOSIÇÕES FINAIS (antes do art-016)
