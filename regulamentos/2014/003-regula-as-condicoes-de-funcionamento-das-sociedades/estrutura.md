@@ -1,0 +1,4 @@
+- CAPÍTULO II PARTICIPAÇÕES QUALIFICADAS (antes do art-007)
+- CAPÍTULO III GOVERNAÇÃO SOCIETÁRIA (antes do art-009)
+- CAPÍTULO IV REGISTO (antes do art-018)
+- CAPÍTULO V DISPOSIÇÕES FINAIS (antes do art-022)
