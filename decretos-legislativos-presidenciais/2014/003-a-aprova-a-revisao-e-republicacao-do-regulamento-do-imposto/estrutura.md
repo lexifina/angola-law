@@ -1,0 +1,8 @@
+- CAPÍTULO I INCIDÊNCIA (antes do art-005)
+- CAPÍTULO II ISENÇÕES (antes do anexo/art-003)
+- CAPÍTULO III DETERMINAÇÃO DA MATÉRIA COLECTÁVEL (antes do anexo/art-006)
+- CAPÍTULO IV LIQUIDAÇÃO (antes do anexo/art-009)
+- CAPÍTULO V TAXAS (antes do anexo/art-011)
+- CAPÍTULO VI PAGAMENTO (antes do anexo/art-012)
+- CAPÍTULO VII FISCALIZAÇÃO (antes do anexo/art-013)
+- CAPÍTULO VIII PENALIDADES, RECLAMAÇÃO E RECURSO (antes do anexo/art-017)
