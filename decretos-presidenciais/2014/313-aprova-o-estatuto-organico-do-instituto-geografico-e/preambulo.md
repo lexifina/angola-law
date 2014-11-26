@@ -1,0 +1,2 @@
+Havendo necessidade de se adequar o Estatuto Orgânico do Instituto Geográfico e Cadastral de Angola - IGCA, ao novo Regime Jurídico sobre os Institutos Públicos, nos termos do n.º 1 do artigo 42.º do Decreto Legislativo Presidencial n.º 2/13, de 25 de Junho;
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
