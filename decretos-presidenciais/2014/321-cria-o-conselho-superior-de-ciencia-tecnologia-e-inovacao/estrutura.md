@@ -1,0 +1,4 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-004)
+- CAPÍTULO II MEMBROS (antes do anexo/art-003)
+- CAPÍTULO III ORGANIZAÇÃO E FUNCIONAMENTO (antes do anexo/art-009)
+- CAPÍTULO IV DISPOSIÇÃO FINAL E TRANSITÓRIA (antes do anexo/art-018)
