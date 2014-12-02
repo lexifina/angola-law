@@ -1,0 +1,7 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-004)
+- CAPÍTULO II SOBRE A COOPERAÇÃO (antes do anexo/art-002)
+- CAPÍTULO III SOBRE O REGRESSO VOLUNTÁRIO AO PAÍS DE ORIGEM (antes do anexo/art-004)
+- CAPÍTULO IV DO REGRESSO NÃO VOLUNTÁRIO (antes do anexo/art-007)
+- CAPÍTULO V DA PROTECÇÃO DOS DADOS PESSOAIS (antes do anexo/art-008)
+- CAPÍTULO VI MECANISMO DE SEGUIMENTO (antes do anexo/art-010)
+- CAPÍTULO VII DAS DISPOSIÇÕES FINAIS (antes do anexo/art-015)
