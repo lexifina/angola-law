@@ -1,0 +1,2 @@
+Considerando a necessidade de se adequar o Estatuto Orgânico do Conselho Nacional de Carregadores ao Decreto Legislativo Presidencial n.º 2/13, de 25 de Junho, sobre a Criação, Estruturação e Funcionamento dos Institutos Públicos: Tendo em conta o disposto no Estatuto Orgânico do Ministério dos Transportes:
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º da Constituição da República de Angola, o seguinte:
