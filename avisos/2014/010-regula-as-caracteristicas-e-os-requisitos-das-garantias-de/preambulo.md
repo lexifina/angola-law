@@ -1,0 +1,1 @@
+Considerando a importância do correcto enquadramento das garantias recebidas, para fins prudenciais, tendo em conta as características e natureza do garante ou prestador: Nos termos das disposições constantes na Lei do Banco Nacional de Angola e na Lei das Instituições Financeiras, determino:
