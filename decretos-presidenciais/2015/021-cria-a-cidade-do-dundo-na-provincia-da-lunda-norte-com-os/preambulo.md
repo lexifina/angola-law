@@ -1,0 +1,5 @@
+Considerando que o desenvolvimento do espaço urbano da Província da Lunda-Norte, onde se vai implantar a nova Cidade do Dundo, impõe a concessão do respectivo foral: Tendo em conta que a concessão do foral e criação da Cidade do Dundo visa, entre outros objectivos, garantir a resolução de problemas de expansão, renovação, recuperação e reordenamento urbano:
+Considerando que é objectivo do Executivo a reformulação e uniformização da estruturação dos órgãos locais, de forma a criar um modelo organizacional que permita uma maior racionalidade orgânica-funcional e de recursos humanos nele integrados e tornar-se num dispositivo normativo orientador das melhores soluções para a futura Administração Autárquica, nos termos do disposto no artigo 101.º da Lei n.º 17/10, de 29 de Julho: Atendendo à necessidade de definir as unidades organizacionais e de estabelecer a divisão administrativa decorrentes da criação da Cidade do Dundo na Província da Lunda-Norte.
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
+CAPÍTULO I
+DISPOSIÇÕES GERAIS
