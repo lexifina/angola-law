@@ -1,0 +1,11 @@
+O Presidente da República, José Eduardo dos Santos.
+ANEXO I
+QUADRO DE PESSOAL A QUE SE REFERE O ARTIGO 22.º
+REGIME GERAL
+ANEXO II
+QUADRO DE PESSOAL A QUE SE REFERE O ARTIGO 22.º
+REGIME ESPECIAL
+Carreira de Professores
+ANEXO III
+ORGANIGRAMA A QUE SE REFERE O ARTIGO 22.°
+O Presidente da República, José Eduardo dos Santos.
