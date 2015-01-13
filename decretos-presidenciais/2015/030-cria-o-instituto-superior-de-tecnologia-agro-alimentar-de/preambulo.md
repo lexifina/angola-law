@@ -1,0 +1,2 @@
+Havendo necessidade de se criar o Instituto Superior de Tecnologia Agro-Alimentar de Malanje, cuja missão é formar especialmente quadros nacionais com grau de bacharel, licenciado, mestre e doutor, bem como realizar a investigação científica no Sector Agro-Industrial, com o objectivo de participar de forma activa no desenvolvimento desse ramo da ciência e consequentemente na modernização do País;
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
