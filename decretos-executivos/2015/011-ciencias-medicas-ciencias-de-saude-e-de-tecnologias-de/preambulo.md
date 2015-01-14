@@ -1,0 +1,3 @@
+Considerando que o Exame Final nos Cursos de Ciências Médicas, Ciências da Saúde e Tecnologias de Saúde constitui uma avaliação aos estudantes para a constatação da performance dos objectivos finais dos cursos dos futuros profissionais desta área de conhecimento;
+Havendo necessidade de se harmonizar metodologias para a organização e realização de Exame Final nos Cursos de Ciências Médicas e de Saúde;
+Em conformidade com os poderes delegados pelo Presidente da República, nos termos do artigo 137.º da Constituição da República de Angola, e de acordo com o disposto no n.os 2 e 4 do Artigo 2.º do Decreto Presidencial n.º 6/10, de 24 de Fevereiro, determino:
