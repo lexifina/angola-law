@@ -1,0 +1,3 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-004)
+- CAPÍTULO II REGISTO DE EMPRESAS (antes do anexo/art-003)
+- CAPÍTULO III DAS SANÇÕES (antes do anexo/art-009)
