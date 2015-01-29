@@ -1,0 +1,5 @@
+- CAPÍTULO I NATUREZA E ATRIBUIÇÕES (antes do art-004)
+- CAPÍTULO II ORGANIZAÇÃO (antes do anexo/art-002)
+- CAPÍTULO III DO QUADRO DE PESSOAL E ORGANIGRAMA (antes do anexo/art-004)
+- CAPÍTULO IV MODO DE FUNCIONAMENTO (antes do anexo/art-007)
+- CAPÍTULO IV DISPOSIÇÕES FINAIS (antes do anexo/art-010)
