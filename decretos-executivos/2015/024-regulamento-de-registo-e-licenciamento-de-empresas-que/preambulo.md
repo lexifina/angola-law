@@ -1,0 +1,3 @@
+Havendo necessidade de se regulamentar o registo e licenciamento das empresas que exercem actividades nas áreas de resíduos, tratamento de águas residuais, nos termos definidos no Decreto Presidencial n.º 190/12, de 24 de Agosto, que aprova o Regulamento de Gestão de Resíduos;
+Reconhecendo a legalidade dos formulários para o registo de empresas que exercem actividades nas áreas de resíduos, tratamento de águas e águas residuais;
+Em conformidade com os poderes delegados pelo Presidente da República de Angola, nos termos do artigo 137.º da Constituição da República de Angola, combinado com o artigo 2.º do Decreto Presidencial n.º 6/10, de 24 de Fevereiro, determino:
