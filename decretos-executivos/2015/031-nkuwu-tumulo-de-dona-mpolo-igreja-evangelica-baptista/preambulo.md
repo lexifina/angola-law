@@ -1,0 +1,3 @@
+Considerando que Mbanza Kongo, capital do antigo Reino do Kongo, é uma das mais antigas e representativas urbanizações vivas na África Subsariana abaixo do Equador;
+Havendo necessidade de se promover o reconhecimento do Património Histórico, Arquitectónico, Arqueológico e Cultural situado naquela histórica cidade;
+Em conformidade com os poderes delegados pelo Presidente da República, nos termos do artigo 137.º da Constituição da República de Angola, e de acordo com o artigo 2.º do Decreto Presidencial n.º 6/10, de 24 de Fevereiro, e no uso das faculdades que me são conferidas pelos artigos 8.º, 11.º e 19.º do Decreto Presidencial n.º 53/13, de 6 de Junho, determino:
