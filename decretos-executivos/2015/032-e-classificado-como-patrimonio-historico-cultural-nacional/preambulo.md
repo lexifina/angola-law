@@ -1,0 +1,3 @@
+Considerando que a Igreja da Missão de Santo António do Mpinda, inaugurada em 17 de Outubro de 1943, é um dos mais interessantes exemplares da arquitectura religiosa do Século XX que subsiste em Angola;
+Havendo necessidade de se promover o seu reconhecimento como um monumento histórico-cultural nacional, de acordo com o carácter matricial e extensão bem;
+Em conformidade com os poderes delegados pelo Presidente da República, nos termos do artigo 137.º da Constituição da República de Angola, e de acordo com o artigo 2.º do Decreto Presidencial n.º 6/10, de 24 de Fevereiro, e no uso das faculdades que me são conferidas pelos artigos 8.º, 11.º e 19.º do Decreto Presidencial n.º 53/13, de 6 de Junho, determino:
