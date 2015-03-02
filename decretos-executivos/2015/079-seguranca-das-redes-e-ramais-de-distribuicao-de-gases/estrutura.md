@@ -1,0 +1,7 @@
+- CAPÍTULO I PROJECTO (antes do anexo/art-003)
+- CAPÍTULO II CONSTRUÇÃO (antes do anexo/art-009)
+- SECÇÃO I TUBAGEM DE AÇO (antes do anexo/art-010)
+- SECÇÃO II TUBAGEM DE POLIETILENO (antes do anexo/art-018)
+- SECÇÃO II COLOCAÇÃO DE TUBAGEM (antes do anexo/art-024)
+- SECÇÃO IV ENSAIOS EM OBRA (antes do anexo/art-030)
+- CAPÍTULO III EXPLORAÇÃO E MANUTENÇÃO DAS REDES E RAMAIS DE (antes do anexo/art-034)
