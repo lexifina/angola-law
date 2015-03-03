@@ -1,0 +1,2 @@
+Considerando a necessidade do estabelecimento de disposições técnicas sobre o projecto, a construção, exploração e a manutenção das instalações de gás combustível e a instalação dos aparelhos a gás em edifícios;
+Em conformidade com os poderes delegados pelo Presidente da República, nos termos do artigo 137.º da Constituição da República de Angola, e do artigo 88.º do Decreto Presidencial n.º 132/13, de 5 de Setembro, determino:
