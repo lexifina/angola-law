@@ -1,0 +1,4 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-004)
+- CAPÍTULO II COMPOSIÇÃO E COMPETÊNCIAS (antes do anexo/art-003)
+- CAPÍTULO III REUNIÕES (antes do anexo/art-008)
+- CAPÍTULO IV DISPOSIÇÕES FINAIS (antes do anexo/art-011)
