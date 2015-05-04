@@ -1,0 +1,3 @@
+Considerando que a Reserva do Tesouro comporta recursos decorrentes, por um lado, da geração de superavits fiscais e, por outro lado, do diferencial do preço de petróleo: Tendo em conta que a reserva do diferencial do preço do petróleo é utilizada para a finalidade de estabilização fiscal: Havendo necessidade de se estabelecer, com clareza, as condições de movimentação da reserva do diferencial do preço de petróleo:
+O Presidente da República decreta, nos termos da alínea l) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, conjugados com o artigo 42.º da Lei n.º 15/10, de 14 de Junho - Lei-Quadro do Orçamento Geral do Estado, o seguinte:
+REGRAS DE MOVIMENTAÇÃO DOS RECURSOS PARA A ESTABILIZAÇÃO FISCAL
