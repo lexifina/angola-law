@@ -1,0 +1,4 @@
+A presente Lei tem por objectivo proceder à revisão pontual da actual divisão político- administrativa da Província da Lunda-Norte, considerando as actuais necessidades tanto das populações como da Administração, resultantes dos progressos verificados no domínio económico e social. Impõe-se, pois, a necessidade de alteração dos limites do Município de Chitato, constantes do n.º 1 do artigo 5.º do Decreto n.º 84/78, de 4 de Julho, desanexando dele a Comuna do Lóvua, elevando-a à categoria de município, por estarem reunidos os requisitos para o efeito, mantendo os limites actuais em conformidade com o disposto no n.º 2 do artigo 5.º do Decreto acima citado. A Assembleia Nacional aprova, por mandato do Povo, nos termos da alínea f) do artigo 161.º e da alínea d) do n.º 2 do artigo 166.º, ambos da Constituição da República de Angola, a seguinte:
+LEI DE ALTERAÇÃO DA DIVISÃO POLÍTICO-ADMINISTRATIVA DA PROVÍNCIA DA LUNDA-NORTE
+CAPÍTULO I
+DISPOSIÇÕES GERAIS
