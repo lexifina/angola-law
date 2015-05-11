@@ -1,0 +1,4 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-004)
+- CAPÍTULO II ACTIVIDADE AVÍCOLA (antes do anexo/art-009)
+- CAPÍTULO III BIOSSEGURANÇA SANITÁRIA (antes do anexo/art-013)
+- CAPÍTULO IV DISPOSIÇÕES FINAIS E TRANSITÓRIAS (antes do anexo/art-021)
