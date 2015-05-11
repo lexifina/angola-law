@@ -1,0 +1,2 @@
+Havendo necessidade de se estabelecer as normas que regulam o processo de classificação, embalagem, transporte e inspecção de ovos, no âmbito da implementação das medidas higio- sanitárias decorrentes da Lei n.º 4/04, de 13 de Agosto - Lei de Sanidade Animal e do Decreto n.º 70/08, de 11 de Agosto, que aprova o seu Regulamento;
+O Presidente da República decreta, nos termos da alínea l) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
