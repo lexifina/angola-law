@@ -1,0 +1,2 @@
+Havendo necessidade de se regulamentar o exercício da actividade das explorações pecuárias nos termos da Lei n.º 4/04, de 13 de Agosto - Lei de Sanidade Animal e do regulamento da referida Lei, aprovada pelo Decreto n.º 70/08, de 11 de Agosto:
+O Presidente da República decreta, nos termos da alínea l) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
