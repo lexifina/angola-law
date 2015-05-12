@@ -1,0 +1,6 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-004)
+- CAPÍTULO II EXPOSIÇÕES, FEIRAS E LEILÕES (antes do anexo/art-006)
+- CAPÍTULO III EXIGÊNCIAS SANITÁRIAS E ASSISTÊNCIA VETERINÁRIA (antes do anexo/art-008)
+- CAPÍTULO IV EXPOSIÇÃO E VENDA (antes do anexo/art-011)
+- CAPÍTULO V CONCLUSÃO DO EVENTO E RETIRADA DOS ANIMAIS (antes do anexo/art-016)
+- CAPÍTULO VI DISPOSIÇÃO FINAL (antes do anexo/art-017)
