@@ -1,0 +1,5 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-004)
+- CAPÍTULO II ORGANIZAÇÃO EM GERAL (antes do anexo/art-003)
+- CAPÍTULO III ACÇÃO INSPECTIVA (antes do anexo/art-010)
+- CAPÍTULO IV ESTATUTO DO INSPECTOR DO MINISTÉRIO DA ASSISTÊNCIA E (antes do anexo/art-014)
+- CAPÍTULO V DISPOSIÇÕES FINAIS (antes do anexo/art-017)
