@@ -1,0 +1,2 @@
+Considerando que através do Decreto Presidencial n.º 89/13, de 19 de Junho, foi aprovado o Estatuto Orgânico do Fundo Soberano de Angola, com vista a definir a sua forma de organização e funcionamento; Havendo necessidade de se proceder a um ajustamento na estrutura orgânica do Fundo Soberano de Angola, bem como no respectivo quadro de pessoal, de modo a aumentar os seus níveis de eficiência;
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
