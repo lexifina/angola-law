@@ -1,0 +1,2 @@
+- CAPÍTULO II ORGANIZAÇÃO (antes do art-002)
+- CAPÍTULO II DISPOSIÇÕES FINAIS (antes do art-010)
