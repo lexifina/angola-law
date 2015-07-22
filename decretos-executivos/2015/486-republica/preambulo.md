@@ -1,0 +1,5 @@
+A Secretaria-Geral do Presidente da República reconhece, no seu arquivo, um recurso da sua actividade administrativa e um fundamento da memória e identidade da Instituição.
+Deste modo, no prosseguimento da sua política de modernização dos Serviços, sentiu a necessidade de elaborar um Regulamento que constituísse uma base legal do Arquivo da Secretaria-Geral do Presidente da República, garantindo a valorização e preservação do acervo documental como património da instituição, definindo os princípios de organização, classificação, inventariação, conservação, difusão e acesso a esse património.
+documentos;
+Assim;
+Nos termos do artigo 137.º da Constituição da República de Angola, e de acordo com o disposto no n.º 2 do artigo 15.º do Decreto Legislativo Presidencial n.º 5/12, de 15 de Outubro, que aprova a Organização e o Funcionamento dos Órgãos Auxiliares do Presidente da República, conjugado com o n.º 2 do artigo 26.º, e do n.º 4 do artigo 28.º, ambos do Decreto Presidencial n.º 193/13, de 20 de Novembro, que aprova o Estatuto Orgânico sobre a Organização e o Funcionamento da Casa Civil e da Secretaria-Geral do Presidente da República, determino:
