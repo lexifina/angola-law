@@ -1,0 +1,7 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-004)
+- CAPÍTULO II ADMISSÃO, DIREITOS E DEVERES (antes do anexo/art-008)
+- CAPÍTULO III ORGANIZAÇÃO E FUNCIONAMENTO EM GERAL (antes do anexo/art-014)
+- SECÇÃO I DOS ÓRGÃOS (antes do anexo/art-015)
+- SECÇÃO II (antes do anexo/art-023)
+- SECÇÃO III GESTÃO PATRIMONIAL (antes do anexo/art-027)
+- CAPÍTULO IV DISPOSIÇÕES FINAIS (antes do anexo/art-030)
