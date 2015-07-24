@@ -1,0 +1,5 @@
+Tendo em conta que a realidade da sociedade angolana impor a criação de mecanismos, metodologias e meios para o combate do consumo de drogas e substâncias tóxicas materializadas pelo Executivo Angolano por via do Instituto Nacional de Luta Anti-Drogas;
+Havendo por essa razão a necessidade de se formalizar a decisão que aprova o instrumento jurídico que regulamente os Centros de Reabilitação e Reinserção dos Toxicodependentes em
+Angola, que permite a criação de um sistema adequado e eficiente de implementação da política geral de combate às drogas e as toxicodependências;
+Em conformidade com os poderes delegados pelo Presidente da República, nos termos do n.º 3 do artigo 137.º da Constituição da República de Angola, e do disposto no artigo 2.º do Decreto
+Presidencial n.º 6/10, de 24 de Fevereiro - Decreto Presidencial sobre a Delegação de Poderes dos Ministros de Estado e Ministros, conjugado com estipulado na alínea h) do artigo 6.º do Decreto Presidencial n.º 231/13, de 30 de Dezembro, determino:
