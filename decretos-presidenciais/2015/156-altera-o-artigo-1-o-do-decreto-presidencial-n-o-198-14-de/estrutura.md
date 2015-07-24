@@ -1,0 +1,6 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-005)
+- CAPÍTULO II ÓRGÃOS E SERVIÇOS DA ADMINISTRAÇÃO DA CIDADE DO KILAMBA (antes do anexo/art-009)
+- SECÇÃO I ÓRGÃOS DE GESTÃO (antes do anexo/art-009)
+- SECÇÃO II SERVIÇOS DE APOIO TÉCNICOS (antes do anexo/art-013)
+- SECÇÃO III SERVIÇOS DE APOIO INSTRUMENTAL (antes do anexo/art-030)
+- CAPÍTULO III DISPOSIÇÕES FINAIS (antes do anexo/art-031)
