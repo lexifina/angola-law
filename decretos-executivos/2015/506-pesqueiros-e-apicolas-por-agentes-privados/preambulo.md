@@ -1,0 +1,9 @@
+Considerando a necessidade de promoção do estabelecimento de uma rede de comércio rural nacional, com grossistas e retalhistas, capaz de assegurar os consumos dos camponeses e das suas produções, bem como o escoamento dos seus excedentes;
+Considerando que a criação de centros de recolha da produção interna nas zonas de maior concentração de actividade rural e agro-industrial, capazes de recepcionar, tratar, armazenar e conservar, bem como distribuir localmente ou para os grandes centros comerciais, constitui prioridade do País;
+Considerando igualmente que a materialização do Programa de Aquisição de Produtos AgroPecuários, incluindo o seu escoamento, distribuição e inserção nas redes de comercialização, inscreve-se na Estratégia Nacional de Comércio Rural e Empreendedorismo, aprovada pelo
+Decreto Presidencial n.º 28/14, de 11 de Fevereiro, e constitui-se num conjunto de acções que visam fomentar o crescimento e o desenvolvimento do comércio de produtos agro-pecuários no meio rural;
+Tendo em conta que, para o estabelecimento da referida estratégia, intervêm parcerias públicas-privadas como modelo para a promoção da instalação e exploração das infra-estruturas logísticas que garantam a recepção, o armazenamento, a conservação e a distribuição da produção interna (agrícola e industrial) nas zonas de maior concentração;
+Convindo regular e disciplinar a actividade dos operadores do processo de aquisição da produção rural nacional no âmbito do PAPAGRO, de forma a adequá-la à realidade actual e à dinâmica que se pretende com a implementação descentralizada da ENACRE e em harmonia com o disposto na Lei das Actividades Comerciais;
+Em conformidade com os poderes delegados pelo Presidente da República, nos termos do artigo
+137.º da Constituição da República de Angola, conjugado com o n.º 1 do artigo 6.º do Decreto
+Presidencial n.º 93/14, de 29 de Abril, determino:
