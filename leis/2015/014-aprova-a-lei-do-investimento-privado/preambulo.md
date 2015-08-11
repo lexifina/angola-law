@@ -1,0 +1,5 @@
+O regime vigente sobre o investimento privado encontra-se desajustado em relação à dinâmica que este importante elemento das políticas de fomento e atracção do investimento directo estrangeiro, acarreta para o desenvolvimento económico do País. O investimento privado, a par do investimento público, continua a ser uma aposta estratégica do Estado, para a captação e mobilização de recursos humanos, financeiros, materiais e tecnológicos, com vista ao desenvolvimento económico e social do País, à diversificação da economia ao aumento da competitividade da economia, ao crescimento da oferta de emprego e à melhoria das condições de vida das populações. Atendendo à necessidade de se desburocratizar o procedimento para a admissão do investimento, bem como adequar o sistema de incentivos e benefícios fiscais e aduaneiros à actual dinâmica económica do País, tornando-as mais atractivas ao investidor:
+A Assembleia Nacional aprova, por mandato do povo, nos termos do n.º 2 do artigo 165.º e da alínea d) do n.º 2 do artigo 166.º, ambos da Constituição da República de Angola, a seguinte:
+LEI DO INVESTIMENTO PRIVADO
+CAPÍTULO I
+DISPOSIÇÕES GERAIS
