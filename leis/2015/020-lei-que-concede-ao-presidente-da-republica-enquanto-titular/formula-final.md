@@ -1,0 +1,5 @@
+Vista e aprovada pela Assembleia Nacional, em Luanda, aos 22 de Julho de 2015.
+O Presidente da Assembleia Nacional, Fernando da Piedade Dias dos Santos.
+Promulgada aos 12 de Agosto de 2015.
+- Publique-se.
+O Presidente da República, JOSÉ EDUARDO DOS SANTOS.
