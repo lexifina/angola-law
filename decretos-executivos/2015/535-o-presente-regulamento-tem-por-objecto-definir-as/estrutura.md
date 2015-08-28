@@ -1,0 +1,7 @@
+- CAPÍTULO II ORGANIZAÇÃO EM GERAL (antes do art-005)
+- CAPÍTULO III ÓRGÃOS E COMPETÊNCIAS (antes do art-006)
+- SECÇÃO I ÓRGÃOS DE GESTÃO (antes do art-006)
+- SECÇÃO II SERVIÇOS DE APOIO AGRUPADOS (antes do art-012)
+- SECÇÃO III SERVIÇOS EXECUTIVOS CENTRAIS (antes do anexo/art-009)
+- SECÇÃO IV SERVIÇOS EXECUTIVOS LOCAIS (antes do anexo/art-020)
+- CAPÍTULO IV DISPOSIÇÕES FINAIS (antes do anexo/art-024)
