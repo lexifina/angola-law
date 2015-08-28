@@ -1,0 +1,4 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-005)
+- CAPÍTULO II ESPECIFICAÇÕES DE LUBRIFICANTES (antes do anexo/art-002)
+- CAPÍTULO III FISCALIZAÇÃO E INFRACÇÕES (antes do anexo/art-012)
+- CAPÍTULO IV REGIME EXCEPCIONAL (antes do anexo/art-014)
