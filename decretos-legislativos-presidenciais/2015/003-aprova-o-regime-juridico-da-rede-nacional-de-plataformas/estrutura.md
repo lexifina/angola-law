@@ -1,0 +1,6 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-004)
+- CAPÍTULO II PLATAFORMAS LOGÍSTICAS (antes do anexo/art-003)
+- CAPÍTULO III PROCEDIMENTO (antes do anexo/art-020)
+- CAPÍTULO IV REGIME CONTRATUAL (antes do anexo/art-030)
+- CAPÍTULO V ACTIVIDADE NAS PLATAFORMAS LOGÍSTICAS (antes do anexo/art-036)
+- CAPÍTULO VI DISPOSIÇÃO FINAL (antes do anexo/art-037)
