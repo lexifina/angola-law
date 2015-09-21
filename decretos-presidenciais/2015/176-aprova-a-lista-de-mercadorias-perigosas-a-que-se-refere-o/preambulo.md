@@ -1,0 +1,2 @@
+Considerando que o Decreto Presidencial n.º 195/12, de 29 de Agosto, que aprova o Regulamento do Transporte Rodoviário de Mercadorias Perigosas, deixou omissa a Lista Descritiva de Mercadorias Perigosas, a que se refere o Quadro A do Subcapítulo 3.2.1. do Capítulo 3.2. da Parte 3 do seu Anexo: Havendo necessidade de se aprovar a referida lista, integrando-a no presente Diploma:
+O Presidente da República decreta, nos termos da alínea l) do artigo 120.º e do n.º 3 do artigo 125.º da Constituição da República de Angola, o seguinte:
