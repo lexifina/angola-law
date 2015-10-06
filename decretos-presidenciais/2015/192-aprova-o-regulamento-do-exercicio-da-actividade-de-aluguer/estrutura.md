@@ -1,0 +1,6 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-004)
+- CAPÍTULO II ACESSO À ACTIVIDADE (antes do anexo/art-002)
+- CAPÍTULO III CONDIÇÕES DOS CONTRATOS DE ALUGUER (antes do anexo/art-012)
+- CAPÍTULO IV TAXAS (antes do anexo/art-018)
+- CAPÍTULO V Infracções e Sanções (antes do anexo/art-019)
+- CAPÍTULO V DISPOSIÇÕES FINAIS E TRANSITÓRIAS (antes do anexo/art-025)
