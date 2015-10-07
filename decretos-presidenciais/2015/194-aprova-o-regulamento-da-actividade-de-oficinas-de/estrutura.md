@@ -1,0 +1,5 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-004)
+- CAPÍTULO II LICENCIAMENTO DAS OFICINAS E INSTALAÇÕES AFINS (antes do anexo/art-004)
+- CAPÍTULO III INFRACÇÕES (antes do anexo/art-013)
+- CAPÍTULO IV TAXAS DEVIDAS (antes do anexo/art-020)
+- CAPÍTULO V DISPOSIÇÕES FINAIS E TRANSITÓRIAS (antes do anexo/art-021)

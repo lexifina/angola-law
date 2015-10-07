@@ -1,0 +1,2 @@
+Considerando que o Decreto n.º 11/81, de 13 de Março, que regulamenta a actividade de oficinas de equipamentos rodoviários e instalações afins, revela-se material e formalmente desactualizado, face ao novo quadro legal e constitucional em vigor; Havendo necessidade de definir um novo regime de acesso e de exercício dessa actividade para ajustá-lo ao contexto socioeconómico do País;
+O Presidente da República decreta, nos termos da alínea l) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
