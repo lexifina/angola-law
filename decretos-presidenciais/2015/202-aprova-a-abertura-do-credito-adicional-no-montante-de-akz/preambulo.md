@@ -1,0 +1,2 @@
+Tendo em conta que o artigo 27.º da Lei n.º 15/10, de 14 de Julho - Lei Quadro do Orçamento Geral do Estado, determina que os créditos suplementares especiais autorizados por Lei são abertos por Decreto Presidencial: Havendo necessidade de se proceder à autorização de Crédito Adicional no Orçamento Geral do Estado 2015, para o suporte das despesas de funcionamento do Secretariado do Conselho de Ministros:
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
