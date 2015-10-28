@@ -1,0 +1,4 @@
+137.º da Constituição da República de Angola, e de acordo com o artigo 2.º, nas suas alíneas g) e o) do Decreto Presidencial n.º 121/13, de 23 de Agosto, determino:
+Havendo necessidade de criação de normas e adopção de medidas normativas adequadas à prossecução das políticas da justiça definidas pelo Executivo, bem como assegurar o estudo, elaboração e acompanhamento da execução das medidas normativas integradas na área da justiça;
+Considerando ser útil fazer uma gestão eficiente, racional e equilibrada das viaturas, no âmbito do Projecto da Massificação, por parte da Comissão da Massificação do Registo Civil e Atribuição do Bilhete de Identidade e, visando, a boa gestão dos meios disponibilizados pelo
+Executivo Angolano, urge, assim definir um regime jurídico que discipline o uso das viaturas afectas a este Projecto.
