@@ -1,0 +1,8 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-004)
+- CAPÍTULO II ESTRUTURA ORGÂNICA (antes do anexo/art-006)
+- CAPÍTULO III ESTRUTURA INTERNA (antes do anexo/art-010)
+- SECÇÃO I SERVIÇOS DE APOIO AGRUPADOS (antes do anexo/art-010)
+- SECÇÃO II SERVIÇOS EXECUTIVOS (antes do anexo/art-013)
+- SECÇÃO III SERVIÇOS PROVINCIAIS (antes do anexo/art-017)
+- CAPÍTULO IV GESTÃO PATRIMONIAL E FINANCEIRA (antes do anexo/art-018)
+- CAPÍTULO V DISPOSIÇÕES FINAIS (antes do anexo/art-023)
