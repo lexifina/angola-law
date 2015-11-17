@@ -1,0 +1,7 @@
+A titularização de activos consiste numa operação que implica a agregação de um conjunto de direitos, a sua autonomização e transferência para uma instituição adquirente que, por sua vez, procederá à emissão de valores mobiliários com vista ao financiamento desta operação: Considerando que as vantagens da titularização estendem-se a todos os intervenientes desta operação, assegurando uma alternativa de investimento aos subscritores dos valores mobiliários emitidos, uma forma de flexibilização da actividade, de redução do risco de crédito e, bem assim, de redução dos custos de financiamento por parte das entidades cedentes e, por último, uma possibilidade de aproveitamento de activos que de outra forma seriam subaproveitados: Tendo em conta que se revela necessário um regime jurídico dos organismos de investimento colectivo de titularização de activos, em especial que crie e regule novos actores do mercado como é o caso das sociedades de investimento de titularização e dos fundos de investimento de titularização:
+O Presidente da República decreta, no uso da autorização legislativa concedida pela Assembleia Nacional ao abrigo da Lei n.º 20/15, de 21 de Agosto, e nos termos do n.º 2 do artigo 99.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
+REGIME JURÍDICO DOS ORGANISMOS DE INVESTIMENTO COLECTIVO DE TITULARIZAÇÃO DE ACTIVOS
+CAPÍTULO I
+DISPOSIÇÕES GERAIS
+SECÇÃO I
+REGIME GERAL
