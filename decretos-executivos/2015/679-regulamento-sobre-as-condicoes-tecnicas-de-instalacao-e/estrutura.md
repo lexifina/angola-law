@@ -1,0 +1,8 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-004)
+- CAPÍTULO II ORGANIZAÇÃO E FUNCIONAMENTO (antes do anexo/art-004)
+- SECÇÃO I ORGANIZAÇÃO (antes do anexo/art-004)
+- SECÇÃO II FUNCIONAMENTO (antes do anexo/art-007)
+- SECÇÃO III QUADRO DE PESSOAL (antes do anexo/art-012)
+- CAPÍTULO III ADMISSÃO DAS CRIANÇAS (antes do anexo/art-020)
+- CAPÍTULO IV CONDIÇÕES DO EQUIPAMENTO (antes do anexo/art-023)
+- CAPÍTULO V DISPOSIÇÕES FINAIS E TRANSITÓRIAS (antes do anexo/art-031)
