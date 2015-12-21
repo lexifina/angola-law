@@ -1,0 +1,5 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-004)
+- CAPÍTULO II PROCEDIMENTOS (antes do anexo/art-006)
+- SECÇÃO I INSCRIÇÃO, AVALIAÇÃO E DIAGNÓSTICO (antes do anexo/art-006)
+- SECÇÃO II MODIFICAÇÃO, SUSPENSÃO E EXTINÇÃO (antes do anexo/art-012)
+- CAPÍTULO III DISPOSIÇÕES FINAIS (antes do anexo/art-016)
