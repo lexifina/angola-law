@@ -1,0 +1,4 @@
+- CAPÍTULO I DA DEFINIÇÃO E DEPENDÊNCIA (antes do art-004)
+- CAPÍTULO II DAS ATRIBUIÇÕES E COMPETÊNCIAS (antes do anexo/art-001)
+- CAPÍTULO III DA ORGANIZAÇÃO EM GERAL (antes do anexo/art-004)
+- CAPÍTULO IV DISPOSIÇÕES FINAIS (antes do anexo/art-009)
