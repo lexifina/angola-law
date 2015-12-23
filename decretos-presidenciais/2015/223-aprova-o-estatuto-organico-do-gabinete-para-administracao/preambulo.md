@@ -1,0 +1,2 @@
+Havendo necessidade de se aprovar o Estatuto Orgânico do Gabinete para Administração das Bacias Hidrográficas do Cunene, Cubango e Cuvelai, de acordo com as regras de organização, estruturação e funcionamento dos Institutos Públicos, estabelecidas pelo Decreto Legislativo Presidencial n.º 2/13, de 25 de Junho:
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
