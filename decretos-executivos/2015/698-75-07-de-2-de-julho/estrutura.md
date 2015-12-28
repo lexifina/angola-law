@@ -1,0 +1,5 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS E DEFINIÇÕES (antes do art-004)
+- CAPÍTULO II ORGANIZAÇÃO E FUNCIONAMENTO (antes do anexo/art-003)
+- CAPÍTULO III COMPETÊNCIAS (antes do anexo/art-006)
+- CAPÍTULO IV DOTAÇÃO DO PESSOAL E REMUNERAÇÃO (antes do anexo/art-009)
+- CAPÍTULO V DISPOSIÇÕES FINAIS E TRANSITÓRIAS (antes do anexo/art-011)
