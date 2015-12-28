@@ -1,0 +1,4 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-004)
+- CAPÍTULO II ATRIBUIÇÕES GENÉRICAS E ESPECÍFICAS (antes do anexo/art-002)
+- CAPÍTULO III ORGANIZAÇÃO (antes do anexo/art-005)
+- CAPÍTULO IV DISPOSIÇÕES FINAIS (antes do anexo/art-017)
