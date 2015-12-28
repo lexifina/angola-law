@@ -1,0 +1,4 @@
+- CAPÍTULO I DEFINIÇÃO E ATRIBUIÇÕES (antes do art-004)
+- CAPÍTULO II ESTRUTURA (antes do anexo/art-002)
+- CAPÍTULO III COMPETÊNCIAS (antes do anexo/art-004)
+- CAPÍTULO V DISPOSIÇÕES FINAIS (antes do anexo/art-009)
