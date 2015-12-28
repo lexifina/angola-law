@@ -1,0 +1,3 @@
+- CAPÍTULO I DEFINIÇÃO E ATRIBUIÇÕES (antes do art-004)
+- CAPÍTULO II DA ORGANIZAÇÃO (antes do anexo/art-002)
+- CAPÍTULO III DISPOSIÇÕES FINAIS (antes do anexo/art-004)
