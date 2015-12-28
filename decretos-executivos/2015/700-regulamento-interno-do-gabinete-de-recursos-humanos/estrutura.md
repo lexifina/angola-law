@@ -1,0 +1,5 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS E DEFINIÇÕES (antes do art-003)
+- CAPÍTULO II DAS ATRIBUIÇÕES E COMPETÊNCIAS (antes do anexo/art-001)
+- CAPÍTULO III ORGANIZAÇÃO E FUNCIONAMENTO (antes do anexo/art-004)
+- SECÇÃO I ATRIBUIÇÕES POR DEPARTAMENTOS (antes do anexo/art-005)
+- CAPÍTULO V DISPOSIÇÕES FINAIS (antes do anexo/art-008)
