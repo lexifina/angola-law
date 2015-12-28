@@ -1,0 +1,4 @@
+- CAPÍTULO I DEFINIÇÕES E ATRIBUIÇÕES (antes do art-004)
+- CAPÍTULO II DA ORGANIZAÇÃO (antes do anexo/art-002)
+- CAPÍTULO III DA COMPETÊNCIA (antes do anexo/art-003)
+- CAPÍTULO IV DISPOSIÇÕES FINAIS E TRANSITÓRIAS (antes do anexo/art-007)
