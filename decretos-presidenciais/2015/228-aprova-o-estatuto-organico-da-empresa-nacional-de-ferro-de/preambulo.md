@@ -1,0 +1,2 @@
+Considerando a necessidade de adequação da estrutura da Empresa Nacional de Ferro de Angola-E.P., ao novo regime jurídico do Sector Empresarial Público, previsto na Lei n.º 11/13, de 3 de Setembro: Havendo a necessidade de garantir o pleno e eficaz funcionamento da empresa FERRANGOL- E.P. decorrente da sua elevação à categoria de Concessionária Nacional, de acordo com o Código Mineiro:
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
