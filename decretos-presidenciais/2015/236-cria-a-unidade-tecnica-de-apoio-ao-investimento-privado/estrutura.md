@@ -1,0 +1,5 @@
+- CAPÍTULO II DA ORGANIZAÇÃO EM GERAL (antes do art-004)
+- CAPÍTULO III DA ORGANIZAÇÃO EM ESPECIAL (antes do art-005)
+- CAPÍTULO IV ORGANIZAÇÃO EM GERAL DA UTAIP (antes do art-009)
+- CAPÍTULO V (antes do art-011)
+- CAPÍTULO VI DISPOSIÇÕES FINAIS (antes do art-012)
