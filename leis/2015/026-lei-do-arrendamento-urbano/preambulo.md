@@ -1,0 +1,4 @@
+O Decreto n.º 43.525, de 7 de Março de 1961 e o Código Civil que constituem as leis básicas que estabelecem o regime jurídico do arrendamento urbano em Angola, encontram-se desactualizados e desajustados à realidade constitucional e económico-social. Há, por isso, necessidade de se actualizar os referidos Diplomas Legais e adequá-los à actual realidade constitucional e económico e social e por esta via concretizar-se o direito à habitação e à qualidade de vida enquanto direito programático: Havendo necessidade de se repor o equilíbrio contratual entre os contratantes e por esta via garantir um maior número de alternativas no acesso à habitação: Nestes termos, ao abrigo da alínea c) do n.º 1 do artigo 165.º e da alínea d) do n.º 2 do artigo 166.º, ambos da Constituição da República de Angola, a Assembleia Nacional aprova a seguinte:
+LEI DO ARRENDAMENTO URBANO
+CAPÍTULO I ARRENDAMENTO URBANO EM GERAL
+SECÇÃO I DISPOSIÇÕES GERAIS
