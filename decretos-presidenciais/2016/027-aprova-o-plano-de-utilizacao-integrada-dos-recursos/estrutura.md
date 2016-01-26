@@ -1,0 +1,2 @@
+- Capítulo 4.3; (antes do art-004)
+- SECÇÃO I - Regime Geral SECÇÃO II - Usos Sujeitos à Licença ou Concessão SECÇÃO III - Águas SubterrâneasComo já ficou referido atrás no n.º 3 do Capítulo II. (antes do art-004)
