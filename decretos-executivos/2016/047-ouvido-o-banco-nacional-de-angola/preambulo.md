@@ -1,0 +1,3 @@
+Considerando-se que o Decreto Presidencial n.º 16/16, de 15 de Janeiro, autorizou o Ministro das Finanças a recorrer à emissão de Títulos da Dívida Pública Directa, denominados Bilhetes do Tesouro, para o financiamento do Orçamento Geral do Estado de 2016.
+Tendo em conta que o artigo 4.º do referido Decreto Presidencial refere que o Ministro das Finanças deve estabelecer por Decreto Executivo as demais normas complementares que se fizerem necessárias à implementação das medidas aprovadas naquele Diploma.
+Em conformidade com os poderes delegados pelo Presidente da República, nos termos do artigo 137.º da Constituição da República de Angola, e de acordo com o artigo 2.º do Decreto Presidencial n.º 6/10, de 24 de Fevereiro, combinado com o disposto na alínea d) do n.º 1 do
