@@ -1,0 +1,5 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-004)
+- CAPÍTULO II ORGANIZAÇÃO (antes do anexo/art-004)
+- CAPÍTULO III ORGANIZAÇÃO EM GERAL DA UTAIP (antes do anexo/art-009)
+- CAPÍTULO IV QUADRO DE PESSOAL E ORGANIGRAMA (antes do anexo/art-011)
+- CAPÍTULO V DISPOSIÇÕES FINAIS (antes do anexo/art-012)
