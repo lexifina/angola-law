@@ -1,0 +1,1 @@
+Feito em Luanda, aos 19 de Maio de 2015, em dois (2) exemplares igualmente autênticos nas Línguas Portuguesa e Espanhola, fazendo ambos textos igualmente fé. Ministro das Relações Exteriores pelo Governo da República de Angola, Georges Rebelo Pinto Chicoti Ministro das Relações Exteriores e Mobilidade Humana pelo Governo da República do Equador, Ricardo Patiño Aroca
