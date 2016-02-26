@@ -1,0 +1,8 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-004)
+- CAPÍTULO II ORGANIZAÇÃO E FUNCIONAMENTO (antes do anexo/art-003)
+- CAPÍTULO III DA ACTIVIDADE INSPECTIVA (antes do anexo/art-008)
+- SECÇÃO I PRINCÍPIOS DE ACTUAÇÃO (antes do anexo/art-008)
+- SECÇÃO II AUTO DE NOTÍCIA (antes do anexo/art-014)
+- CAPÍTULO IV ESTATUTO DOS INSPECTORES DA INDÚSTRIA (antes do anexo/art-020)
+- CAPÍTULO V PESSOAL E ORGANIGRAMA (antes do anexo/art-029)
+- CAPÍTULO VI DISPOSIÇÕES FINAIS E TRANSITÓRIAS (antes do anexo/art-030)
