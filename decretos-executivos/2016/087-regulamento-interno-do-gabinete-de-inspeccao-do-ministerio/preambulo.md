@@ -1,0 +1,2 @@
+Convindo adequar a organização e funcionamento do Gabinete de Inspecção do Ministério da Indústria, na sequência da aprovação do Estatuto Orgânico deste Ministério pelo Decreto Presidencial n.º 177/14, de 25 de Julho;
+Em conformidade com os poderes delegados pelo Presidente da República, nos termos do artigo 137.º da Constituição da República de Angola, e de acordo com o artigo 20.º do Decreto Presidencial n.º 177/14, de 25 de Julho, determino:
