@@ -1,0 +1,6 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-004)
+- CAPÍTULO II ACESSO AO TRABALHO (antes do anexo/art-003)
+- CAPÍTULO III GARANTIAS (antes do anexo/art-011)
+- CAPÍTULO IV FISCALIZAÇÃO E ACOMPANHAMENTO (antes do anexo/art-013)
+- CAPÍTULO V INFRACÇÕES E SANÇÕES (antes do anexo/art-015)
+- CAPÍTULO VI DISPOSIÇÕES FINAIS (antes do anexo/art-019)
