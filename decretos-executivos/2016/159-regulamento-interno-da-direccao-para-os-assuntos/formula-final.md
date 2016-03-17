@@ -1,0 +1,5 @@
+A Ministra, Rosa Luís de Sousa Micolo.
+SE REFERE O N.º 1 DO ARTIGO 9.º DO PRESENTE REGULAMENTO INTERNO
+REFERE DO ARTIGO 10.º DO PRESENTE REGULAMENTO INTERNO
+A Ministra,
+Rosa Luís de Sousa Micolo
