@@ -1,0 +1,6 @@
+- CAPÍTULO I NATUREZA E ATRIBUIÇÕES (antes do art-003)
+- CAPÍTULO II ORGANIZAÇÃO E FUNÇÕES (antes do anexo/art-002)
+- CAPÍTULO III DISPOSIÇÕES FINAIS (antes do anexo/art-007)
+- SECÇÃO I PROVIMENTO (antes do anexo/art-007)
+- SECÇÃO II DEVERES (antes do anexo/art-008)
+- SECÇÃO III DIREITOS (antes do anexo/art-009)
