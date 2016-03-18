@@ -1,0 +1,4 @@
+- CAPÍTULO I OBJECTO, DEFINIÇÃO E ATRIBUIÇÕES (antes do art-003)
+- CAPÍTULO II PRESIDÊNCIA E COMPOSIÇÃO (antes do anexo/art-003)
+- CAPÍTULO III PERIODICIDADE E FUNCIONAMENTO (antes do anexo/art-004)
+- CAPÍTULO IV DISPOSIÇÕES FINAIS (antes do anexo/art-008)
