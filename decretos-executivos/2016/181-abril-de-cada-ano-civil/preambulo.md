@@ -1,0 +1,3 @@
+Considerando que a Humanização é uma realidade em Angola desde o ano de 2010, consubstanciada no Programa Nacional de Humanização da Assistência na Saúde;
+Havendo necessidade de institucionalizar a Semana de Humanização para permitir, além de dar visibilidade ao Programa, mobilizar os Governos Provinciais e as Unidades Sanitárias Públicas e Privadas para a implementação e operacionalização do Programa Nacional de Humanização;
+Em conformidade com os poderes delegados pelo Presidente da República, nos termos do artigo 137.º da Constituição da República de Angola, e de acordo com o artigo 2.º do Decreto Presidencial n.º 6/10, de 24 de Fevereiro, determino:
