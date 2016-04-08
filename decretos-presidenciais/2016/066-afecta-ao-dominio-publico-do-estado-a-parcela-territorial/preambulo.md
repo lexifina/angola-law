@@ -1,0 +1,2 @@
+Havendo necessidade de, no âmbito do Programa Estratégico para o Sector da Defesa Nacional, classificar o terreno seleccionado como reserva do domínio público do Estado, de acordo com a alínea h) do n.º 1 dos artigos 29.º e 30.º da Lei n.º 9/04, de 9 Novembro - Lei de Terras:
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
