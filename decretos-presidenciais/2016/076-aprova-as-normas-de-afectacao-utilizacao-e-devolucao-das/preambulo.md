@@ -1,0 +1,4 @@
+Considerando ser necessário proceder à regulamentação da Lei n.º 18/10, de 6 de Agosto, do Património Público, designadamente, as normas de afectação, utilização e devolução das Casas de Função relativas ao património vinculado, conforme previsto no disposto no artigo 45.º do mencionado Diploma Legal:
+Considerando que é imperativa a existência de bens imóveis do domínio privado do Estado que possam estar afectos aos seus serviços ou a outras Entidades Públicas, bem como ser utilizados pelos seus funcionários ou agentes, em virtude do exercício das suas funções:
+Atendendo o disposto n.º 3 do artigo 45.º da Lei n.º 18/10, de 6 de Agosto.
+O Presidente da República decreta, nos termos da alínea l) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
