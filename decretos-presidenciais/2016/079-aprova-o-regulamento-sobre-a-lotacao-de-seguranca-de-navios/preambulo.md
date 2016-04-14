@@ -1,0 +1,2 @@
+Considerando que a Lei n.º 27/12, de 28 de Agosto, estabelece o Regime Jurídico da Marinha Mercante, dos Portos e das Actividades Económicas Exercidas no Sector Marítimo-Portuário: Atendendo que, nos termos do n.º 1 do artigo 57.º da referida lei, a lotação de segurança dos navios e embarcações é objecto de regulamentação especial:
+O Presidente da República decreta, nos termos da alínea 1) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
