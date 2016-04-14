@@ -1,0 +1,4 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-004)
+- CAPÍTULO II LOTAÇÃO DE SEGURANÇA (antes do anexo/art-004)
+- CAPÍTULO III TAXAS E PENALIDADES (antes do anexo/art-013)
+- CAPÍTULO IV DISPOSIÇÕES TRANSITÓRIAS (antes do anexo/art-019)
