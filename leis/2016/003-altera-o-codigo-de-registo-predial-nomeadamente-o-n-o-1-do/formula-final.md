@@ -1,0 +1,4 @@
+O Presidente da Assembleia Nacional, Fernando da Piedade Dias dos Santos.
+Promulgada aos 31 de Março de 2016.
+- Publique-se.
+O Presidente da República, José Eduardo dos Santos.
