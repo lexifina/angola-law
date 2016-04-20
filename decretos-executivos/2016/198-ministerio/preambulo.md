@@ -1,0 +1,3 @@
+Tendo sido criado, nos termos do disposto no Decreto Legislativo Presidencial n.º 8/15, de 29 de Dezembro, que altera o n.º 2 do artigo 13.º e procede ao aditamento ao artigo 20.º, ambos do Decreto Legislativo Presidencial n.º 3/13, de 23 de Agosto, o Gabinete de Comunicação Institucional e Imprensa nos distintos Departamentos Ministeriais Auxiliares do Titular do Poder Executivo;
+Sendo necessário aprovar o Regulamento Interno do Gabinete de Comunicação Institucional e Imprensa do Ministério dos Transportes;
+Em conformidade com os poderes delegados do Presidente da República, nos termos do artigo 137.º da Constituição da República de Angola, e de acordo com o artigo 22.º do Decreto Presidencial n.º 319/14, de 1 de Dezembro, determino:
