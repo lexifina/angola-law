@@ -1,0 +1,2 @@
+Havendo necessidade de se aumentar a cobertura médica urgente no País e assistência sanitária junto das comunidades: Considerando o investimento efectuado para a formação e capacitação de médicos disponíveis para trabalhar a nível dos ensinos primários e secundários: Havendo necessidade de se proceder ao enquadramento célere e menos burocrático de médicos do Serviço Nacional da Saúde:
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 5 do artigo 125.º, ambos da Constituição da República, o seguinte:
