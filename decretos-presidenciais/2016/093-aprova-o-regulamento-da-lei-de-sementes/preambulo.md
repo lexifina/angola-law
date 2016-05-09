@@ -1,0 +1,2 @@
+Considerando a necessidade de se regulamentar a Lei n.º 7/05, de 11 de Agosto - Lei de Sementes e consequentemente as actividades ligadas à produção, comercialização, importação e exportação de sementes e mudas de qualidade, por forma a contribuir para o aumento da produção agrícola e prevenir a entrada de sementes e mudas nocivas à agricultura no País;
+O Presidente da República decreta, nos termos da alínea l) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
