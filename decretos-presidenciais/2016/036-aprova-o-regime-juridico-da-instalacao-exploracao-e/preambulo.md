@@ -1,0 +1,2 @@
+Considerando que o actual quadro legal em vigor para os empreendimentos turísticos se encontra desajustado da realidade actual; Havendo necessidade de se promover o crescimento quantitativo e qualitativo, da oferta nacional em empreendimentos turísticos no âmbito da estratégia do Executivo para diversificação da economia; Atendendo a necessidade de revisão do sistema de classificação dos empreendimentos turísticos a fim de alcançarem os objectivos preconizados para o Sector da Hotelaria e Turismo;
+O Presidente da República decreta, nos termos da alínea l) do
