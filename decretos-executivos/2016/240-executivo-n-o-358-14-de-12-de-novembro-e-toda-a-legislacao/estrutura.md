@@ -1,0 +1,6 @@
+- CAPÍTULO I NATUREZA E ATRIBUIÇÕES (antes do art-004)
+- CAPÍTULO II ORGANIZAÇÃO E FUNCIONAMENTO (antes do anexo/art-002)
+- SECÇÃO I ORGANIZAÇÃO EM GERAL (antes do anexo/art-002)
+- SECÇÃO II ORGANIZAÇÃO EM ESPECIAL (antes do anexo/art-003)
+- CAPÍTULO III COMPETÊNCIAS DOS TITULARES DOS CARGOS DE DIRECÇÃO E CHEFIA (antes do anexo/art-011)
+- CAPÍTULO IV DISPOSIÇÕES FINAIS (antes do anexo/art-014)
