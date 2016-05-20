@@ -1,0 +1,5 @@
+O Ministro, João Baptista Borges.
+ANEXO I
+(A que se refere o n.º 1 do artigo 15.º do presente Regulamento)
+Quadro de Pessoal
+Organigrama
