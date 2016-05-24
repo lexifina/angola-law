@@ -1,0 +1,8 @@
+- CAPÍTULO I INCIDÊNCIA (antes do art-004)
+- CAPÍTULO II ISENÇÕES (antes do anexo/art-005)
+- CAPÍTULO III VALOR TRIBUTÁVEL (antes do anexo/art-007)
+- CAPÍTULO IV TAXA (antes do anexo/art-008)
+- CAPÍTULO V LIQUIDAÇÃO E PAGAMENTO (antes do anexo/art-009)
+- CAPÍTULO VI FISCALIZAÇÃO E OBRIGAÇÕES CONTABILÍSTICAS (antes do anexo/art-011)
+- CAPÍTULO VII PENALIDADES (antes do anexo/art-013)
+- CAPÍTULO VIII DISPOSIÇÕES FINAIS (antes do anexo/art-014)
