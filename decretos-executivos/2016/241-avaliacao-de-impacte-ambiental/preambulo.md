@@ -1,0 +1,4 @@
+Havendo necessidade de se alterar o prazo máximo fixado no artigo 12.º do Decreto n.º 51/04, de 23 de Julho, sobre a Avaliação de Impacte Ambiental;
+Reconhecendo o trabalho aturado exercido pelos técnicos da Direcção Nacional de Prevenção e Avaliação de Impacte Ambiental, na análise dos Estudos de Impactes Ambientais elaborados pelas Sociedades de Consultoria Ambiental multidisciplinares registadas neste Ministério;
+Reconhecendo ainda a existência de um prazo extremamente curto para a emissão do parecer relativo à aprovação dos projectos submetidos à Avaliação de Impactes Ambientais.
+Em conformidade com os poderes delegados pelo Presidente da República, nos termos do artigo 137.º da Constituição da República de Angola, conjugado com o artigo 5.º do Decreto Presidencial n.º 85/14, de 24 de Abril, determino:
