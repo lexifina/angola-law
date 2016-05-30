@@ -1,0 +1,3 @@
+Considerando que através do Decreto Executivo n.º 75/16, de 18 de Fevereiro, foi aprovado o Regulamento Interno do Gabinete de Comunicação Institucional e Imprensa do Ministério da Construção;
+Havendo necessidade de se proceder à substituição do Quadro de Pessoal por um Quadro de Pessoal próprio aprovado pelo Decreto Presidencial n.º 230/15, de 29 de Dezembro;
+Em conformidade com os poderes delegados pelo Presidente da República, nos termos do artigo 137.º da Constituição da República de Angola, e de acordo com o estipulado no artigo 22.º do Decreto Presidencial n.º 106/14, de 19 de Maio, determino:
