@@ -1,0 +1,4 @@
+- SECÇÃO I DISPOSIÇÕES GERAIS (antes do art-004)
+- SECÇÃO II DA GESTÃO INSTITUCIONAL (antes do anexo/art-003)
+- SECÇÃO III Das Agendas Temáticas de Cooperação e Facilitação dos Investimentos (antes do anexo/art-007)
+- SECÇÃO IV Da Redução de Riscos e Prevenção de Disputas (antes do anexo/art-008)
