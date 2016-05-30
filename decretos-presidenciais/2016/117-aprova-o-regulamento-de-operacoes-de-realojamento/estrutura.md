@@ -1,0 +1,8 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-004)
+- CAPÍTULO II PROCEDIMENTO DAS OPERAÇÕES DE REALOJAMENTO (antes do anexo/art-007)
+- SECCÃO I FASES DAS OPERAÇÕES DE REALOJAMENTO (antes do anexo/art-007)
+- SECÇÃO II FASE DA SOLICITAÇÃO (antes do anexo/art-008)
+- SECÇÃO III FASE DA AVALIAÇÃO (antes do anexo/art-009)
+- SECCÃO IV FASE DA AUTORIZAÇÃO (antes do anexo/art-014)
+- SECÇÃO V FASE DA DEMOLIÇÃO (antes do anexo/art-022)
+- CAPÍTULO III DISPOSIÇÕES FINAIS E TRANSITÓRIAS (antes do anexo/art-023)
