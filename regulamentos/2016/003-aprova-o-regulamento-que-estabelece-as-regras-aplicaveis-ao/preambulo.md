@@ -1,0 +1,4 @@
+O Código dos Valores Mobiliários veio proceder a uma profunda reforma do sistema jurídico mobiliário, criando condições para o desenvolvimento do mercado de valores mobiliários.
+- Torna-se, assim, fundamental estabelecer o conjunto de regras técnicas, visando dotar o mercado de valores mobiliários de uma adequada estrutura normativa relativa aos prospectos de oferta pública e de admissão à negociação em mercado regulamentado. Assim, ao abrigo do disposto na alínea b) do artigo 17.º, do artigo 33.º e do artigo 300.º, todos do Código dos Valores Mobiliários, bem como, do n.º 1 do artigo 4.º e da alínea c) do artigo 19.º, todos do Estatuto Orgânico da Comissão do Mercado de Capitais, aprovado pelo Decreto Presidencial n.º 54/13, de 6 de Junho, o Conselho de Administração da Comissão do Mercado de Capitais aprova o seguinte Regulamento:
+CAPÍTULO I DISPOSIÇÕES GERAIS
+SECÇÃO I OBJECTO E DEFINIÇÕES
