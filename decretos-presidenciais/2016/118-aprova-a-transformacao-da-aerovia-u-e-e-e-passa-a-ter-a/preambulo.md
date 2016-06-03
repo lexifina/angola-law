@@ -1,0 +1,2 @@
+Considerando que a Empresa Nacional de Construção de Estradas e Aeródromos, U.E.E é uma empresa do Estado, cujo modelo de funcionamento não se adapta ao regime jurídico em vigor: Havendo necessidade de se conformar o modelo de funcionamento, bem como a sua estrutura orgânica ao novo regime jurídico em vigor para as empresas do Estado, designadas de empresas públicas:
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
