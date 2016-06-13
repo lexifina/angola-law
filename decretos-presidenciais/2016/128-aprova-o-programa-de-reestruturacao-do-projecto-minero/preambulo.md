@@ -1,0 +1,2 @@
+O Decreto Presidencial n.º 220/15, de 21 de Dezembro, estabelece que seja reestruturado o Projecto Integrado Minero-Siderúrgico de Kassinga e Kassala Kitungo, definindo as medidas e as condições para o reinício das suas actividades. Considerando que a alínea d) do n.º 3 do artigo 1.º do referido Decreto Presidencial determina que o Programa Minero-Siderúrgico de Kassinga deve ser aprovado em diploma próprio:
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
