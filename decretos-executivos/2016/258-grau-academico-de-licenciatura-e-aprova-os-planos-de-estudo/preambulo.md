@@ -1,0 +1,6 @@
+Considerando que o Instituto Superior Politécnico de Benguela é uma Instituição de Ensino Superior Privada, vocacionada a ministrar Cursos de Graduação e de Pós-Graduação, nos termos das disposições combinadas do artigo 1.º do Decreto Executivo n.º 109/11, de 5 de Agosto, e do artigo 30.º do Decreto n.º 90/09, de 25 de Dezembro;
+Considerando que desde 2012 o Instituto Superior Politécnico de Benguela ministra Cursos de Licenciatura em Ciências da Educação, Gestão de Empresas, Gestão do Ambiente e Gestão de Recursos Humanos;
+Tendo em conta que foram observados os pressupostos legais para que esses Cursos sejam formalmente criados no Instituto Superior Politécnico de Benguela, conforme previsto no Decreto Executivo n.º 26/11, de 23 de Fevereiro;
+Havendo interesse público que, a título excepcional, seja acautelada a atribuição de efeitos retroactivos na aprovação dos Cursos acima expressos, ministrados no Instituto Superior Politécnico de Benguela desde o Ano Académico 2012;
+Convindo aprovar a criação dos Cursos acima enunciados e os respectivos Planos de Estudo;
+Em conformidade com os poderes delegados pelo Presidente da República, nos termos do artigo 137.º da Constituição da República de Angola, e de acordo com a alínea g) do artigo 15.º do Decreto n.º 90/09, de 15 de Dezembro, determino:
