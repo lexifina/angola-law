@@ -1,0 +1,8 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (OBJECTO E ÂMBITO) (antes do art-003)
+- CAPÍTULO II PERFIL DO INSPECTOR DA IGF (antes do anexo/art-004)
+- SECÇÃO I INSPECTORES (antes do anexo/art-004)
+- SECÇÃO II EQUIPAS DE TRABALHO (antes do anexo/art-006)
+- CAPÍTULO III PROCEDIMENTOS E ACÇÕES DA IGF (antes do anexo/art-011)
+- SECÇÃO I PROCEDIMENTOS (antes do anexo/art-011)
+- SECÇÃO II ACÇÕES DE CONTROLO E AVALIAÇÃO DA IGF (antes do anexo/art-018)
+- CAPÍTULO IV GARANTIAS DE ACTUAÇÃO E EFICÁCIA DAS ACÇÕES (antes do anexo/art-024)
