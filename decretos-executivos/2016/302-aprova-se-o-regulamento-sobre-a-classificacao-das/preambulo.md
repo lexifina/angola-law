@@ -1,0 +1,7 @@
+Tendo em conta a classificação das empresas aprovadas pela Lei n.º 30/11, de 13 de Setembro, das Micro, Pequenas e Médias Empresas (MPME);
+Tendo em consideração que a Avaliação de Impacte Ambiental é um procedimento de gestão ambiental preventiva que consiste na identificação e análise prévia, quantitativa e qualitativa, dos efeitos ambientais benéficos, perniciosos de uma actividade proposta;
+Considerando que a Auditoria Ambiental é um procedimento que visa a realização de monitoria e avaliações de estudos destinados a tomada de decisão relativa a redução e a mitigação de riscos ambientais e permitir o controlo permanente das actividades poluidoras;
+Reconhecendo a importância do cumprimento da Legislação Ambiental sobre Avaliação de Impacte Ambiental, Decreto n.º 51/04, de 23 de Julho e o Decreto n.º 1/10, de 13 de Janeiro, sobre Realização de Auditorias Ambientais às Actividades Públicas ou Privadas, susceptíveis de provocar danos significativos ao ambiente;
+Reconhecendo a necessidade de melhor se enquadrar o Decreto Executivo n.º 86/12, de 23 de Fevereiro, que aprova o Regulamento sobre o Registo Técnico das Sociedades de Consultoria Ambiental e articulação com o volume dos investimentos e serviços a requerer;
+Considerando a importância de se classificar as Empresas de Consultoria que elaboram os Estudos de Impacte Ambiental e bem como a realização de Auditorias Ambientais;
+Em conformidade com os poderes delegados pelo Presidente da República, nos termos do artigo 137.º da Constituição da República de Angola, determino:
