@@ -1,0 +1,2 @@
+O Estatuto Orgânico do Ministério do Interior prevê no n.º 1 do artigo 41.º a necessidade de se aprovar os Regulamentos Internos destinados a regular os serviços de apoio instrumental e de apoio técnico;
+137.º da Constituição da República de Angola, e de acordo com o n.º 2 do artigo 41.º do Estatuto Orgânico do Ministério do Interior, aprovado pelo Decreto Presidencial n.º 209/14, de 18 de Agosto, determino:
