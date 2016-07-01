@@ -1,0 +1,2 @@
+Convindo aprovar o Regulamento Orgânico do Gabinete de Intercâmbio e Cooperação, de acordo com o estatuído no n.º 1 do artigo 41.º do Estatuto Orgânico do Ministério do Interior, aprovado pelo Decreto Presidencial n.º 209/14, de 18 de Agosto;
+Em conformidade com os poderes delegados pelo Presidente da República, nos temos do artigo 137.º da Constituição da República de Angola, e de acordo com o n.º 2 do artigo 41.º do Decreto Presidencial n.º 209/14, de 18 de Agosto, determino:
