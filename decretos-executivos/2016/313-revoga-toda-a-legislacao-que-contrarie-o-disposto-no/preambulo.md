@@ -1,0 +1,2 @@
+Havendo necessidade de se definir a organização e funcionamento interno do Instituto Nacional dos Caminhos-de-Ferro de Angola (INCFA);
+Em conformidade com os poderes delegados pelo Presidente da República, nos termos do artigo 137.º da Constituição da República de Angola, e de acordo com o artigo 31.º do Estatuto Orgânico do Instituto Nacional dos Caminhos-de-Ferro de Angola, aprovado pelo Decreto Presidencial n.º 3/15, de 2 de Janeiro, determino:
