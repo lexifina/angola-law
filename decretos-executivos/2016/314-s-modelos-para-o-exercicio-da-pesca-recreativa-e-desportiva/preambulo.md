@@ -1,0 +1,5 @@
+Considerando que os Estado Angolano têm provido o acesso regulado ao exercício de actividades no Sector Pesqueiro, por meio de outorga onerosa de uma licença, tratando-se de um determinado tipo de pesca ou para uma determinada área de pesca. Esse número finito de direitos ou licenças de pescas está associado a um outro conjunto de regras que, num todo, buscam assegurar o uso sustentável dos recursos pesqueiros;
+Considerando que o artigo 43.º da Lei dos Recursos Biológicos Aquáticos prevê a constituição dos direitos de Pesca Recreativa e Desportiva mediante a realização e registo desta actividade;
+Considerando também que o Regulamento da Pesca Recreativa e Desportiva aprovado por Decreto Presidencial n.º 146/13, de 30 de Setembro, estabelece o regime jurídico do licenciamento para o exercício da actividade da Pesca Recreativa e Desportiva.
+Em conformidade com os poderes delegados pelo Presidente da República, nos termos do artigo
+137.º, da Constituição da República de Angola, e de acordo com o n.º 2 do Decreto Presidencial n.º 6/10, de 24 de Fevereiro, conjugado com o artigo 43.º da Lei n.º 6-A/04, de 8 de Outubro, determino:
