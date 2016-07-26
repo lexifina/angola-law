@@ -1,0 +1,1 @@
+O Ministro, Armando Manuel.
