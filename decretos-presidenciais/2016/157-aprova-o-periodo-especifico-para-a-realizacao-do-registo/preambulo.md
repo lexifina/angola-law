@@ -1,0 +1,2 @@
+A Lei n.º 8/15, de 15 de Junho, do Registo Eleitoral Oficioso, estabelece que o registo dos cidadãos maiores rege-se, dentre outros, pelo princípio da permanência: Havendo necessidade de se realizar uma actividade específica de registo presencial e de actualização de residência: Tendo sido efectuada a auscultação da Comissão Eleitoral, nos termos do artigo 66.º da referida Lei:
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
