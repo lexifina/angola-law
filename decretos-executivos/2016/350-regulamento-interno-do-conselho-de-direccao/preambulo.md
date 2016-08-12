@@ -1,0 +1,2 @@
+Havendo necessidade de se adequar a orgânica e o modo de funcionamento do Conselho de Direcção à norma estatuída no artigo 24.º do Capitulo IV do Decreto Presidencial n.º 310/14, de 24 de Novembro, que aprova o Estatuto Orgânico do Ministério da Juventude e Desportos;
+Em conformidade com os poderes delegados pelo Presidente da República, nos termos do artigo 137.º da Constituição da República de Angola, e de acordo com o artigo 24.º do Decreto Presidencial n.º 310/14, determino:
