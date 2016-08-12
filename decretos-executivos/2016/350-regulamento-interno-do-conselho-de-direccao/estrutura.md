@@ -1,0 +1,4 @@
+- CAPÍTULO I DEFINIÇÃO E ATRIBUIÇÕES (antes do art-004)
+- CAPÍTULO II COMPOSIÇÃO (antes do anexo/art-002)
+- CAPÍTULO III FUNCIONAMENTO (antes do anexo/art-003)
+- CAPÍTULO IV DAS ALTERAÇÕES, DÚVIDAS, OMISSÕES E ENTRADA EM VIGOR (antes do anexo/art-007)
