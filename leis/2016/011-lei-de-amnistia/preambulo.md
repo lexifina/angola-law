@@ -1,0 +1,5 @@
+A independência da República de Angola é um marco histórico memorável para todos os angolanos, que ao longo de décadas de luta se entregaram ao combate para o seu alcance, bem como para manutenção da integridade territorial e da paz:
+A 11 de Novembro de 2015 celebrou-se o quadragésimo aniversário da Proclamação da Independência Nacional:
+O Presidente da República, por ocasião dessa celebração, perdoou através de indulto, pelo Decreto Presidencial n.º 173/15, de 15 de Setembro, cidadãos condenados em pena não superior a 12 anos de prisão que tivessem cumprido metade da pena e não só: No interesse de que este facto comemorativo se reflicta na ordem social estabelecida, de um modo geral, sem que se excluam os cidadãos privados de liberdade, concedendo-lhes novas oportunidades políticas, sociais e de reintegração pessoal e familiar:
+A Assembleia Nacional aprova, por mandato do Povo, nos termos das alíneas b) e g) do artigo 161.º e alínea d) do artigo 166.º, ambos da Constituição da República de Angola, a seguinte:
+LEI DE AMNISTIA
