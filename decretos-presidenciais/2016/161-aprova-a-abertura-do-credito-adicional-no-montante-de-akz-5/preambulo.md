@@ -1,0 +1,2 @@
+Havendo necessidade de se proceder à autorização de crédito adicional no Orçamento Geral do Estado de 2016, para o suporte de despesas relacionadas com o funcionamento do Ministério da Defesa Nacional: Tendo em conta que a Lei n.º 15/10, de 14 de Julho - Lei do Orçamento Geral do Estado, estabelece no n.º 1 do artigo 27.º que os créditos suplementares autorizados por lei são abertos por Decreto Presidencial:
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
