@@ -1,0 +1,7 @@
+- CAPÍTULO II ORGANIZAÇÃO EM GERAL (antes do art-003)
+- CAPÍTULO III ORGANIZAÇÃO EM ESPECIAL (antes do art-004)
+- SECÇÃO I DIRECÇÃO (antes do art-004)
+- SECÇÃO II ESPECIALISTAS (antes do art-007)
+- SECÇÃO III SECRETARIADO (antes do art-009)
+- CAPÍTULO IV FUNCIONAMENTO (antes do art-010)
+- CAPÍTULO V DISPOSIÇÃO FINAL (antes do art-012)
