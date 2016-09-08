@@ -1,0 +1,2 @@
+Considerando que através do Decreto Presidencial n.º 44/14, de 24 de Fevereiro, foi aprovado o Regulamento sobre o Regime Disciplinar dos Funcionários do Pessoal do Serviço Penitenciário: Havendo necessidade de se proceder alterações pontuais ao Diploma acima referido:
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
