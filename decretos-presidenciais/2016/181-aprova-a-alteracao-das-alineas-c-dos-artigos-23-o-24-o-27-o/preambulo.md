@@ -1,0 +1,2 @@
+Considerando que através do Decreto Presidencial n.º 41/14, de 21 de Fevereiro foi aprovado o Regulamento sobre o Regime Disciplinar dos Funcionários do Serviço de Protecção Civil e Bombeiros: Havendo necessidade de se proceder alterações pontuais ao Diploma acima referido:
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º l do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
