@@ -1,0 +1,3 @@
+A atribuição de nomes às ruas, praças, largos, avenidas, aldeias, povoações, bairros, vilas, cidades, distritos urbanos, comunas e províncias, entre outros, é uma forma de identificação dessas unidades territoriais, urbanas e aglomerados territoriais para a orientação dos cidadãos, bem como para a valorização do património histórico, paisagístico e cultural da República de Angola. A Assembleia Nacional aprova, por mandato do povo, nos termos da alínea p) do artigo 165.º e da alínea c) do n.º 2 do artigo 166.º, ambos da Constituição da República de Angola, a seguinte:
+LEI DE BASES DA TOPONÍMIA
+CAPÍTULO I DISPOSIÇÕES GERAIS
