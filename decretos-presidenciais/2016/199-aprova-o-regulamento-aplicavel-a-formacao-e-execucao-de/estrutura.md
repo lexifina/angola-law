@@ -1,0 +1,7 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-004)
+- CAPÍTULO II PRINCÍPIOS ORIENTADORES (antes do anexo/art-004)
+- CAPÍTULO III FORMAÇÃO E EXECUÇÃO DE ACORDOS-QUADRO (antes do anexo/art-009)
+- SECÇÃO I FORMAÇÃO (antes do anexo/art-009)
+- SECÇÃO II EXECUÇÃO (antes do anexo/art-015)
+- SECÇÃO III MODIFICAÇÃO E EXTINÇÃO DE ACORDOS-QUADRO (antes do anexo/art-022)
+- CAPÍTULO IV DISPOSIÇÕES FINAIS (antes do anexo/art-024)
