@@ -1,0 +1,2 @@
+Tendo em conta que o Decreto Presidencial n.º 136/16, de 17 de Junho, aprova os Projectos e Contratos referentes ao Programa de Reabilitação e Expansão dos Sistemas Urbanos de Águas e Saneamento Havendo necessidade de se proceder à alteração parcial do referido Diploma de forma a garantir a execução imediata dos projectos:
+O Presidente da República decreta, nos termos das alíneas d) do artigo 120.º e do n.º 12 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte: Decreto Presidencial de Alteração ao Decreto Presidencial n.º 136/16, de 17 de Junho.
