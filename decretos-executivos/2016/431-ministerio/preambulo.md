@@ -1,0 +1,3 @@
+Havendo necessidade de se fazer cumprir ao estatuído pelo Decreto Presidencial n.º 230/15, de 29 de Dezembro, que cria o Gabinete de Comunicação Institucional e Imprensa afecto ao Ministério da Ciência e Tecnologia e aprova o respectivo modo de organização e o funcionamento;
+Com o presente acto normativo, o Gabinete de Comunicação Institucional e Imprensa passa a dispor de uma estrutura organizativa adequada à realização das suas atribuições previstas ao abrigo do artigo 2.º do Decreto Presidencial n.º 230/15, de 29 de Dezembro.
+Nos termos do previsto no artigo 137.º da Constituição da República de Angola, e na alínea l) do Decreto Presidencial n.º 101/14, de 9 de Maio, que aprova o Estatuto Orgânico do Ministério da Ciência e Tecnologia, determino:
