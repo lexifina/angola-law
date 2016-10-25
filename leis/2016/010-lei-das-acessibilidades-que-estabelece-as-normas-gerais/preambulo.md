@@ -1,0 +1,6 @@
+A promoção da acessibilidade constitui um elemento fundamental para a qualidade de vida das pessoas, sendo um meio imprescindível para o exercício dos direitos que são conferidos a qualquer membro de uma sociedade democrática, contribuindo decisivamente para um maior reforço dos laços sociais, para uma maior participação cívica de todos aqueles que a integram e, consequentemente, para um crescente aprofundamento da solidariedade no Estado Democrático de Direito:
+O imperativo da eliminação das barreiras, que permita às pessoas com deficiência e a outras com mobilidade condicionada o acesso a todos os sistemas e serviços da comunidade, criando condições para o exercício efectivo de uma cidadania plena, decorre dos diversos preceitos consagrados na Constituição da República de Angola, a que importa dar expressão material; Tendo em vista a construção de um sistema global, coerente e ordenado em matéria de acessibilidades, susceptível de proporcionar às pessoas com deficiência ou com mobilidade condicionada, garantias para o exercício da cidadania;
+A Assembleia Nacional aprova, por mandato do povo, nos termos da alínea b) do artigo 164.º e da alínea d) do n.º 2 do artigo 166.º, todos da Constituição da República de Angola, a seguinte:
+LEI DAS ACESSIBILIDADES
+CAPÍTULO I
+DISPOSIÇÕES GERAIS
