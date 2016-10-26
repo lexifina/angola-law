@@ -1,0 +1,4 @@
+- CAPÍTULO I OBJECTO E ÂMBITO DE APLICAÇÃO (antes do art-004)
+- CAPÍTULO II COMITÉ DE HORÁRIOS (antes do anexo/art-002)
+- CAPÍTULO III CRITÉRIOS DE ATRIBUIÇÃO DE FAIXAS HORÁRIAS (antes do anexo/art-005)
+- CAPÍTULO IV INFRACÇÕES E SANÇÕES (antes do anexo/art-007)
