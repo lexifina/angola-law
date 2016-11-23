@@ -1,0 +1,7 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-003)
+- CAPÍTULO II ORGANIZAÇÃO E FUNCIONAMENTO (antes do anexo/art-002)
+- SECÇÃO I ORGANIZAÇÃO EM GERAL (antes do anexo/art-002)
+- SECÇÃO II DIRECÇÃO (antes do anexo/art-003)
+- SECÇÃO III ORGANIZAÇÃO EM ESPECIAL (antes do anexo/art-004)
+- CAPÍTULO III DA INCOMPATIBILIDADE, COORDENAÇÃO INSTITUCIONAL (antes do anexo/art-006)
+- CAPÍTULO IV PESSOAL (antes do anexo/art-008)
