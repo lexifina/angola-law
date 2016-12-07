@@ -1,0 +1,4 @@
+Havendo necessidade de tornar eficientes os processos administrativos referentes ao licenciamento das actividades nos Subsectores da Pesca, nomeadamente pesca extractiva, aquicultura, sal e nas actividades conexas, bem como de se proceder à indispensável recolha de dados estatísticos; fácil acesso à informação;
+Tendo em atenção que a Lei dos Recursos Biológicos Aquáticos e seus regulamentos estipulam a obrigatoriedade de se solicitar a entidade competente autorização para se proceder a actividades no Sector;
+Em conformidade com os poderes delegados pelo Presidente da República, nos termos do artigo 137.º da Constituição da República de Angola, e de acordo com o n.º 4 do artigo 2.º do Decreto Presidencial n.º 6/10, de 24 de Fevereiro, conjugado o artigo 5.º do Decreto n.º 92/14, de 25 de Abril, determino:
+CAPÍTULO I DISPOSIÇÕES GERAIS
