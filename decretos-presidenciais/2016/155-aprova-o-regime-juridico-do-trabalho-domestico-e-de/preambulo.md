@@ -1,0 +1,4 @@
+Considerando que o trabalho doméstico enquadra-se no âmbito das relações jurídico-laborais de carácter especial, de acordo com o previsto na alínea a) do n.º 1 do artigo 11.º da Lei n.º 7/15, de 15 de Junho, Lei Geral do Trabalho: Atendendo que a protecção social do pessoal de serviço doméstico está sujeita a um regime especial a definir em Diploma próprio conforme estabelece o n.º 5 do artigo 17.º da Lei n.º 7/04, de 15 de Outubro, Lei de Bases da Protecção Social: Havendo necessidade de se regulamentar o regime jurídico do trabalho doméstico, bem como a protecção social dos trabalhadores que exercem a referida actividade profissional:
+O Presidente da República decreta, nos termos da alínea l) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
+CAPÍTULO I
+DISPOSIÇÕES GERAIS
