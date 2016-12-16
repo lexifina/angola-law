@@ -1,0 +1,7 @@
+Considerando que a experiência colhida, desde a abertura do mercado até a presente data, aconselha a introdução de alterações aos valores fixados para as multas a aplicar, em casos de transgressões à legislação do sector e às demais disposições de natureza regulamentar emitidas pela Agência Angolana de Regulação e Supervisão de Seguros.
+Considerando que, na época da abertura do mercado, pela própria conjuntura, os valores das multas tinham sido indexadas ao IRO (Índice de Referência Orçamental), hoje, completamente desajustados à realidade económica.
+Havendo, igualmente, necessidade de se proceder à alteração do valor das multas aplicadas para sancionar as infracções à legislação da actividade de mediação e corretagem de seguros, bem como às demais disposições de natureza regulamentar emitidas pela Agência Angolana de Regulação e Supervisão de Seguros, com vista a tornar o sistema sancionatório mais dissuasor e eficaz.
+Em conformidade com os poderes delegados pelo Presidente da República, nos termos do artigo
+137.º da Constituição da República de Angola, do n.º 1 do artigo 2.º do Decreto Presidencial n.º
+6/10, de 24 de Fevereiro, sobre a Delegação de Poderes nos Ministros de Estado e Ministros, conjugado com os artigos 31.º do Decreto n.º 7/02, de 9 de Abril, sobre as Transgressões à
+Legislação do Sector de Seguros, e o 43.º do Decreto Executivo n.º 7/03, de 24 de Janeiro, sobre a Mediação e Corretagem de Seguros, determino:
