@@ -1,0 +1,8 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-004)
+- CAPÍTULO II DISCIPLINA ORÇAMENTAL (antes do anexo/art-001)
+- CAPÍTULO III DESPESAS COM O PESSOAL (antes do anexo/art-010)
+- CAPÍTULO IV AJUSTE ORÇAMENTAL (antes do anexo/art-014)
+- CAPÍTULO V PROGRAMA DE INVESTIMENTO PÚBLICO (antes do anexo/art-019)
+- CAPÍTULO VI FUNDO PERMANENTE (antes do anexo/art-021)
+- CAPÍTULO VII PRESTAÇÃO DE CONTAS (antes do anexo/art-023)
+- CAPÍTULO VIII DISPOSIÇÕES FINAIS (antes do anexo/art-025)
