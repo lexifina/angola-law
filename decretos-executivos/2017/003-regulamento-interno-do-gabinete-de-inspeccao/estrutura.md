@@ -1,0 +1,8 @@
+- CAPÍTULO I DEFINIÇÃO E ATRIBUIÇÕES (antes do art-003)
+- CAPÍTULO II ESTRUTURA (antes do anexo/art-002)
+- CAPÍTULO III ÓRGÃOS DE DIRECÇÃO E CONSULTA (antes do anexo/art-003)
+- SECÇÃO I DIRECÇÃO (antes do anexo/art-003)
+- SECÇÃO II DEPARTAMENTOS (antes do anexo/art-005)
+- CAPÍTULO IV INSPECÇÃO EM GERAL (antes do anexo/art-007)
+- CAPÍTULO V INSPECTORES (antes do anexo/art-019)
+- CAPÍTULO VI DISPOSIÇÕES FINAIS (antes do anexo/art-024)
