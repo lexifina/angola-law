@@ -1,0 +1,3 @@
+Publique-se.
+Luanda, aos 29 de Dezembro de 2016.
+ESPECIALIDADE DE CONSTRUÇÕES INDUSTRIAIS E EDIFICAÇÕES
