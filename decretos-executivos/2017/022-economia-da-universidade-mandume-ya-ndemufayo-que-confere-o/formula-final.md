@@ -1,0 +1,5 @@
+Publique-se.
+Luanda, aos 15 de Fevereiro de 2016.
+PLANO DE ESTUDOS DO CURSO DE MESTRADO EM CONTABILIDADE E FINANÇAS
+EMPRESARIAIS
+O Ministro,
