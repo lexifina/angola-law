@@ -1,0 +1,4 @@
+O exercício da actividade jornalística deve estar enquadrada por regras estatutárias que definam os requisitos e demais condições para a sua efectivação:
+A presente Lei visa definir os parâmetros do exercício da profissão de jornalista, no respeito e observância das normas legais pertinentes e da ética e deontologia profissionais, assim como os direitos, deveres e responsabilidades profissionais: Garante, igualmente, o direito dos Jornalistas ao acesso às fontes de informação e ao sigilo profissional, bem como estabelece o princípio da responsabilidade por actos por eles praticados, que infrinjam a lei:
+A Assembleia Nacional aprova, por mandato do povo, nos termos das disposições combinadas da alínea h) do n.º 1 do artigo 165.º, da alínea b) do artigo 161.º e da alínea c) do artigo 166.º, todos da Constituição da República de Angola, a seguinte:
+LEI SOBRE O ESTATUTO DO JORNALISTA CAPÍTULO I JORNALISTA
