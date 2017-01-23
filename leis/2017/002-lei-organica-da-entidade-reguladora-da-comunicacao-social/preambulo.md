@@ -1,0 +1,4 @@
+A presente Lei visa a institucionalização da Entidade Reguladora da Comunicação Social Angolana, órgão que substitui o Conselho Nacional de Comunicação Social. A Lei confere poderes de intervenção à Entidade Reguladora da Comunicação Social Angolana que passa, assim, a exercer actividades de regulação e de supervisão, enquanto função essencial para assegurar a objectividade e a isenção da informação e a salvaguarda da liberdade de expressão e de pensamento na comunicação social, em conformidade com os direitos consagrados na Constituição e na lei.
+A Assembleia Nacional aprova, por mandato do povo, nos termos do n.º 3 do artigo 199.º, da alínea b) do artigo 161.º e da alínea d) do n.º 2 do artigo 166.º, todos da Constituição da República de Angola, a seguinte:
+LEI ORGÂNICA DA ENTIDADE REGULADORA DA COMUNICAÇÃO SOCIAL ANGOLANA
+CAPÍTULO I DISPOSIÇÕES GERAIS
