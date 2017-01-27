@@ -1,0 +1,6 @@
+Publique-se.
+ANEXO
+PLANO DE ESTUDO DO CURSO DE MESTRADO EM ECONOMIA MONETÁRIA E
+FINANCEIRA
+O Ministro,
+Adão Gaspar Ferreira do Nascimento
