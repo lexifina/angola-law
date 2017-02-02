@@ -1,0 +1,2 @@
+A Lei de Bases do Sector Empresarial Público estabelece no seu n.º 3 do artigo 36.º que o Estatuto Remuneratório dos Membros dos Órgãos de Gestão e Fiscalização das Empresas Públicas e das Empresas com Domínio Público pode ser regulado por Diploma Específico: Convindo definir o referido Estatuto Remuneratório:
+O Presidente da República decreta, nos termos da alínea l) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
