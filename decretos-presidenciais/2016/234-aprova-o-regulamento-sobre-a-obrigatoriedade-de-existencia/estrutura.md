@@ -1,0 +1,7 @@
+- CAPÍTULO I OBJECTO E ÂMBITO DE APLICAÇÃO (antes do art-003)
+- CAPÍTULO II EDIÇÃO E VENDA DO LIVRO DE RECLAMAÇÕES (antes do anexo/art-004)
+- CAPÍTULO III LIVRO DE RECLAMAÇÕES E PROCEDIMENTO (antes do anexo/art-009)
+- CAPÍTULO IV REGIME SANCIONATÓRIO (antes do anexo/art-013)
+- SECÇÃO I TIPOS LEGAIS (antes do anexo/art-013)
+- SECÇÃO II SANÇÕES (antes do anexo/art-015)
+- CAPÍTULO V DISPOSIÇÕES FINAIS E TRANSITÓRIAS (antes do anexo/art-020)
