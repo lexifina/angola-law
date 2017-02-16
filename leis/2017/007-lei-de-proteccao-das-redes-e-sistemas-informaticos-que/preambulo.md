@@ -1,0 +1,3 @@
+A presente Lei visa responder, de forma eficaz e eficiente, aos novos desafios da sociedade da informação, à protecção da utilização do espaço cibernético angolano contra os riscos a eles associados e promover a inclusão digital:
+- Pretende-se, ainda, com a presente Lei, melhorar a oferta da prestação de serviços digitais, o acesso dos cidadãos à informação e ao conhecimento. A Assembleia Nacional aprova, por mandato do povo, nos termos das disposições combinadas da alínea b) do artigo 161.º, do n.º 2 do artigo 165.º e da alínea d) do n.º 2 do artigo 166.º, todos da Constituição da República de Angola, a seguinte:
+LEI DE PROTECÇÃO DAS REDES E SISTEMAS INFORMÁTICOS CAPÍTULO I DISPOSIÇÕES GERAIS
