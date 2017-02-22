@@ -1,0 +1,3 @@
+A Lei n.º 3/11, de 14 de Janeiro, que aprova o Sistema Estatístico Nacional, estabelece um conjunto de normas que regulam o exercício da actividade estatística oficial de interesse nacional: Havendo necessidade de se regulamentar a referida Lei, com vista a possibilitar a realização de inquéritos estatísticos por entidades públicas pertencentes e não pertencentes ao Sistema Estatístico Nacional, bem como a recolha directa coerciva de dados estatísticos:
+- Tendo em conta o disposto nas alíneas a) e b) do artigo 39.º da referida Lei;
+O Presidente da República decreta, nos termos da alínea l) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
