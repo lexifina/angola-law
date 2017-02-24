@@ -1,0 +1,8 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-004)
+- CAPÍTULO II ORGANIZAÇÃO EM GERAL (antes do anexo/art-006)
+- CAPÍTULO III ORGANIZAÇÃO EM ESPECIAL (antes do anexo/art-008)
+- SECÇÃO I ÓRGÃOS DE GESTÃO (antes do anexo/art-008)
+- SECÇÃO II SERVIÇOS DE APOIO AGRUPADOS (antes do anexo/art-011)
+- SECÇÃO III SERVIÇOS EXECUTIVOS (antes do anexo/art-013)
+- CAPÍTULO IV GESTÃO FINANCEIRA E PATRIMONIAL (antes do anexo/art-014)
+- CAPÍTULO V GESTÃO DE PESSOAL E ORGANIGRAMA (antes do anexo/art-019)
