@@ -1,0 +1,2 @@
+Havendo necessidade de se ajustar o Estatuto Orgânico do Gabinete do Corredor do Lobito ao regime jurídico instituído pelo Decreto Legislativo Presidencial n.º 2/13, de 25 de Junho, que estabelece as Regras de Criação, Estruturação e Funcionamento dos Institutos Públicos e ao Decreto Presidencial n.º 319/14, de 1 de Dezembro, que aprova o Estatuto Orgânico do Ministério dos Transportes;
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 3 do artigo 125º, ambos da Constituição da República de Angola, o seguinte:
