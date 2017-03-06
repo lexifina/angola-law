@@ -1,0 +1,3 @@
+Havendo necessidade de se regulamentar as relações jurídico-laborais do trabalhador estrangeiro não residente, ao abrigo do que estabelece a alínea i) do n.º 1 do artigo 21.º da Lei Geral do Trabalho, de modo a permitir um tratamento mais equilibrado entre os cidadãos nacionais e estrangeiros no exercício da actividade profissional: Atendendo o disposto no artigo 310.º da Lei n.º 7/15, de 15 de Junho, Lei Geral do Trabalho:
+O Presidente da República decreta, nos termos da alínea l) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
+CAPÍTULO I DISPOSIÇÕES GERAIS
