@@ -1,0 +1,2 @@
+Havendo necessidade de regulamentar a organização e o funcionamento do Gabinete de Intercâmbio, previsto pelo Estatuto Orgânico do Ministério da Cultura;
+Em conformidade com os poderes delegados pelo Presidente da República, nos termos do artigo 137.º da Constituição da República de Angola, e nos termos das disposições conjugadas do Artigo 2.º do Decreto Presidencial n.º 6/10, de 24 de Fevereiro, e no uso das faculdades que me são conferidas pelos artigos 5.º e 23.º do Decreto Presidencial n.º 268/14, de 22 de Setembro, determino:
