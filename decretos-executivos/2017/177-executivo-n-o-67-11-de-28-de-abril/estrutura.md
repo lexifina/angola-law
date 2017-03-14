@@ -1,0 +1,3 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-004)
+- CAPÍTULO II FUNCIONAMENTO (antes do anexo/art-007)
+- CAPÍTULO IV DISPOSIÇÕES FINAIS (antes do anexo/art-016)
