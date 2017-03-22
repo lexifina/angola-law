@@ -1,0 +1,4 @@
+Tendo em conta que os terrenos urbanos do Sambizanga, pelo valor paisagístico e económico que representam, necessitam que a sua gestão seja assegurada por uma estrutura empresarial encarregue de controlar e orientar a administração mais racional dos terrenos infra-estruturados do domínio público e privado do Estado, no processo de requalificação e expansão da Cidade de Luanda:
+Considerando que a área do Sambizanga seleccionada para a implementação de infra-estruturas e equipamentos sociais, integra a reserva fundiária da Província de Luanda, criada pelo Decreto n.º 87/08, de 26 de Setembro, para fins de promoção habitacional:
+Havendo necessidade de desafectar a referida área da reserva fundiária da Província de Luanda:
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
