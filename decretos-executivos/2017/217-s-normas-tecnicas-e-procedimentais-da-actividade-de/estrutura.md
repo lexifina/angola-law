@@ -1,0 +1,7 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-003)
+- CAPÍTULO (antes do anexo/art-004)
+- CAPÍTULO III NORMAS TÉCNICAS E CÓDIGOS (antes do anexo/art-017)
+- CAPÍTULO (antes do anexo/art-020)
+- CAPÍTULO V PROJECÇÃO E CONSTRUÇÃO DE INSTALAÇÕES E EQUIPAMENTOS (antes do anexo/art-028)
+- CAPÍTULO VI PROCEDIMENTOS DE COMUNICAÇÃO, CONTROLO E INSPECÇÃO (antes do anexo/art-042)
+- CAPÍTULO VII INFRACÇÕES E PENALIZAÇÕES (antes do anexo/art-044)
