@@ -1,0 +1,7 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-003)
+- CAPÍTULO II PROCEDIMENTO PARA AUDITORIA (antes do anexo/art-004)
+- SECÇÃO I DISPOSIÇÕES GERAIS (antes do anexo/art-004)
+- SECÇÃO II FASES DO PROCEDIMENTO DE CERTIFICAÇÃO (antes do anexo/art-008)
+- SUBSECÇÃO I FASE DA VERIFICAÇÃO AUDITADA (antes do anexo/art-009)
+- SUBSECÇÃO II FASE DA AVALIAÇÃO AUDITADA (antes do anexo/art-014)
+- CAPÍTULO III DISPOSIÇÕES FINAIS E TRANSITÓRIAS (antes do anexo/art-021)
