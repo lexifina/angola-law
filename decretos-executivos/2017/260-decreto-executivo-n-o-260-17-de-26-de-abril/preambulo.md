@@ -1,0 +1,2 @@
+Havendo necessidade de regulamentar a organização e funcionamento da Secretaria Geral que se refere a alínea a) do n.º 2 do artigo 3.º do Estatuto Orgânico do Ministério da Família e Promoção da Mulher, aprovado pelo Decreto Presidencial n.º 178/14, de 25 de Julho, e em conformidade com o Decreto Legislativo Presidencial n.º 3/13, de 23 de Agosto;
+Em conformidade com os poderes delegados pelo Presidente da República, e nos termos do
