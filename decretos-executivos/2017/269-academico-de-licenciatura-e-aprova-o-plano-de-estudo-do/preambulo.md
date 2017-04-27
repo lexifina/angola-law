@@ -1,0 +1,5 @@
+Considerando que a Lei n.º 17/16, de 7 de Outubro, que aprova as Bases do Sistema de Educação e Ensino, prevê no n.º 1 do seu artigo 104.º, que as instituições de ensino promovidas por organizações militares e para-militares podem ser enquadradas no Sistema de Educação e Ensino:
+Considerando que o Instituto Superior Técnico Militar preenche os pressupostos legais para que seja formalmente criado o curso de Enfermagem, conforme previsto no Decreto Executivo n.º 26/11, de 23 de Fevereiro;
+Havendo necessidade de se formalizar a criação do referido curso no Instituto Superior Técnico Militar, criado pelo Despacho Interno n.º 79/CEMGFA/07, de 9 de Novembro, do Chefe do Estado Maior General das Forças Armadas Angolanas;
+Convindo aprovar a criação do curso enunciado e o respectivo plano de estudo;
+Em conformidade com os poderes delegados pelo Presidente da República, nos termos do artigo 137.º da Constituição da República de Angola, e de acordo com o artigo 2.º do Decreto Presidencial n.º 6/10, de 24 de Fevereiro, e com a alínea g) do artigo 15.º do Decreto n.º 90/09, de 15 de Dezembro, determino:
