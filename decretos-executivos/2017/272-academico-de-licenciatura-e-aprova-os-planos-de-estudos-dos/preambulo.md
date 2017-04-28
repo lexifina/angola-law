@@ -1,0 +1,4 @@
+Considerando que a Universidade Metodista de Angola é uma instituição de ensino superior privada, criada do pelo Decreto n.º 30/07, de 7 de Maio, está vocacionada a ministrar cursos de formação graduada e pós-graduada nos termos do disposto no artigo 30.º do Decreto n.º 90/09, de 15 de Dezembro;
+Tendo em conta que foram observados os pressupostos legais para que fossem criados os Cursos de Licenciatura em Enfermagem, Engenharia do Ambiente, Psicologia, Filosofia e Física;
+Convindo aprovar a criação dos cursos enunciados e os respectivos planos de estudos;
+Em conformidade com os poderes delegados pelo Presidente da República, nos termos do artigo 137.º da Constituição da República de Angola, e de acordo com o artigo 2.º do Decreto Presidencial n.º 6/10, de 24 de Fevereiro e com a alínea g) do artigo 15.º do Decreto n.º 90/09, de 15 de Dezembro, determino:
