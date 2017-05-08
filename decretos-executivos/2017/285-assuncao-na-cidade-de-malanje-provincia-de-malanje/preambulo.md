@@ -1,0 +1,3 @@
+Sendo a Igreja de Nossa Senhora de Assunção uma das mais belas representações da arquitectura religiosa-histórica em Angola do século XX;
+Reconhecendo a necessidade de se promover o seu reconhecimento como elemento do Património Histórico-Cultural do nosso País;
+Em conformidade com os poderes delegados pelo Presidente da República, nos termos do artigo 137.º da Constituição da República de Angola, e de acordo com o artigo 2.º do Decreto Presidencial n.º 6/10, de 24 de Fevereiro, e no uso das faculdades que me são conferidas pelo n.º 4 do artigo 12.º da Lei n.º 14/05, de 7 de Outubro, Lei do Património, combinado com o n.º 1 do Artigo 19.º do Decreto Presidencial n.º 53/13, de 6 de Junho, determino:
