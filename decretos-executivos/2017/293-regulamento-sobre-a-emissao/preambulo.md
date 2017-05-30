@@ -1,0 +1,4 @@
+Considerando que a desburocratização dos procedimentos administrativos continua a ser um objectivo nacional por forma a criar um Estado moderno e administrativamente eficiente;
+Considerando que o objectivo da promoção da diversidade da economia angolana passa necessariamente por uma mais célere e eficaz capacidade de resposta dos organismos administrativos às solicitações dos investidores, nomeadamente no que ao licenciamento industrial diz respeito;
+Considerando que tais objectivos incumbem a todos os organismos estatais e, em especial, àqueles que mais directamente são solicitados a intervir pelos agentes económicos;
+Em conformidade com os poderes delegados pelo Presidente da República, nos termos do artigo 137.º da Constituição da República de Angola, conjugado com as disposições dos n.os 1 e 4 do Artigo 2.º do Decreto Presidencial n.º 6/10, de 24 de Fevereiro, e da Lei n.º 5/04, de 7 de
