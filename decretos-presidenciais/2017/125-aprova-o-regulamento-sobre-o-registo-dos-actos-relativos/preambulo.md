@@ -1,0 +1,2 @@
+Havendo necessidade de estabelecer o procedimento administrativo inerente ao registo de actos relativos aos direitos de autor e conexos, para efeitos constitutivos, declarativos e de publicidade, bem como de instituir uma tabela de taxas decorrentes da prestação de serviços de registo e protecção de obras intelectuais, previsto pelo n.º 2 do artigo 25.º da Lei n.º 15/14, de 31 de Julho:
+O Presidente da República decreta, nos termos da alínea l) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
