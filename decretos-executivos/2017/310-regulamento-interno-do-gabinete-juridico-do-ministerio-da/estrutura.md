@@ -1,0 +1,3 @@
+- CAPÍTULO I DEFINIÇÃO E COMPETÊNCIAS (antes do art-003)
+- CAPÍTULO II ORGANIZAÇÃO (antes do anexo/art-002)
+- CAPÍTULO III PESSOAL (antes do anexo/art-006)
