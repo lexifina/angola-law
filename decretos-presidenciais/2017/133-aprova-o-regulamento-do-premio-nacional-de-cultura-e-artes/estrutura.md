@@ -1,0 +1,6 @@
+- CAPÍTULO I DISPOSIÇÃO GERAIS (antes do art-004)
+- CAPÍTULO II ORGANIZAÇÃO E FUNCIONAMENTO (antes do anexo/art-007)
+- SECÇÃO I (ORGANIZAÇÃO) (antes do anexo/art-007)
+- SECÇÃO II FUNCIONAMENTO (antes do anexo/art-012)
+- SECÇÃO III PROCEDIMENTO DA OUTORGA (antes do anexo/art-016)
+- CAPÍTULO III DISPOSIÇÕES FINAIS (antes do anexo/art-021)
