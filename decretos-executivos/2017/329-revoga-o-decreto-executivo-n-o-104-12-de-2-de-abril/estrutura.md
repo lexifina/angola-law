@@ -1,0 +1,5 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-004)
+- CAPÍTULO II ESTRUTURA INTERNA (antes do anexo/art-002)
+- CAPÍTULO III COMPETÊNCIAS (antes do anexo/art-003)
+- SECÇÃO I SERVIÇOS EXECUTIVOS (antes do anexo/art-006)
+- CAPÍTULO IV QUADRO DE PESSOAL E ORGANIGRAMA (antes do anexo/art-009)
