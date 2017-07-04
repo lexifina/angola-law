@@ -1,0 +1,2 @@
+Considerando que através do Decreto n.º 61/09, de 25 de Novembro, foi nomeado o Conselho de Administração da Sociedade de Comercialização de Diamantes de Angola - SODIAM, S.A.R.L, que terminou o seu mandato e havendo necessidade de cessar o mandato:
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
