@@ -1,0 +1,2 @@
+Considerando a necessidade de transformar a SODIAM S.A., em Empresa Pública de modo a capitalizar o know how e a experiência adquirida ao longo dos últimos anos, no domínio da comercialização de diamantes: Havendo necessidade de se adequar à organização e funcionamento da SODIAM, ao disposto na Lei n.º 11/13, de 3 de Setembro, bem como aos seus objectivos estratégicos do Sector Mineiro:
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
