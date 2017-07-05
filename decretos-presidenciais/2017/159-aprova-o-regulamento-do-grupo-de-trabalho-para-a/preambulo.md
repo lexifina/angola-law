@@ -1,0 +1,2 @@
+Tendo em conta que foi aprovado recentemente pelo Presidente da República o Grupo de Trabalho para a Implementação da Estratégia para a Diversificação e Aumento das Exportações: Havendo necessidade de se estabelecer as normas que regulam o referido Grupo de Trabalho:
+- O Presidente da República decreta, nos termos das alíneas d) e l) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte: Regulamento do Grupo de Trabalho Para a Implementação da Estratégia Para a Diversificação e Aumento das Exportações.
