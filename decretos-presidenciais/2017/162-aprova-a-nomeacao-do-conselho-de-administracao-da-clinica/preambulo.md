@@ -1,0 +1,2 @@
+Considerando que a Clínica Multiperfil é um estabelecimento público de saúde, que desenvolve um projecto de referência, a nível nacional, em matéria de assistência médica, formação e investigação de ciências de saúde: Havendo necessidade de se reforçar a estrutura directiva da Clínica Multiperfil, dotando-a de quadros com capacidade técnica para fazer face às exigências decorrentes do seu crescimento:
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
