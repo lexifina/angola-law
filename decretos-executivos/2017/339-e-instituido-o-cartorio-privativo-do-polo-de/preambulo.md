@@ -1,0 +1,2 @@
+Em conformidade com os poderes delegados pelo Presidente da República, nos termos do artigo 137.º da Constituição da República de Angola, e de acordo com o disposto no artigo 2.º do Decreto Presidencial n.º 6/10, de 24 de Fevereiro, o Ministro da Justiça e dos Direitos Humanos determina:
+Convindo a definir a sua forma de organização e funcionamento, bem como a conformar e autonomizar a actividade e os actos praticados em sede do Cartório Privativo do Polo de Desenvolvimento Turístico de Cabo Ledo ao estipulado na alínea b) do n.º 1 do artigo 3.º do Código do Notariado;
