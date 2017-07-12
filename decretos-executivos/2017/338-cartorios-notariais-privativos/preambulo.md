@@ -1,0 +1,4 @@
+Em conformidade com os poderes delegados pelo Presidente da República, nos termos do artigo 137.º da Constituição da República de Angola, e de acordo com o disposto no artigo 2.º do Decreto Presidencial n.º 6/10, de 24 de Fevereiro, o Ministro da Justiça e dos Direitos Humanos determina:
+Considerando a importância que o notariado assume no Sistema de Justiça e o impacto que a referida actividade tem relativamente ao funcionamento de uma economia de mercado;
+A ambiciosa reforma que o Executivo Angolano introduziu no âmbito da actividade notarial com a aprovação da Lei n.º 8/11, de 16 de Fevereiro - Lei sobre o Regime Jurídico do Notariado, permitiu a institucionalização dos Cartórios Notariais de Competência Especializada (CNCE) e Cartórios Notariais Privativos (CNP), enquanto órgãos especiais do exercício da actividade notarial;
+Convindo dotar estas instituições de um conjunto de regras de funcionamento claras;
