@@ -1,0 +1,3 @@
+Considerando a criação do serviço de especialidade em Comunicação Institucional e Imprensa nos Departamentos Ministeriais, aprovado pelo Decreto Presidencial n.º 230/15, de 29 de Dezembro.
+Havendo necessidade de regulamentar a organização e funcionamento do Gabinete de Comunicação Institucional e Imprensa do Ministério da Família e Promoção da Mulher, em conformidade com o Decreto Legislativo Presidencial n.º 8/15, de 29 de Dezembro;
+Em conformidade com os poderes delegados pelo Presidente da República e nos termos do Artigo 137.º da Constituição da República de Angola, conjugado com o Artigo 22.º do Decreto Presidencial n.º 178/14, de 25 de Julho, determino:
