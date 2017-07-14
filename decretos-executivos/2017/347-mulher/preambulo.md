@@ -1,0 +1,2 @@
+Havendo necessidade de regulamentar a organização e funcionamento do Gabinete da Secretária de Estado que se refere a alínea b) do n.º 3 do artigo 3.º do Estatuto Orgânico do Ministério da Família e Promoção da Mulher, aprovado pelo Decreto Presidencial n.º 178/14, de 25 de Julho, conjugado com o Decreto Legislativo Presidencial n.º 3/13, de 23 de Agosto;
+Em conformidade com os poderes delegados pelo Presidente da República e nos termos do
