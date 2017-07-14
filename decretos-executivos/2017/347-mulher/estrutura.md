@@ -1,0 +1,5 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-004)
+- CAPÍTULO II ATRIBUIÇÕES COMPETÊNCIA (antes do anexo/art-001)
+- CAPÍTULO III ORGANIZAÇÃO EM ESPECIAL (antes do anexo/art-002)
+- CAPÍTULO IV PESSOAL (antes do anexo/art-006)
+- CAPÍTULO V DISPOSIÇÕES FINAIS (antes do anexo/art-008)
