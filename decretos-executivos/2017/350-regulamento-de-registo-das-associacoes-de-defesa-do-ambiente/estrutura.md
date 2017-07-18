@@ -1,0 +1,4 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-003)
+- CAPÍTULO II DOS REQUISITOS E PROCEDIMENTOS (antes do anexo/art-002)
+- CAPÍTULO III DAS VICISSITUDES DO REGISTO (antes do anexo/art-006)
+- CAPÍTULO IV DAS AUDITORIAS (antes do anexo/art-011)
