@@ -1,0 +1,2 @@
+Considerando que com a aprovação da Lei da Actividade de Jogos, foram lançadas as bases para o exercício da actividade de jogos sociais em Angola; Havendo necessidade de se estabelecer um regime específico de regulamentação e controlo da actividade de jogos sociais; Atendendo o disposto no n.º 2 do artigo 8.º e artigo 10.º da Lei n.º 5/16, de 17 de Maio - Da Actividade de Jogos.
+O Presidente da República decreta, nos termos da alínea l) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
