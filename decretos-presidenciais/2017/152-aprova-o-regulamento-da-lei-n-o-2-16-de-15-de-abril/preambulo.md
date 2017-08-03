@@ -1,0 +1,2 @@
+Considerando que a nacionalidade constitui um direito fundamental, que condiciona em grande medida a participação na vida pública, social, económica e política dos cidadãos: Convindo clarificar os procedimentos de atribuição, aquisição, perda e reaquisição da nacionalidade angolana, previstos da Lei n.º 2/16, de 15 de Abril, da Nacionalidade:
+O Presidente da República decreta, nos termos da alínea l) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
