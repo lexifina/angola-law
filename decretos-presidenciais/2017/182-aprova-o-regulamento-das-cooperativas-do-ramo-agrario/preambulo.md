@@ -1,0 +1,2 @@
+Considerando que a Lei n.º 23/15, de 31 de Agosto, Lei das Cooperativas, define os princípios gerais aplicáveis ao sector cooperativo e regula o exercício da actividade das cooperativas: Havendo necessidade de regulamentar as regras aplicáveis à constituição das Cooperativas Agrárias, conforme o disposto no n.º 2 do artigo 1.º da Lei acima referida:
+O Presidente da República decreta, nos termos da alínea l) do artigo120.º e do n.º 3 do artigo125.º, ambos da Constituição da República de Angola, o seguinte:
