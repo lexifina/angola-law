@@ -1,0 +1,2 @@
+Considerando que o Decreto Presidencial n.º 209/14, de 18 de Agosto, que aprova o Estatuto Orgânico do Ministério do Interior, consagra o Serviço de Investigação Criminal, como um novo órgão executivo central: Havendo necessidade de se definir o seu regime disciplinar específico, à semelhança do que ocorre com os demais órgãos executivos, instituídos no sector da segurança e ordem interna:
+O Presidente da República decreta, nos termos da alínea l) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
