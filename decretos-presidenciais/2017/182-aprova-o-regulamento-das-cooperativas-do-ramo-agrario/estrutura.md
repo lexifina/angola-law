@@ -1,0 +1,7 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-004)
+- CAPÍTULO II CONSTITUIÇÃO DE COOPERATIVAS (antes do anexo/art-008)
+- CAPÍTULO III SERVIÇOS ESPECÍFICOS (antes do anexo/art-010)
+- CAPÍTULO IV SUBSÍDIOS E BENEFÍCIOS (antes do anexo/art-014)
+- CAPÍTULO V LIVROS E DOCUMENTOS OBRIGATÓRIOS (antes do anexo/art-015)
+- CAPÍTULO VI RESOLUÇÃO DE LITÍGIOS (antes do anexo/art-024)
+- CAPÍTULO VII PENALIZAÇÕES (antes do anexo/art-030)
