@@ -1,0 +1,2 @@
+O Decreto Presidencial n.º 209/14, de 18 de Agosto, aprovou o Estatuto Orgânico do Ministério do Interior, visando adaptá-lo às transformações sócio-políticas em curso no País: Convindo conformar o Regulamento Orgânico do Serviço de Protecção Civil e Bombeiros ao conteúdo do Estatuto Orgânico do Ministério do Interior:
+O Presidente da República decreta, nos termos, da alínea l) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
