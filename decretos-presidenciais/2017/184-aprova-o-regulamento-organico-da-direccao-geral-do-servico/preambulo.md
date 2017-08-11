@@ -1,0 +1,2 @@
+O Decreto Presidencial n.º 209/14, de 18 de Agosto, aprovou o estatuto orgânico do Ministério do Interior, visando adaptá-lo às transformações socio-económicas e políticas em curso no País: Convindo ajustar o Regulamento Orgânico da Direcção Geral do Serviço Penitenciário às normas em vigor:
+O Presidente da República decreta, nos termos da alínea l) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
