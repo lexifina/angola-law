@@ -1,0 +1,3 @@
+Considerando que o n.º 1 do artigo 6.º do Decreto Presidencial n.º 108/12, de 7 de Junho, estabelece que o Acordo de Gestão celebrado entre o FACRA e a Entidade de Gestão deve ser aprovado por Decreto Executivo do Ministro da Economia;
+Havendo a necessidade de se proceder à aprovação do referido Acordo;
+Em conformidade com os poderes delegados pelo Presidente da República, nos termos do artigo 137.º da Constituição da República de Angola, do n.º 1 do artigo 2.º do Decreto Presidencial n.º 6/10, de 24 de Fevereiro, e do n.º 1 do artigo 5.º do Estatuto Orgânico do Ministério da Economia, aprovado pelo Decreto Presidencial n.º 227/12, de 3 de Dezembro, determino:
