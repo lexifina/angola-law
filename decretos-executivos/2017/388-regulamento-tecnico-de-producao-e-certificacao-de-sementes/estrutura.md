@@ -1,0 +1,3 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-003)
+- CAPÍTULO II CONDIÇÕES A SATISFAZER PELAS CULTURAS (antes do anexo/art-004)
+- CAPÍTULO III REQUISITOS (antes do anexo/art-013)
