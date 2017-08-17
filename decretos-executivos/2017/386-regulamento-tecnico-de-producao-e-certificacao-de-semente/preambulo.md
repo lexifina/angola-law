@@ -1,0 +1,2 @@
+Havendo necessidade de se aprovar o Regulamento Técnico de Produção e Certificação de Semente de Batata, ao abrigo do estabelecido no Decreto Presidencial n.º 93/16, de 9 de Maio;
+Em conformidade com os poderes delegados pelo Presidente da República, nos termos do artigo 137.º da Constituição da República de Angola, e de acordo com o artigo 2.º do Decreto Presidencial n.º 6/10, de 24 de Fevereiro, combinado com o n.º 2 do artigo 65.º do Decreto Presidencial n.º 93/16, de 9 de Maio, determino:
