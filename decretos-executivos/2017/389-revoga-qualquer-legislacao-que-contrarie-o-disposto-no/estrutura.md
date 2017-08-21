@@ -1,0 +1,4 @@
+- CAPÍTULO I NATUREZA E ATRIBUIÇÕES (antes do art-004)
+- CAPÍTULO II ESTRUTURA ORGÂNICA (antes do anexo/art-004)
+- SECÇÃO I DOS DEPARTAMENTOS (antes do anexo/art-007)
+- CAPÍTULO III DISPOSIÇÕES FINAIS (antes do anexo/art-009)
