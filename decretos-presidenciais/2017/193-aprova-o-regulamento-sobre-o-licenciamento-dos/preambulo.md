@@ -1,0 +1,3 @@
+Havendo necessidade de simplificar e de tornar mais eficientes os procedimentos administrativos de abertura e encerramento de estabelecimentos comerciais de modo a dinamizar as actividades comerciais e a prestação de serviços mercantis no País;
+- Tendo-se constatado ainda a inexistência de regimes aplicáveis a alguns tipos de comércio moderno, bem como a algumas modalidades de prestação individual e impondo-se a clarificação do regime de prestação de serviços mercantis; Atendendo a necessidade de se regulamentar a Lei n.º 1/07, de 14 de Maio, das Actividades Comerciais;
+O Presidente da República decreta, nos termos da alínea 1) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
