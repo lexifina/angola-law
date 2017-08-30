@@ -1,0 +1,3 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-004)
+- CAPÍTULO II COMPOSIÇÃO, ORGANIZAÇÃO E FUNCIONAMENTO (antes do anexo/art-003)
+- CAPÍTULO III REGIME FINANCEIRO (antes do anexo/art-012)
