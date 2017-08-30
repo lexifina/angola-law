@@ -1,0 +1,3 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-004)
+- CAPÍTULO II FUNCIONAMENTO DA BOLSA (antes do anexo/art-005)
+- CAPÍTULO III DISPOSIÇÕES FINAIS (antes do anexo/art-013)
