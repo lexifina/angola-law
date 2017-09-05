@@ -1,0 +1,5 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-004)
+- CAPÍTULO II ACESSO À ACTIVIDADE (antes do anexo/art-003)
+- CAPÍTULO III TAXAS (antes do anexo/art-012)
+- CAPÍTULO IV INFRACÇÕES E SANÇÕES (antes do anexo/art-014)
+- CAPÍTULO V DISPOSIÇÕES FINAIS E TRANSITÓRIAS (antes do anexo/art-024)
