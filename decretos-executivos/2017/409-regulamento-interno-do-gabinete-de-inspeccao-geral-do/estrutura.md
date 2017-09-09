@@ -1,0 +1,6 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-004)
+- CAPÍTULO II ORGANIZAÇÃO E FUNCIONAMENTO (antes do anexo/art-003)
+- CAPÍTULO III DA ACTIVIDADE INSPECTIVA (antes do anexo/art-008)
+- SECÇÃO I PRINCÍPIOS DE ACTUAÇÃO (antes do anexo/art-008)
+- CAPÍTULO IV INSPECTORES DO COMÉRCIO (antes do anexo/art-012)
+- CAPÍTULO V DISPOSIÇÕES FINAIS (antes do anexo/art-022)
