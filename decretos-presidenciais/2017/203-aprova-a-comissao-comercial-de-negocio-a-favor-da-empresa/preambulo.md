@@ -1,0 +1,2 @@
+Considerando que a Empresa Pública Simportex-EP exerce uma grande relevância no mosaico económico e social e a contribuição especial de solidariedade social que pode prestar a uma franja vulnerável da sociedade: Havendo necessidade de dar maior sustentação patrimonial e financeira a empresa em face do apoio a prestar aos Antigos Combatentes e Veteranos da Pátria:
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
