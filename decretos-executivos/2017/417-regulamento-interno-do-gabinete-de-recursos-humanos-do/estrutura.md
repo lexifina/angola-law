@@ -1,0 +1,7 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-004)
+- CAPÍTULO II ORGANIZAÇÃO E FUNCIONAMENTO (antes do anexo/art-004)
+- SECÇÃO I ORGANIZAÇÃO EM GERAL (antes do anexo/art-004)
+- SECÇÃO II ORGANIZAÇÃO EM ESPECIAL (antes do anexo/art-005)
+- SECÇÃO I DEPARTAMENTOS (antes do anexo/art-007)
+- SECÇÃO II (ÓRGÃOS DE APOIO TÉCNICO, QUADRO DE PESSOAL E ORGANIGRAMA) (antes do anexo/art-010)
+- CAPÍTULO III DISPOSIÇÕES FINAIS (antes do anexo/art-012)
