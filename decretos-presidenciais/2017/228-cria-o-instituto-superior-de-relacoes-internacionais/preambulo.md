@@ -1,0 +1,3 @@
+Havendo necessidade de se criar uma Instituição de Ensino Superior Pública, na Região Académica I, vocacionada apenas para formação no domínio das Relações Internacionais, Diplomacia e Ciência Política:
+- Considerando que estão reunidas as condições e pressupostos técnico-pedagógicos e infra-estruturais, previstos na legislação vigente no Sistema de Educação e Ensino para a criação de uma Instituição de Ensino Superior Pública:
+- Tendo em conta o disposto no n.º 2 do artigo 119.º da Lei n.º 17/16, de 7 de Outubro (Lei de Bases do Sistema de Educação e Ensino). O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
