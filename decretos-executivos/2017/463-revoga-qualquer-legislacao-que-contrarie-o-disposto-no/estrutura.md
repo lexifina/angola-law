@@ -1,0 +1,5 @@
+- CAPÍTULO I NATUREZA E ATRIBUIÇÕES (antes do art-004)
+- CAPÍTULO II ESTRUTURA ORGÂNICA (antes do anexo/art-004)
+- SECÇÃO I DOS DEPARTAMENTOS (antes do anexo/art-007)
+- SECÇÃO II ÓRGÃOS DE APOIO TÉCNICO, QUADRO DE PESSOAL E (antes do anexo/art-011)
+- CAPÍTULO III DISPOSIÇÕES FINAIS (antes do anexo/art-013)
