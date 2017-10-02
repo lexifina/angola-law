@@ -1,0 +1,4 @@
+- CAPÍTULO I DEFINIÇÃO E COMPETÊNCIAS (antes do art-004)
+- CAPÍTULO II DA ORGANIZAÇÃO E FUNCIONAMENTO (antes do anexo/art-004)
+- SECÇÃO I DOS DEPARTAMENTOS (antes do anexo/art-008)
+- CAPÍTULO III DISPOSIÇÕES FINAIS (antes do anexo/art-011)
