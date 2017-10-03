@@ -1,0 +1,3 @@
+Considerando que a Universidade 11 de Novembro é uma Instituição de Ensino Superior Pública, criada pelo Decreto Presidencial n.º 7/09, de 12 de Maio, é vocacionada a ministrar cursos de formação graduada e pós-graduada nos termos do disposto no artigo 30.º do Decreto n.º 90/09, de 15 de Dezembro;
+Tendo em conta que a Universidade 11 de Novembro, ministra o Curso de Medicina desde 2009:
+Volvido mais de um ciclo de formação desde a aprovação do referido curso, a Universidade 11 de Novembro, preenche os pressupostos legais para que sejam formalmente introduzidas inovações ao plano de estudos do Curso de Medicina, conforme o disposto no
