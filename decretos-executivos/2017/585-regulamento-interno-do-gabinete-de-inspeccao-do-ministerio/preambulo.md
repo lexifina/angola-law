@@ -1,0 +1,4 @@
+Em conformidade com os poderes delegados pelo Presidente da República, nos termos do artigo
+137.º da Constituição da República de Angola, e de acordo com o disposto no artigo 2.º do Tendo sido aprovado o Estatuto Orgânico do Ministério da Justiça e dos Direitos Humanos pelo
+Decreto Presidencial n.º 121/13, de 23 de Agosto;
+Convindo regulamentar a organização e o funcionamento do Gabinete de Inspecção, em cumprimento do disposto no artigo 11.º, n.º 4, do Decreto Presidencial supracitado;
