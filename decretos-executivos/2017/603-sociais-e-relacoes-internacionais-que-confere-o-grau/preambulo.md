@@ -1,0 +1,1 @@
+Considerando que o Instituto Superior de Ciências Sociais e Relações Internacionais é uma Instituição de Ensino Superior Privada, criada pelo Decreto n.º 26/07, de 7 de Maio, vocacionada a ministrar cursos de formação graduada e pós-graduada nos termos do disposto no
