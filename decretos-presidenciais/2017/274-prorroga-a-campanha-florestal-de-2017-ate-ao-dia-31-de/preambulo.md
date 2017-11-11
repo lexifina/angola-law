@@ -1,0 +1,2 @@
+Tendo em conta que o Decreto Presidencial n.º 124/17, de 9 de Junho, aprova a abertura da Campanha Florestal de 2017 e os Procedimentos para o Licenciamento da Exploração Florestal no âmbito da mesma: Considerando que houve atraso no início da Campanha Florestal de 2017, devido à necessidade de adequação dos procedimentos para o licenciamento da exploração florestal às normas estabelecidas:
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
