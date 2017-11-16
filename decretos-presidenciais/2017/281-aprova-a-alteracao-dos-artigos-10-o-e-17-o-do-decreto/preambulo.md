@@ -1,0 +1,3 @@
+Considerando que através do Decreto Presidencial n.º 208/17, de 22 de Setembro, foi aprovada a regulamentação dos princípios e das normas de organização e de funcionamento dos Órgãos da Administração Local do Estado, que prevê a nível da estrutura orgânica da Administração das Províncias a existência de três Vice-Governadores: Havendo necessidade de se proceder à redução do número de Vice-Governadores, de modo a assegurar o princípio da racionalidade orgânico-funcional, previsto na Lei:
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
+Decreto Presidencial que Altera o Decreto Presidencial n.º 208/17, de 22 de Setembro
