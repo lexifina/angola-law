@@ -1,0 +1,3 @@
+Atendendo que a Justiça Social é um princípio fundamental da organização económica, financeira e fiscal que atribuiu ao Estado o papel de guardião do desenvolvimento e bem-estar social: Tendo em conta o facto de a Província de Cabinda ser uma localidade, cujo acesso terrestre é longínquo e dispendioso, tornando a via aérea o meio de transporte mais corrente para a mobilidade de passageiros:
+Atendendo o disposto na alínea c) do artigo 21.º, das alíneas a) e d) do artigo 90.º da Constituição da República de Angola:
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
