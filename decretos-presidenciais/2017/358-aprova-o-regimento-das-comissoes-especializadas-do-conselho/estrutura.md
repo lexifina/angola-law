@@ -1,0 +1,7 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-004)
+- SECÇÃO I OBJECTO E NATUREZA (antes do art-004)
+- SECÇÃO II COMISSÃO ECONÓMICA (antes do anexo/art-005)
+- SECÇÃO III COMISSÃO PARA A ECONOMIA REAL (antes do anexo/art-009)
+- SECÇÃO IV COMISSÃO PARA A POLÍTICA SOCIAL (antes do anexo/art-012)
+- CAPÍTULO II ORGANIZAÇÃO E FUNCIONAMENTO (antes do anexo/art-015)
+- CAPÍTULO III DISPOSIÇÕES FINAIS (antes do anexo/art-026)
