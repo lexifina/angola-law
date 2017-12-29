@@ -1,0 +1,8 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-004)
+- CAPÍTULO II PROCEDIMENTO (antes do anexo/art-011)
+- SECÇÃO I PLANIFICAÇÃO LEGISLATIVA E DE MONITORIZAÇÃO (antes do anexo/art-011)
+- SECÇÃO II INICIATIVA (antes do anexo/art-013)
+- SECÇÃO III INSTRUÇÃO (antes do anexo/art-018)
+- SECÇÃO IV ANÁLISE TÉCNICA DAS PROPOSTAS (antes do anexo/art-025)
+- CAPÍTULO III FUNCIONAMENTO (antes do anexo/art-031)
+- CAPÍTULO IV DISPOSIÇÕES FINAIS E TRANSITÓRIAS (antes do anexo/art-040)
