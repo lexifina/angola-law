@@ -1,0 +1,3 @@
+Tendo sido criado o Curso de Mestrado em Educação Especial, no Instituto Superior de Ciências de Educação de Benguela da Universidade Katyavala Bwila, por Decreto Executivo n.º 475/17, de 2 de Outubro;
+Havendo necessidade de se aumentar o número máximo de vagas para a frequência do Curso de Mestrado em Educação Especial, urge proceder a um ajuste pontual ao artigo 9.º do Decreto Executivo n.º 475/17, de 2 de Outubro;
+Em conformidade com os poderes delegados pelo Presidente da República, nos termos do artigo 137.º da Constituição da República de Angola, e de acordo com o disposto no ponto n.º 3 do Despacho Presidencial n.º 289/17, de 13 de Outubro, determino:
