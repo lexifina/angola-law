@@ -1,0 +1,4 @@
+Considerando a necessidade de se definir um paradigma e um quadro normativo que clarifiquem as competências e harmonizem a actuação da Administração Central e da Administração Local do Estado, com vista a evitar sobreposições de actividades e, por conseguinte, assegurar maior eficiência; Convindo estabelecer um regime administrativo geral de delimitação e desconcentração de competências e coordenação da actuação territorial da Administração Central e da Administração Local do Estado; Atendendo ao disposto no artigo 5.º e no n.º 1 do artigo 9.º, ambos da Lei n.º 15/16, de 12 de Setembro, da Administração Local do Estado;
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
+REGIME GERAL DE DELIMITAÇÃO E DESCONCENTRAÇÃO DE COMPETÊNCIAS E COORDENAÇÃO DA ACTUAÇÃO TERRITORIAL DA ADMINISTRAÇÃO CENTRAL E DA ADMINISTRAÇÃO LOCAL DO ESTADO
+CAPÍTULO I DISPOSIÇÕES GERAIS
