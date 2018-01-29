@@ -1,0 +1,2 @@
+Havendo a necessidade de se aprovar o Estatuto Orgânico do Ministério da Acção Social, Família e Promoção da Mulher no quadro da fusão entre o ex-Ministério da Assistência e Reinserção Social e ex-Ministério da Família e Promoção da Mulher, conforme a nova orgânica dos departamentos ministeriais auxiliares do Presidente da República e Titular do Poder Executivo;
+O Presidente da República decreta, nos termos da alínea g) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
