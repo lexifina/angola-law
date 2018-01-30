@@ -1,0 +1,2 @@
+Considerando que o Ministério do Ordenamento do Território e Habitação foi criado ao abrigo da alínea p) do artigo 34.º do Decreto Legislativo Presidencial n.º 3/17, de 13 de Outubro; Convindo dar cumprimento ao disposto no n.º 1 do artigo 35.º do referido Decreto Legislativo Presidencial.
+O Presidente da República decreta, nos termos da alínea g) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola o seguinte:
