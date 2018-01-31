@@ -1,0 +1,2 @@
+Havendo necessidade de se actualizar o Estatuto Orgânico do Ministério dos Transportes, criado ao abrigo do Decreto Legislativo Presidencial n.º 3/17, de 13 de Outubro, que estabelece a Organização e Funcionamento dos Órgãos Auxiliares do Presidente da República;
+O Presidente da República decreta, nos termos da alínea g) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
