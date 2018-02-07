@@ -1,0 +1,2 @@
+Havendo necessidade de se proceder a um ajustamento pontual do Decreto Legislativo Presidencial n.º 4/17, de 13 de Outubro, que Estabelece o Regime Orgânico do Conselho de Ministros, com vista a alteração da denominação do Ministério da Hotelaria e Turismo:
+- O Presidente da República decreta, nos termos das alíneas e) e f) do artigo 120.º e do n.º 2 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
