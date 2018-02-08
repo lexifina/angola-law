@@ -1,0 +1,2 @@
+Considerando a necessidade de se aprovar um novo Estatuto Orgânico do Ministério da Administração Pública, Trabalho e Segurança Social, conforme a nova composição dos Departamentos Ministeriais Auxiliares do Titular do Poder do Poder Executivo;
+O Presidente da República decreta, nos termos da alínea g) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
