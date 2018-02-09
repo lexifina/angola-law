@@ -1,0 +1,2 @@
+O Decreto Legislativo Presidencial n.º 3/17, de 13 de Outubro, sobre a Organização e Funcionamento dos Órgãos Auxiliares do Presidente da República prevê a existência do Conselho de Governação Local: Havendo necessidade de se proceder a fixação de regras e procedimentos relativos à preparação e funcionamento das sessões do Conselho de Governação Local:
+O Presidente da República decreta, nos termos da alínea 1) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
