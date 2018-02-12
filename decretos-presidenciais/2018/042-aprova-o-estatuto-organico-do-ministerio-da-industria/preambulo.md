@@ -1,0 +1,2 @@
+Havendo necessidade de se adequar a orgânica e o modo de funcionamento do Ministério da Indústria, a actual estrutura do Poder Executivo estabelecida pelo Decreto Legislativo Presidencial n.º 3/17, de 13 de Outubro, que aprova a Organização e o Funcionamento dos Órgãos Auxiliares do Presidente da República;
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
