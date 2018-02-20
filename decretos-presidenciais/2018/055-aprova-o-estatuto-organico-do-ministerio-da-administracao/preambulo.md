@@ -1,0 +1,2 @@
+Considerando que o Decreto Legislativo Presidencial n.º 3/17, de 13 de Outubro, sobre a Organização e Funcionamento dos Órgãos Auxiliares do Presidente da República, define a nova estrutura do Poder Executivo: Havendo necessidade de se proceder a adequação do Estatuto Orgânico do Ministério da Administração do Território e Reforma do Estado aos novos desafios governativos:
+O Presidente da República decreta, nos termos da alínea g) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
