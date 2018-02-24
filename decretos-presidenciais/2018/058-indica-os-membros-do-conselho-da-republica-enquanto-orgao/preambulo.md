@@ -1,0 +1,2 @@
+A Constituição da República de Angola consagra o Conselho da República como órgão colegial consultivo do Chefe de Estado: Com a realização das eleições gerais recentemente e tomada de posse do Presidente da República, do Vice-Presidente da República, bem como a investidura da Assembleia Nacional, urge a necessidade de adequar a organização e funcionamento do Conselho da República:
+O Presidente da República decreta, nos termos da alínea u) do artigo 119.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
