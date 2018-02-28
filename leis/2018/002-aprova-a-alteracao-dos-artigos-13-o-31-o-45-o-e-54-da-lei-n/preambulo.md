@@ -1,0 +1,6 @@
+A Entidade Reguladora da Comunicação Social Angolana, abreviadamente, ERCA, foi institucionalizada pela Lei n.º 2/17, de 23 de Janeiro, que após a sua entrada em vigor, viu-se a necessidade de se suprimir lacunas e introduzir aperfeiçoamentos no seu texto, designadamente:
+- a) Definir a entidade com competência para convocar a reunião para a eleição do Presidente e do Vice-Presidente do Conselho Directivo da ERCA:
+- b) Encurtar o prazo de 30 (trinta) dias estabelecido no n.º 2 do artigo 45.º concedido às entidades públicas e privadas para fornecerem as informações e documentos solicitados pela ERCA:
+- c) Corrigir a remissão incorrecta feita na alínea b) do artigo 54.º, sobre o regime remuneratório:
+- d) Estabelecer ajudas de custo, nos termos da lei, para os membros do Conselho Consultivo da ERCA, que residem fora da Província de Luanda:
+Justifica-se assim, que se proceda à alteração da Lei n.º 2/17, de 23 de Janeiro - Lei Orgânica da Entidade Reguladora da Comunicação Social Angolana. A Assembleia Nacional aprova, por mandato do povo, nos termos das disposições combinadas da alínea b) do artigo 161.º, da alínea d) do n.º 2 do artigo 166.º e do n.º 3 do artigo 199.º, todos da Constituição da República de Angola, a seguinte: LEI QUE ALTERA A LEI N.º 2/17, DE 23 DE JANEIRO - LEI ORGÂNICA DA ENTIDADE REGULADORA DA COMUNICAÇÃO SOCIAL ANGOLANA
