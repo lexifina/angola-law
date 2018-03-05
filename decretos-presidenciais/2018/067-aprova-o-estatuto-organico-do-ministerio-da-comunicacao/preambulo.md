@@ -1,0 +1,2 @@
+Considerando a necessidade de se dotar o Ministério da Comunicação Social de um novo Estatuto Orgânico, a fim de adequar a sua orgânica funcional às exigências do Decreto Legislativo Presidencial n.º 3/13, de 23 de Agosto: Atendendo o disposto no Decreto Legislativo Presidencial n.º 3/17, de 13 de Outubro, que aprova a Organização e o Funcionamento dos Órgãos Auxiliares do Presidente da República:
+O Presidente da República decreta, nos termos da alínea g) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
