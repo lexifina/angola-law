@@ -1,0 +1,2 @@
+Havendo necessidade de se aprovar os novos modelos de Cartões de Identificação dos Antigos Combatentes, Deficientes de Guerra e Familiares de Combatentes Tombados ou Perecidos, previstos no artigo 7.º da Lei n.º 13/02, de 15 de Outubro, do Antigo Combatente e do Deficiente de Guerra:
+O Presidente da República decreta, nos termos da alínea b) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
