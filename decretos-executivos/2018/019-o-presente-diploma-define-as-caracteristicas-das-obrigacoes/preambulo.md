@@ -1,0 +1,3 @@
+Considerando-se que o Decreto Presidencial n.º 74/18, de 7 de Março, autoriza o Ministro das Finanças a recorrer à emissão especial de Obrigações do Tesouro em Moeda Nacional (OT-MN) por conversão, após validação de atrasados da execução orçamental dos Exercícios de 2011, 2012, 2013, 2014, 2015, 2016 e 2017;
+Tendo sido ouvido o Banco Nacional de Angola;
+Nos termos do artigo 137.º da Constituição da República de Angola, e de acordo com o disposto na alínea d) do n.º 1 do artigo 2.º e nas alíneas b) e d) do n.º 1 do artigo 6.º, ambos do Estatuto Orgânico do Ministério das Finanças, aprovado pelo Decreto Presidencial n.º 31/18, de 7 de Fevereiro, bem como das disposições do artigo 7.º da Lei n.º 1/14, 6 de Fevereiro, determino:
