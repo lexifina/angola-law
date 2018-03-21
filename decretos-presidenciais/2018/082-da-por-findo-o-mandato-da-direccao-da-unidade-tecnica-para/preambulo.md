@@ -1,0 +1,2 @@
+Considerando que através do Decreto Presidencial n.º 185/15, de 2 de Outubro, foi criada a Unidade Técnica para o Investimento Privado, abreviadamente designada U.T.I.P., e havendo necessidade de se dar por findo o mandato das entidades gestoras da respectiva unidade:
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
