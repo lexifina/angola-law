@@ -1,0 +1,6 @@
+Considerando que com a entrada em vigor da Lei n.º 15/16, de 12 de Setembro (Lei da Organização e de Funcionamento dos Órgãos da Administração Local do Estado) e do Decreto
+Presidencial n.º 208/17, de 22 de Setembro (Regulamenta os Princípios e as Normas de Organização e de Funcionamento dos Órgãos da Administração Local do Estado), definiu-se um novo modelo de organização e funcionamento dos órgãos e serviços da Administração Local do Estado.
+Considerando que este modelo recomenda o aprofundamento da desconcentração administrativa a nível local, de forma a permitir uma maior intervenção das estruturas do município na gestão da coisa pública, maior racionalidade orgânica-funcional e de recursos humanos nele integrados e tornar-se num dispositivo normativo piloto das melhores soluções para a futura Administração
+Autárquica.
+Havendo necessidade de se estabelecer o regime de organização e funcionamento dos Órgãos do Governo da Província do Bié, tendo em conta a especificidade local, a estratégia ou os planos de desenvolvimento local daquela Província;
+O Ministro da Administração do Território e Reforma do Estado aprova, após parecer do Ministério das Finanças, nos termos do n.º 1 do artigo 148.º do Decreto Presidencial n.º 208/17, de 22 de Setembro, o seguinte:
