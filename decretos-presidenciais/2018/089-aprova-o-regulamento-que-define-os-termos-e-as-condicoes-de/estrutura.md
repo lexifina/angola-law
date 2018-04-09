@@ -1,0 +1,4 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-004)
+- CAPÍTULO II FUNDO DE EQUILÍBRIO NACIONAL (antes do anexo/art-004)
+- CAPÍTULO III FUNDO DE EQUILÍBRIO MUNICIPAL (antes do anexo/art-010)
+- CAPÍTULO V CONTROLO E FISCALIZAÇÃO (antes do anexo/art-015)
