@@ -1,0 +1,8 @@
+- CAPÍTULO II ORGANIZAÇÃO EM GERAL (antes do art-005)
+- CAPÍTULO III ORGANIZAÇÃO EM ESPECIAL (antes do art-006)
+- SECÇÃO I CONSELHO DIRECTIVO (antes do art-006)
+- SECÇÃO II DIRECÇÃO-GERAL (antes do art-008)
+- SECÇÃO III DIRECÇÃO CLÍNICA (antes do art-013)
+- SECÇÃO IV CHEFIA DE ENFERMAGEM (antes do art-020)
+- SECÇÃO V ADMINISTRAÇÃO (antes do art-023)
+- CAPÍTULO IV DISPOSIÇÕES FINAIS (antes do art-033)
