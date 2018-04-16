@@ -1,0 +1,3 @@
+Considerando que o «Triângulo do Tumpo» foi o palco de um dos mais marcantes e significativos registos da história e do Processo de Libertação das Nações Africanas, a «Batalha do Cuito Cuanavale»;
+Havendo necessidade de promover o reconhecimento do sítio como elemento do Património Histórico-Cultural do nosso País;
+Em conformidade com os poderes delegados pelo Presidente da República, nos termos do artigo 137.º da Constituição da República de Angola, e no uso das faculdades que me são conferidas pelo artigo 12.º da Lei n.º 14/05, de 7 de Outubro, Lei do Património Cultural, combinado com os artigos 6.º, 7.º e 16.º do Decreto Presidencial n.º 53/13, de 6 de Junho, Regulamento do Património Imóvel, determino:
