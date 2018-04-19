@@ -1,0 +1,2 @@
+- CAPÍTULO I OBJECTO E ÂMBITO DE APLICAÇÃO (antes do art-003)
+- CAPÍTULO II TRANSIÇÃO (antes do anexo/art-002)
