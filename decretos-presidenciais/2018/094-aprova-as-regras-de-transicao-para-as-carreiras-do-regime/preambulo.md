@@ -1,0 +1,2 @@
+Atendendo a necessidade de se efectivar a transição das carreiras dos Técnicos de Justiça e dos Funcionários Administrativos da Procuradoria-Geral da República à luz do disposto no artigo 182.º da Lei n.º 22/12, de 14 de Agosto, da Orgânica da Procuradoria-Geral da República e do Ministério Público:
+O Presidente da República decreta, nos termos da alínea l) do artigo 120.º e n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
