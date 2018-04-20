@@ -1,0 +1,3 @@
+Havendo necessidade de classificar o Túmulo do Soberano Mwene Vunongue (1880-1886), que resistiu ao colonialismo em Angola, junto na Comunidade Nganguela e em outras linhagens da região;
+Reconhecendo a necessidade de promover o seu reconhecimento como um importante lugar da nossa Memória Colectiva;
+Em conformidade com os poderes delegados pelo Presidente da República, nos termos do artigo 137.º da Constituição da República de Angola, e de acordo com o artigo 2.º do Despacho Presidencial n.º 289/17, de 13 de Outubro, e no uso das faculdades que me são conferidas pelo Artigo 12.º da Lei n.º 14/05, de 7 de Outubro, Lei do Património Cultural, combinado com o n.º 1 do artigo 19.º do Decreto Presidencial n.º 53/13, de 6 de Junho, determino:
