@@ -1,0 +1,3 @@
+Considerando que Mbongue ya Matadi é o local onde ocorreu em 1907, uma das mais importantes batalhas de resistência à ocupação e colonização portuguesa da Região dos Dembos;
+Reconhecendo a necessidade de promover o seu reconhecimento como elemento do Património Histórico-Cultural de Angola;
+Em conformidade com os poderes delegados pelo Presidente da República, nos termos do artigo 137.º da Constituição da República de Angola, e de acordo com o n.º 1 do Despacho Presidencial n.º 289/13, de 13 de Outubro, e no uso das faculdades que me são conferidas pelo n.º 4 do artigo 12.º da Lei n.º 14/05, de 7 de Outubro, Lei do Património Cultural, combinado com o n.º 1 do artigo 19.º do Decreto Presidencial n.º 53/13, de 6 de Junho, determino:
