@@ -1,0 +1,2 @@
+Considerando que o Instituto Superior Politécnico Metropolitano é uma Instituição de Ensino Superior privada, criada pelo Decreto Executivo n.º 110/11, de 5 de Agosto, está vocacionada a ministrar cursos de formação graduada e pós-graduada, nos termos do disposto no artigo 30.º do Decreto n.º 90/09, de 15 de Dezembro;
+Tendo em conta que estão reunidos todos os pressupostos legais para que seja formalmente criado o Curso de Pós-Graduação Profissional em Finanças Públicas, conforme previsto no
