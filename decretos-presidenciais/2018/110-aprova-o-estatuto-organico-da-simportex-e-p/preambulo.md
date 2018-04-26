@@ -1,0 +1,2 @@
+Considerando que o Decreto n.º 8/06, de 21 de Abril, que aprova o Estatuto Orgânico da SIMPORTEX-E.P. se encontra desajustado à Lei n.º 11/13, de 3 de Setembro, sobre as Bases do Sector Empresarial Público: Havendo necessidade de se conformar o modelo de funcionamento, bem como a estrutura orgânica ao novo regime jurídico das empresas do Estado:
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
