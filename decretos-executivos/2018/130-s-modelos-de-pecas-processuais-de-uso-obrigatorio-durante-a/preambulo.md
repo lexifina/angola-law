@@ -1,0 +1,4 @@
+Considerando que a Instrução dos Processos Disciplinares deve observar e respeitar, inequivocamente, os preceitos legais sobre a forma do processo, actos processuais, prazos legais e da competência disciplinar para a aplicação das penas disciplinares;
+Considerando igualmente que a boa administração da Justiça Administrativa constitui uma premissa fundamental na manutenção e defesa da disciplina instituída;
+Urgindo a necessidade de se uniformizar os Modelos de Peças Processuais utilizadas durante a fase de Instrução de Processos Disciplinares nos distintos Órgãos Executivos Directos e Locais do MININT;
+Em conformidade com os poderes delegados pelo Presidente da República, nos termos do artigo 137.º da Constituição da República de Angola, conjugado com o n.º 2 do artigo 43.º do Estatuto Orgânico do Ministério do Interior, aprovado pelo Decreto Presidencial n.º 32/18, de 7 de Fevereiro, determino:
