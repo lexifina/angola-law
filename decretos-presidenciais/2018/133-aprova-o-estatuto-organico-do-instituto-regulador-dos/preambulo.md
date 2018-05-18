@@ -1,0 +1,2 @@
+Havendo necessidade de se ajustar o Estatuto Orgânico do Instituto Regulador dos Derivados do Petróleo, ao paradigma que estabelece as Regras de Criação, Estruturação e Funcionamento dos Institutos Públicos, constantes do Decreto Legislativo Presidencial n.º 2/13, de 25 de Junho:
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
