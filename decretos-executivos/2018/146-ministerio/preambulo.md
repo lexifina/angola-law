@@ -1,0 +1,1 @@
+Com a aprovação do Estatuto Orgânico do Ministério da Educação através do Decreto Presidencial n.º 17/18, de 25 de Janeiro, torna-se necessário regulamentar o funcionamento do Gabinete de Inspecção Nacional de Educação, nos termos do disposto na alínea d) do n.º 3 do
