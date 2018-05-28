@@ -1,0 +1,3 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do anexo/art-004)
+- CAPÍTULO II (antes do anexo-2/art-005)
+- CAPÍTULO III DISPOSIÇÕES FINAIS (antes do anexo-2/art-010)
