@@ -1,0 +1,1 @@
+Com a aprovação do Estatuto Orgânico do Ministério da Educação através do Decreto Presidencial n.º 17/18, de 25 de Janeiro, torna-se necessário regulamentar o funcionamento da Direcção Nacional de Avaliação e Acreditação, nos termos do disposto na alínea f) do n.º 4 do
