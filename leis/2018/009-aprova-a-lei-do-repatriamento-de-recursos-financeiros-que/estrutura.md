@@ -1,0 +1,5 @@
+- CAPÍTULO II REPATRIAMENTO VOLUNTÁRIO (antes do art-004)
+- Capítulo, não podem ser utilizados como indício ou elemento para efeitos de qualquer procedimento fiscal, cambial, penal, civil, disciplinar ou contravencional. (antes do art-008)
+- CAPÍTULO III REPATRIAMENTO COERCIVO E SEUS EFEITOS (antes do art-011)
+- CAPÍTULO IV DEPÓSITOS BANCÁRIOS (antes do art-015)
+- CAPÍTULO V DISPOSIÇÕES FINAIS E TRANSITÓRIAS (antes do art-017)
