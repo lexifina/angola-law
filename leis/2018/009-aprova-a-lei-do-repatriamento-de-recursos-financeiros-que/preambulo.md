@@ -1,0 +1,4 @@
+Havendo necessidade de se aprovar um regime que oriente e incentive o repatriamento voluntário de recursos financeiros domiciliados no exterior do País, por cidadãos nacionais residentes e empresas com sede no território nacional: Dada a necessidade de o Estado se dotar de instrumentos e mecanismos complementares, para permitir o repatriamento de recursos financeiros de origem ilícita e colocá-los ao serviço da economia nacional contribuindo assim para o desenvolvimento do País e para o bem-estar das populações.
+A Assembleia Nacional aprova, por mandato do Povo, nos termos das disposições combinadas da alínea b) do artigo 161.º e da alínea d) do n.º 2 do artigo 166.º, ambos da Constituição da República de Angola, a seguinte:
+LEI DE REPATRIAMENTO DE RECURSOS FINANCEIROS
+CAPÍTULO I DISPOSIÇÕES GERAIS
