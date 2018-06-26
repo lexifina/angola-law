@@ -1,0 +1,4 @@
+A diversificação da economia nacional e o consequente crescimento e especialização da produção, ao nível do mercado de produção interna e das exportações, requer volumes adequados de investimento privado nacional e estrangeiro, enquanto motor da actividade produtiva, cabendo ao Estado o papel de agente promotor e regulador do desenvolvimento económico e social. Havendo necessidade de se proceder a ajustamentos ao quadro legal e institucional vigente para que se torne mais célere, facilitado e seguro o processo de promoção, captação e execução de investimentos privados na economia nacional. A Assembleia Nacional aprova, por mandato do povo, nos termos do n.º 2 do artigo 165.º e da alínea d) do n.º 2 do artigo 166.º, ambos da Constituição da República de Angola, a seguinte:
+LEI DO INVESTIMENTO PRIVADO
+CAPÍTULO I
+DISPOSIÇÕES GERAIS
