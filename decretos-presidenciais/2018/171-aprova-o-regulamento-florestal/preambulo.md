@@ -1,0 +1,2 @@
+Considerando que a Lei n.º 6/17, de 24 de Janeiro, de Bases de Florestas e Fauna Selvagem, estabelece as normas gerais que visam garantir a conservação e o uso sustentável das florestas e ainda as bases gerais para o exercício das actividades com elas relacionadas: Havendo necessidade de se regulamentar a referida Lei, relativamente à gestão sustentável de recursos florestais e seus ecossistemas:
+O Presidente da República decreta, nos termos da alínea l) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
