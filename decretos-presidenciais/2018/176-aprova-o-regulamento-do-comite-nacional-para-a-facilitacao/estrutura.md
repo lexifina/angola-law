@@ -1,0 +1,5 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-004)
+- CAPÍTULO II ORGANIZAÇÃO E FUNCIONAMENTO (antes do anexo/art-007)
+- CAPÍTULO III MEMBROS DA COMISSÃO (antes do anexo/art-015)
+- CAPÍTULO IV GESTÃO FINANCEIRA (antes do anexo/art-020)
+- CAPÍTULO V DISPOSIÇÕES FINAIS (antes do anexo/art-021)
