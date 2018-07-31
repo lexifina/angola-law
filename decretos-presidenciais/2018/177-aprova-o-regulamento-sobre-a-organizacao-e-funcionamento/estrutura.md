@@ -1,0 +1,6 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-004)
+- CAPÍTULO II OPERADORES E CRITÉRIOS DE ACESSO (antes do anexo/art-008)
+- CAPÍTULO III POSTOS DE VENDA (antes do anexo/art-012)
+- CAPÍTULO IV ORIENTAÇÃO E ACOMPANHAMENTO (antes do anexo/art-015)
+- CAPÍTULO V ORGANIZAÇÃO E FUNCIONAMENTO DO MAB (antes do anexo/art-017)
+- CAPÍTULO VI DISPOSIÇÕES FINAIS (antes do anexo/art-019)
