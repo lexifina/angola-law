@@ -1,0 +1,2 @@
+Atendendo a necessidade de se actualizar e ajustar a carreira aos novos desafios e as necessidades reais do Serviço Nacional de Saúde, contribuindo deste modo para melhoria de gestão da carreira e assistência médica: Tendo em conta o disposto no n.º 2 do artigo 14.º da Lei n.º 21-B/92, de 28 de Agosto, de Bases do Sistema Nacional de Saúde:
+O Presidente da República decreta, nos termos da alínea l) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
