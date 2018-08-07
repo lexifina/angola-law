@@ -1,0 +1,5 @@
+- CAPÍTULO II REALIZAÇÃO E EXECUÇÃO DO RAPP 2018/2019 (antes do art-003)
+- CAPÍTULO III ÓRGÃOS E COMPETÊNCIAS (antes do art-008)
+- CAPÍTULO IV ORÇAMENTO (antes do art-017)
+- CAPÍTULO V COMUNICAÇÃO E DIFUSÃO (antes do art-019)
+- CAPÍTULO VI DISPOSIÇÕES FINAIS (antes do art-021)
