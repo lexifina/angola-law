@@ -1,0 +1,2 @@
+Havendo necessidade de constituir a Comissão encarregue da Preparação do Projecto de Candidatura de Angola visando a inscrição do sítio «Cuíto Cuanavale» a Património da Humanidade;
+Em conformidade com os poderes delegados pelo Presidente da República, nos termos do artigo 137.º da Constituição da República de Angola, de acordo com as disposições conjugadas do n.º 3 do artigo 4.º do Decreto Presidencial n.º 35/18, de 8 de Fevereiro, e do n.º 1 do Despacho Presidencial n.º 289/17, de 13 de Outubro, determino:
