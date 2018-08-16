@@ -1,0 +1,6 @@
+Considerando a necessidade de se proceder a um ajustamento pontual do Regulamento do Fundo Social dos Funcionários do Ministério dos Recursos Minerais e Petróleos, aprovado pelo
+Decreto Executivo n.º 37/18, de 6 de Abril, para reflectir a nova mudança na aplicação da receita no âmbito da elaboração do plano financeiro;
+Tendo em conta que o Fundo Social dos Trabalhadores do Ministério dos Recursos Minerais e Petróleos é ainda constituído por uma contribuição obrigatória a pagar pelos seus membros a título de quota mensal, bem como por quaisquer outros valores que lhe forem atribuídos, legados ou doados por quaisquer entidades públicas ou privadas;
+Considerando que Fundo Social dos Funcionários concede benefícios sociais com objectivo de contribuir para a melhoria da qualidade de vida e bem-estar dos funcionários do Ministério dos Recursos Minerais e Petróleos, podendo caso as condições financeiras o permitam organizar actividades recreativas, culturais e desportivas, assim como participar em algumas despesas especificadas no Regulamento, em prol dos funcionários;
+Em conformidade com os poderes delegados pelo Presidente da República, nos termos do artigo
+137.º da Constituição da República de Angola, determino:
