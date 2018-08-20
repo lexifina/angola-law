@@ -1,0 +1,4 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-005)
+- CAPÍTULO II ATRIBUIÇÕES DO GCRAPP 2018/2019 (antes do anexo/art-004)
+- CAPÍTULO III ORGANIZAÇÃO E FUNCIONAMENTO (antes do anexo/art-005)
+- CAPÍTULO IV PESSOAL E ORGANIGRAMA (antes do anexo/art-015)
