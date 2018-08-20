@@ -1,0 +1,2 @@
+Havendo necessidade de se criar um órgão de natureza interdisciplinar de assessoria geral e especial do Instituto Nacional de Estatística (INE) e dos Gabinetes de Estudos, Planeamento e Estatística (GEPE) do Ministério da Agricultura e Florestas e do Ministério das Pescas e do Mar, no âmbito da realização do Recenseamento Agro-Pecuário e Pesca (RAPP) em todo o território nacional durante os anos de 2018 e 2019:
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
