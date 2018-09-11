@@ -1,0 +1,4 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-004)
+- CAPÍTULO II ESTATUTO DE BENEFICIÁRIO DO COMÉRCIO FRONTEIRIÇO (antes do anexo/art-003)
+- CAPÍTULO III FISCALIZAÇÃO (antes do anexo/art-007)
+- CAPÍTULO IV DISPOSIÇÕES FINAIS (antes do anexo/art-009)
