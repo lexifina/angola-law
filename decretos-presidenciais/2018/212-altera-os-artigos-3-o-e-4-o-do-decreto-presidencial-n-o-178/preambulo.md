@@ -1,0 +1,2 @@
+Havendo necessidade de se ajustar a organização do Comité de Gestão Participativa do Centro Histórico de Mbanza Congo, ao Decreto Legislativo Presidencial n.º 3/17, de 13 de Outubro, que aprova a organização e funcionamento dos Órgãos Auxiliares do Presidente da República:
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
