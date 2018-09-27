@@ -1,0 +1,2 @@
+Considerando que a Lei n.º 15/16, de 12 de Setembro, da Administração Local do Estado, prevê nos seus artigos 12.º e 16.º a existência dos Conselhos de Auscultação da Comunidade, nos níveis de Administração Provincial, Municipal, Comunal e de Distrito Urbano: Havendo necessidade de se regulamentar, em sede de um único Diploma, a estrutura de organização e funcionamento do referido Órgão:
+O Presidente da República decreta, nos termos da alínea l) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
