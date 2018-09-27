@@ -1,0 +1,3 @@
+Considerando que os relatórios constituem um instrumento de capital importância para a mensuração da linha que separa o planeado e o realizado, bem como o impacto das políticas públicas a nível local, facilitando a monitorização dos programas do Executivo: Havendo necessidade de assegurar o acompanhamento, controlo, fiscalização e prestação de contas dos Órgãos da Administração Local do Estado que concorram para a boa governação, em conformidade com o disposto no n.º 4 do artigo 6.º da Lei n.º 15/16, de 12 de Setembro, da Administração Local do Estado:
+O Presidente da República decreta, nos termos da alínea l) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
+CAPÍTULO I DISPOSIÇÕES GERAIS
