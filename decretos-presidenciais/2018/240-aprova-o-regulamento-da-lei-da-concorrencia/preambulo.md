@@ -1,0 +1,2 @@
+Atendendo a necessidade de se assegurar a clarificação das regras e procedimentos que conduzem a tramitação dos processos relativos aos acordos anti-concorrenciais, às outras práticas restritivas da Concorrência e ao Controlo de Concentrações de Empresas; Havendo necessidade de se regulamentar, nos termos do artigo 54.º, a Lei n.º 5/18, de 10 de Maio, da Concorrência;
+O Presidente da República decreta, nos termos da alínea l) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
