@@ -1,0 +1,6 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-004)
+- CAPÍTULO II ORGANIZAÇÃO (antes do anexo/art-002)
+- SECÇÃO I ÓRGÃOS DE DIRECÇÃO E CONSULTA (antes do anexo/art-003)
+- SECÇÃO II DEPARTAMENTOS (antes do anexo/art-005)
+- CAPÍTULO III DO PESSOAL (antes do anexo/art-008)
+- CAPÍTULO IV DISPOSIÇÕES FINAIS (antes do anexo/art-010)
