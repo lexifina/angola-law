@@ -1,0 +1,5 @@
+- CAPÍTULO II UTILIZAÇÃO DOS SÍMBOLOS NACIONAIS (antes do art-006)
+- SECÇÃO I BANDEIRA NACIONAL (antes do art-006)
+- SECÇÃO II INSÍGNIA NACIONAL (antes do art-011)
+- SECÇÃO III HINO NACIONAL (antes do art-012)
+- CAPÍTULO III DISPOSIÇÕES FINAIS (antes do art-013)
