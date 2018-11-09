@@ -1,0 +1,2 @@
+Havendo a necessidade de dotar as Delegações Municipais do Ministério do Interior de um instrumento jurídico que estabelece a sua estrutura, organização e funcionamento;
+Em consonância com os poderes delegados pelo Presidente da República, Titular do Poder Executivo, nos termos do artigo 137.º da Constituições da República de Angola, combinado com n.º 1 do artigo 7.º do Estatuto Orgânico do MININT, aprovado pelo Decreto Presidencial n.º 32/18, de 7 de Fevereiro, determino:
