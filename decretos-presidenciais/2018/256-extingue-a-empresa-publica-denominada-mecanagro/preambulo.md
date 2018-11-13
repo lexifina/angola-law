@@ -1,0 +1,2 @@
+Havendo necessidade de se reduzir os encargos do Estado na economia, centrando a sua intervenção em sectores que são estratégicos para o desenvolvimento do tecido empresarial público e para a satisfação das necessidades elementares das populações:
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, conjugados com o n.º 1 do artigo 56.º da Lei n.º 11/13, de 3 de Setembro, Lei de Bases do Sector Empresarial Público, o seguinte:
