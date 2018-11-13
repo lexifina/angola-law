@@ -1,0 +1,6 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-004)
+- CAPÍTULO II ORGANIZAÇÃO E FUNCIONAMENTO (antes do anexo/art-003)
+- SECÇÃO I ÓRGÃO DE DIRECÇÃO (antes do anexo/art-004)
+- SECÇÃO II SERVIÇOS (antes do anexo/art-005)
+- CAPÍTULO III GESTÃO FINANCEIRA E PATRIMONIAL (antes do anexo/art-010)
+- CAPÍTULO IV QUADRO DE PESSOAL E ORGANIGRAMA (antes do anexo/art-013)
