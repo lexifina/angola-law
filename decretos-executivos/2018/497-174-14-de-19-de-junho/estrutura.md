@@ -1,0 +1,3 @@
+- CAPÍTULO I DEFINIÇÕES E COMPETÊNCIAS (antes do art-004)
+- CAPÍTULO II CONSTITUIÇÃO (antes do anexo/art-002)
+- CAPÍTULO III FUNCIONAMENTO (antes do anexo/art-003)
