@@ -1,0 +1,6 @@
+- CAPÍTULO I DEFINIÇÃO E ATRIBUIÇÕES (antes do art-004)
+- CAPÍTULO II ESTRUTURA (antes do anexo/art-002)
+- CAPÍTULO III ATRIBUIÇÕES E COMPETÊNCIAS EM ESPECIAL (antes do anexo/art-003)
+- SECÇÃO I DIRECÇÃO (antes do anexo/art-003)
+- SECÇÃO II DEPARTAMENTOS (antes do anexo/art-004)
+- CAPÍTULO IV PESSOAL (antes do anexo/art-008)
