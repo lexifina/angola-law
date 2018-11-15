@@ -1,0 +1,3 @@
+- CAPÍTULO I DEFINIÇÃO E COMPETÊNCIAS (antes do art-004)
+- CAPÍTULO II COMPETÊNCIAS EM ESPECIAL (antes do anexo/art-002)
+- CAPÍTULO III PESSOAL (antes do anexo/art-003)
