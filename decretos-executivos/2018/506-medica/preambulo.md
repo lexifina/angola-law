@@ -1,0 +1,4 @@
+Considerando que a dinâmica de evolução da Ciência Aeronáutica tem determinado a revisão regular das normas e práticas recomendadas do Direito Internacional Público Aéreo, adoptadas ao abrigo da Convecção de Chicago de 1944, sobre a Aviação Civil Internacional, designadamente os Normativos Técnicos Aeronáutico;
+Considerando que o n.º 2 e o n.º 5 do artigo 10.º da Lei n.º 1/08, de 16 de Janeiro - Lei da Aviação Civil, estabelece normas e práticas recomendas para a garantia da implementação dos anexos a convecção sobre a Aviação Civil Internacional, a Autoridade Aeronáutica tem o poder e o dever de emitir e publicar Normativos Aeronáuticos;
+Em conformidade com os poderes delegados pelo Presidente da República, nos termos do artigo
+137.º da Constituição da República de Angola, e do n.º 2 do artigo 10.º da Lei n.º 1/08, de 16 de Janeiro, Lei da Aviação Civil, determino:
