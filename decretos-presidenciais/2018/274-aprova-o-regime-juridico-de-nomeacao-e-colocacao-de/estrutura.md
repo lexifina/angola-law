@@ -1,0 +1,3 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-004)
+- CAPÍTULO II FUNCIONAMENTO E COLOCAÇÃO (antes do anexo/art-003)
+- CAPÍTULO III DIREITOS E DEVERES (antes do anexo/art-009)
