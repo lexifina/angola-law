@@ -1,0 +1,2 @@
+Havendo a necessidade de adequar o processo de instrução de pedidos de autorização para a constituição das Instituições Financeiras Não Bancárias; No uso das competências conferidas pelas disposições combinadas previstas no artigo 64.º da Lei n.º 12/15, de 17 de Junho - Lei de Bases das Instituições Financeiras, e pelo disposto na alínea f) do n.º 1 do artigo 21.º e a alínea d) do n.º 1 do artigo 51.º, ambos da Lei n.º 16/10, de 15 de Julho - Lei do Banco Nacional de Angola, determino:
+CAPÍTULO I DISPOSIÇÕES GERAIS
