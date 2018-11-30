@@ -1,0 +1,3 @@
+O Regime Jurídico sobre o Repatriamento de Recursos Financeiros domiciliados no exterior do País foi aprovado pela Lei n.º 9/18, de 26 de Junho. De acordo com o referido Regime Jurídico, os recursos financeiros repatriados devem contribuir para o crescimento e para a diversificação da economia nacional, através da sua aplicação em programas de desenvolvimento económico e social: Considerando que a referida Lei atribui no artigo 18.º ao Titular do Poder Executivo competência para estabelecer um quadro de regras e procedimentos com vista à sua boa execução:
+O Presidente da República decreta, nos termos da alínea l) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
+CAPÍTULO I DISPOSIÇÕES GERAIS
