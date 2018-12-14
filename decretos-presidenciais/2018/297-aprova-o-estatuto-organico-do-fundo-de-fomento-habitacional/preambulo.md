@@ -1,0 +1,2 @@
+Considerando que a Lei n.º 3/07, de 3 de Setembro, de Bases do Fomento Habitacional, criou o Fundo de Fomento Habitacional com a finalidade de financiar as actividades de promoção, urbanização, construção e gestão do Parque Habitacional do Estado: Havendo necessidade de se definir a estrutura orgânica e funcional do referido Fundo, bem como ajustá-la à actual conjuntura económico-social e jurídica do País:
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
