@@ -1,0 +1,2 @@
+Havendo necessidade de assegurar o cumprimento das regras estabelecidas no Código Mineiro, bem como a execução do Decreto Presidencial n.º 174/15, de 15 de Setembro, sobre licenças ociosas;
+O Ministro dos Recursos Minerais e Petróleos decreta, em conformidade com os poderes delegados pelo Presidente da República, nos termos do artigo 137.º da Constituição da República de Angola, e de acordo com as disposições combinadas da alínea a) do artigo 55.º e das alíneas a), b), c) e d) do artigo 56.º do Código Mineiro, o seguinte:
