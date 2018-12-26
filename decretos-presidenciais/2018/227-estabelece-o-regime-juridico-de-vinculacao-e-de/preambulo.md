@@ -1,0 +1,3 @@
+Ao longo da vigência do Decreto n.º 38/08, de 19 de Junho, que estabelece o Regime Jurídico da Vinculação e de Contribuição da Protecção Social Obrigatória, constatou-se que determinadas matérias deveriam ser objecto de aperfeiçoamento de modo a permitir a sua melhor interpretação e aplicação: Tendo em vista o aperfeiçoamento do Regime Jurídico de Vinculação e de Contribuição da Protecção Social Obrigatória e o consequente cumprimento dos requisitos legais para o acesso às prestações:
+O Presidente da República decreta, nos termos da alínea l) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
+CAPÍTULO I DISPOSIÇÕES GERAIS
