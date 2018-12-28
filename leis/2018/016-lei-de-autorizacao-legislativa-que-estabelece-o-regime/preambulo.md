@@ -1,0 +1,3 @@
+Havendo necessidade de se criarem mecanismos que permitam à Entidade Gestora da Protecção Social Obrigatória realizar cobranças de dívidas resultantes do incumprimento das contribuições, juros de mora e das multas, com vista a garantir os recursos financeiros necessários para o pagamento das prestações futuras e a sustentabilidade financeira do Sistema de Segurança Social:
+A Assembleia Nacional aprova, por mandato do povo, nos termos das disposições combinadas da alínea c) do artigo 161.º, do n.º 2 do artigo 165.º e da alínea e) do n.º 2 do artigo 166.º, todos da Constituição da República de Angola, a seguinte:
+LEI DE AUTORIZAÇÃO LEGISLATIVA QUE ESTABELECE O REGIME JURÍDICO DE REGULARIZAÇÃO E COBRANÇA DE DÍVIDA À PROTECÇÃO SOCIAL OBRIGATÓRIA
