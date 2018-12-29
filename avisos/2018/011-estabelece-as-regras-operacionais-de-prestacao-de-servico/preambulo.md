@@ -1,0 +1,2 @@
+Havendo necessidade de se proceder a alteração do enquadramento regulamentar e procedimentos operacionais da prestação de serviços de pagamento; Nos termos das disposições combinadas do n.º 34 do artigo 2.º e da alínea g) do n.º 1 do artigo 7.º da Lei n.º 12/15, de 17 de Junho - Lei de Bases das Instituições Financeiras, da alínea q) do artigo 2.º da Lei n.º 5/05, de 29 de Julho - Lei do Sistema de Pagamentos e do artigo 51.º da Lei n.º 16/10, de 15 de Julho - Lei do Banco Nacional de Angola, Determino:
+CAPÍTULO I DISPOSIÇÕES GERAIS
