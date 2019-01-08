@@ -1,0 +1,2 @@
+Considerando que nos termos do artigo 135.º da Constituição da República, o Conselho da República é um órgão colegial de natureza consultiva auxiliar do Presidente da República, enquanto Chefe do Estado: Havendo necessidade de se aprovar o Regimento do Conselho da República, nos termos da Constituição da República:
+O Presidente da República decreta, nos termos da alínea l) do artigo 120.º e do n.º 3 do artigo 125.º e do n.º 4 do artigo 135.º, todos da Constituição da República de Angola, o seguinte:
