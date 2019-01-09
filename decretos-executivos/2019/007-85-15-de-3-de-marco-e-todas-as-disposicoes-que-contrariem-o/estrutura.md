@@ -1,0 +1,4 @@
+- CAPÍTULO I DEFINIÇÃO E ATRIBUIÇÕES (antes do art-004)
+- CAPÍTULO II DA ORGANIZAÇÃO E FUNCIONAMENTO (antes do anexo/art-003)
+- CAPÍTULO III DO QUADRO DE PESSOAL E ORGANIGRAMA (antes do anexo/art-008)
+- CAPÍTULO IV DISPOSIÇÕES FINAIS (antes do anexo/art-012)
