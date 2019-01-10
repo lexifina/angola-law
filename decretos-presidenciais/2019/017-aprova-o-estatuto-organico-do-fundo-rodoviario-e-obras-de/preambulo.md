@@ -1,0 +1,2 @@
+Havendo necessidade de se reestruturar o Fundo Rodoviário, tornando-o mais abrangente na captação de recursos destinados ao financiamento para execução do Programa Nacional de Conservação e Manutenção de Estradas e Obras de Emergência que não possam ser previstas no Programa de Investimento Público:
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
