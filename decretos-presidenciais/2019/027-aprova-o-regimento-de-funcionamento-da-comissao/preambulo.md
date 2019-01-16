@@ -1,0 +1,2 @@
+Tendo em conta que nos termos da alínea c) do n.º 2 do artigo 43.º da Lei n.º 3/04, de 25 de Junho, do Ordenamento do Território e do Urbanismo, a Comissão Interministerial do Ordenamento do Território e do Urbanismo é um órgão auxiliar do Titular do Poder Executivo: Havendo necessidade de se aprovar o Regimento da Comissão Interministerial do Ordenamento do Território e do Urbanismo:
+O Presidente da República decreta, nos termos da alínea l) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
