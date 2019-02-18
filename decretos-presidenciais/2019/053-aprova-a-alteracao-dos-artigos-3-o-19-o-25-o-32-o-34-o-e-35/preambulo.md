@@ -1,0 +1,2 @@
+Havendo necessidade de se alterar o Decreto Presidencial n.º 195/15, de 7 de Outubro, que aprova o Regulamento da Lei do Mecenato, visando clarificar os procedimentos relativos ao registo de mecenas, organização e funcionamento da Comissão de Avaliação, bem como os actos relativos ao mecanismo de isenções e benefícios fiscais, definidos pela Lei n.º 8/12, de 18 de Janeiro, do Mecenato:
+O Presidente da República decreta, nos termos da alínea l) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
