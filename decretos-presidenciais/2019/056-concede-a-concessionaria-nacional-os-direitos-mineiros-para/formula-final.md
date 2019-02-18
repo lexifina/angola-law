@@ -1,0 +1,10 @@
+O Presidente da República, JOÃO MANUEL GONÇALVES LOURENÇO.
+ANEXO A
+A que se refere o n.º 1 do artigo 2.º
+BLOCO 46
+Descrição da Área de Concessão
+- A Área de Concessão apresentada no mapa em anexo é limitada pelas linhas definidas pelos pontos de 1 a 8.
+- Começando com o ponto de intercepção entre o Paralelo 6º01’59.92” S e o Meridiano 9º59’49.45” E temos o ponto 1 com as coordenadas de Latitude 6º01’59.92” S e Longitude 9º59’49.45” E.
+Partindo deste ponto para a direcção Este, seguindo o Paralelo 6º01’59.93” S até interceptar o Meridiano 10º24’49.47” E temos o ponto 2 com as coordenadas de Latitude 6º01’59.93” S e Longitude 10º24’49.47” E. Partindo deste ponto para a direcção Sul, seguindo o Meridiano 10º24’49.47” E até interceptar o Paralelo 6º20’05.42” S temos o ponto 3 com as coordenadas de Latitude 6º20’05.42” S e Longitude 10º24’49.47” E. Partindo deste ponto para a direcção Este, seguindo o Paralelo 6º20’05.42” S até interceptar o Meridiano 10º29’49.47” E temos o ponto 4 com as coordenadas de Latitude 6º20’05.42” S e Longitude 10º29’49.47” E. Partindo deste ponto para a direcção Sul, seguindo o Meridiano 10º29’49.47” E até interceptar o Paralelo 6º25’05.40” S temos o ponto 5 com as coordenadas de Latitude 6º25’05.40” S e Longitude 10º29’49.47” E. Partindo deste ponto para a direcção Oeste, seguindo o Paralelo 6º25’05.39” S até interceptar o Meridiano 10º04’49.45” E temos o ponto 6 com as coordenadas de Latitude 6º25’05.39” S e Longitude 10º04’49.45” E. Partindo deste ponto para a direcção Norte, seguindo o Meridiano 10º04’49.45” E até interceptar o Paralelo 6º20’05.42” S temos o ponto 7 com as coordenadas de Latitude 6º20’05.42” S e Longitude 10º04’49.45” E. Partindo deste ponto para a direcção Oeste, seguindo o Paralelo 6º20’05.41” S até interceptar o Meridiano 9º59’49.44” E temos o ponto 8 com as coordenadas de Latitude 6º20’05.41” S e Longitude 9º59’49.44” E. Finalmente partindo deste ponto para à direcção Norte, seguindo o Meridiano 9º59’49.44” E até interceptar o ponto 1.
+- As coordenadas acima citadas referem-se ao Datum WGS84.
+O Presidente da República, JOÃO MANUEL GONÇALVES LOURENÇO.
