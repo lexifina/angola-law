@@ -1,0 +1,2 @@
+Considerando a necessidade de se prorrogar o período de vigência do Decreto n.º 6/08, de 10 de Abril, de forma a dar oportunidade de ingresso na função pública, a título excepcional, aos cidadãos nacionais, cujo perfil técnico e experiência profissional satisfaçam a demanda do sector público administrativo, mas que possuem idade superior à prevista no Decreto n.º 25/91, de 29 de Junho:
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
