@@ -1,0 +1,2 @@
+Considerando a necessidade de dinamizar a produção nacional não-petrolífera, capaz de satisfazer as necessidades alimentares a nível nacional, requer a existência de um sistema adequado de subsidiação aos combustíveis para a produção agrícola e pesqueira, como condição indispensável para o incentivo da produção alimentar:
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
