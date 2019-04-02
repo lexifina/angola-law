@@ -1,0 +1,2 @@
+Considerando que a Política Migratória prevê a necessidade de criação de um órgão multissectorial de natureza consultiva em matéria de coordenação e implementação do Instrumento de Observatório Migratório Nacional: Atendendo a necessidade de se estabelecer a organização e o funcionamento do Observatório Migratório Nacional:
+O Presidente da República decreta, nos termos da alínea l) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
