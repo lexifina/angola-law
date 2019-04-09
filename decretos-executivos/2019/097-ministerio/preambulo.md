@@ -1,0 +1,2 @@
+Havendo necessidade de se regulamentar a estrutura e o funcionamento do Gabinete de Comunicação Institucional e Imprensa, que se refere o artigo 15.º do Estatuto Orgânico do Ministério do Ambiente, aprovado pelo Decreto Presidencial n.º 45/18, de 14 de Fevereiro;
+Em conformidade com os poderes delegados pelo Presidente da República, nos termos do artigo 137.º da Constituição da República de Angola, conjugado com o artigo 15.º do Decreto Presidencial n.º 45/18, de 14 de Fevereiro, determino:
