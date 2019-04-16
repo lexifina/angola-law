@@ -1,0 +1,2 @@
+Havendo necessidade de se proceder à alteração do n.º 5 do artigo 40.º do Regimento do Conselho de Ministros, aprovado pelo Decreto Presidencial n.º 357/17, de 28 de Dezembro, no que toca a tramitação subsequente dos diplomas aprovados pelo Presidente da República, para publicação:
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º da Constituição da República de Angola, o seguinte:
