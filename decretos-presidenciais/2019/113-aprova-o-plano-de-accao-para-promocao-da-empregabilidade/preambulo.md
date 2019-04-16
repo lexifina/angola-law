@@ -1,0 +1,2 @@
+Considerando a necessidade de se adoptar um Plano de Acção com vista a assegurar o cumprimento dos objectivos estabelecidos no Plano de Desenvolvimento Nacional 2018-2022, nos domínios relativos ao Reforço da Capacidade do Sistema Nacional de Formação Profissional e da Promoção da Empregabilidade:
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
