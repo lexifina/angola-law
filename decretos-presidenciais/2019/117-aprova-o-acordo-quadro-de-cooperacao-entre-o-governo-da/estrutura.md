@@ -1,0 +1,1 @@
+- Capítulo XI, artigos 54.º a 58.º, bem como o Tratado que cria a Comunidade de Desenvolvimento da África Austral (SADC) e o Protocolo sobre a Energia da SADC recomendam a cooperação em matéria de energia e dos recursos naturais entre os Estados Membros; (antes do art-004)
