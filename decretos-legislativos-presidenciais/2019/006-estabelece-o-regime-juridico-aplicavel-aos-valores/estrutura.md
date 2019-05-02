@@ -1,0 +1,5 @@
+- CAPÍTULO II EMISSÃO E DEVERES DE INFORMAÇÃO (antes do art-005)
+- SECÇÃO I EMISSÃO (antes do art-005)
+- SECÇÃO II DEVERES DE INFORMAÇÃO (antes do art-012)
+- CAPÍTULO III OFERTAS E ADMISSÃO (antes do art-017)
+- CAPÍTULO IV DISPOSIÇÕES FINAIS (antes do art-022)
