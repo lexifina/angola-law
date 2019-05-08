@@ -1,0 +1,2 @@
+Considerando a necessidade de se implementar o Balcão Único de Atendimento ao Público (BUAP) nos Órgãos da Administração Local como um instrumento de modernização e simplificação administrativa: Havendo necessidade de se estabelecer uma ferramenta de execução estratégica para a operacionalização do referido Balcão:
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
