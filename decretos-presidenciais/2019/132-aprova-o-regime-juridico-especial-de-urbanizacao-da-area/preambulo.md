@@ -1,0 +1,2 @@
+Tendo sido aprovada a expansão do Plano Territorial da Área Urbana da Sapú, pelo Decreto Presidencial n.º 224/12, de 27 de Novembro: Considerando que volvidos sete anos desde à aprovação da expansão do Plano Territorial da Área Urbana da Sapú não foram dados passos significativos para sua implementação: Havendo necessidade de se implementar maior celeridade na execução deste Plano:
+- O Presidente da República decreta, nos termos das disposições combinadas das alíneas d) e l) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
