@@ -1,0 +1,5 @@
+Observando-se a criação dos Centros Integrados de Segurança Pública, aos quais incumbe procederem à articulação das forças de segurança, através do sistema integrado de operações de protecção e socorro, no âmbito da centralização e optimização dos Serviços de atendimento e resolução de ocorrências de emergência;
+Considerando que no âmbito da coordenação administrativa e funcional, os Centros Integrados de Segurança Pública devem estar inseridos na estrutura Orgânica do Ministério do Interior enquanto Departamento Ministerial responsável pela Ordem Interna e Segurança Pública;
+Em conformidade com os poderes delegados pelo Presidente da República, nos termos do artigo
+137.º da Constituição da República de Angola, de acordo com as disposições combinadas no n.º
+1 do artigo 36.º do Decreto Legislativo Presidencial n.º 3/17, de 13 de Outubro, bem como do n.º 1 do artigo 7.º e do n.º 3 do artigo 33.º, ambos do Estatuto Orgânico do Ministério do Interior, aprovado por Decreto Presidencial n.º 32/18, de 7 de Fevereiro, determino:
