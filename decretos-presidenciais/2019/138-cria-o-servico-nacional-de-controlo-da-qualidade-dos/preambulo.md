@@ -1,0 +1,2 @@
+Havendo necessidade de se criar um Órgão para garantir a gestão do controlo da qualidade e salubridade dos alimentos ao abrigo do estabelecido no artigo 32.º do Decreto Presidencial n.º 25/18, de 25 de Janeiro, que aprova o Estatuto Orgânico do Ministério da Agricultura e Florestas;
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
