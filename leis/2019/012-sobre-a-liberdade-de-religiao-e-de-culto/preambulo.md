@@ -1,0 +1,4 @@
+O Estado Angolano é laico, reconhece e respeita as diferentes confissões religiosas, as quais são livres de exercer as suas actividades, nos termos e limites da lei. A liberdade de religião e de culto é inviolável, nos termos do artigo 41.º da Constituição da República de Angola, sendo tarefa do Estado a tomada de medidas efectivas para a sua protecção. Havendo necessidade de se adequar a legislação sobre o Exercício da Liberdade de Religião e de Culto à actual realidade social, bem como harmonizar o seu regime jurídico com as convenções e tratados internacionais de que Angola é Parte;
+A Assembleia Nacional aprova, por mandato do povo, nos termos das disposições conjugadas da alínea b) do artigo 161.º e da alínea b) do artigo 164.º, ambos da Constituição da República de Angola, a seguinte:
+LEI SOBRE A LIBERDADE DE RELIGIÃO E DE CULTO
+CAPÍTULO I DISPOSIÇÕES GERAIS
