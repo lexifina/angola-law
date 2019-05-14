@@ -1,0 +1,4 @@
+A necessidade de se operar uma modificação significativa ao actual regime jurídico aplicável às Parcerias Público-Privadas (PPP’s) que visa proceder a ajustamentos de melhoria ao respectivo quadro legal vigente e tornar mais dinâmico e actualizado o enquadramento jurídico-legal das PPP’s no País; Tendo em conta que a modificação há-de permitir que as Parcerias Público-Privadas (PPP’s) no País, se configurem como uma via alternativa, exequível e abrangente que, de forma paradigmática, vai estar ao dispor do Executivo para mobilizar as capacidades de financiamento e gestão do sector privado, abrindo a operadores deste sector, a participação na esfera da prestação pública;
+A Assembleia Nacional aprova, por mandato do povo, nos termos do n.º 2 do artigo 165.º e da alínea d) do n.º 2 do artigo 166.º, ambos da Constituição da República de Angola, a seguinte:
+LEI SOBRE AS PARCERIAS PÚBLICO-PRIVADAS
+CAPÍTULO I DISPOSIÇÕES GERAIS
