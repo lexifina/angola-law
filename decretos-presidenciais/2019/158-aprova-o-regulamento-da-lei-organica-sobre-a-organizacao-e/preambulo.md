@@ -1,0 +1,2 @@
+Considerando que a Lei n.º 7/16, de 1 de Junho, Orgânica sobre a Organização e Funcionamento das Comissões de Moradores, estabelece os seus princípios e as regras fundamentais: Havendo necessidade de se desenvolver e pormenorizar os princípios enunciados genericamente na referida lei, bem como os mecanismos para a sua materialização:
+O Presidente da República decreta, nos termos da alínea l) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
