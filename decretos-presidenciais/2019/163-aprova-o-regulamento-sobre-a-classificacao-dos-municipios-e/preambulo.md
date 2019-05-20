@@ -1,0 +1,3 @@
+Considerando que a Lei n.º 13/16, de 12 de Setembro, de Bases da Organização Administrativa do Território, define o modelo organizacional do território nacional: Havendo necessidade de se definir critérios para a classificação dos municípios e de se estabelecer, no âmbito da organização e gestão do território, a estrutura da comuna e do distrito urbano:
+O Presidente da República decreta, nos termos da alínea l) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
+REGULAMENTO SOBRE A CLASSIFICAÇÃO DOS MUNICÍPIOS E A ESTRUTURAÇÃO DAS UNIDADES TERRITORIAIS INFRA-MUNICIPAIS CAPÍTULO I DISPOSIÇÕES GERAIS
