@@ -1,0 +1,3 @@
+O Despacho Presidencial n.º 42/19, de 26 de Março, determina a reintegração dos perímetros florestais públicos existentes nas Províncias do Huambo, Benguela, Huíla e Bié, para o Ministério da Agricultura e Florestas.
+Havendo necessidade de assegurar o processo de inventário patrimonial dos referidos perímetros florestais.
+Em conformidade com os poderes delegados pelo Presidente da República, nos termos do artigo 137.º da Constituição da República de Angola, e de acordo com o n.º 3 do Despacho Presidencial n.º 289/17, de 13 de Outubro, conjugado com alínea n) do artigo 5.º do Decreto Presidencial n.º 15/18, de 25 de Janeiro, que aprova o Estatuto Orgânico do ministério da Agricultura e Florestas, determino:
