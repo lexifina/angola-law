@@ -1,0 +1,2 @@
+Havendo necessidade de aprovação dos modelos declarativos do Imposto sobre o Valor Acrescentado, conforme determina o artigo 73.º do Código do Imposto Sobre o Valor Acrescentado, aprovado pela Lei n.º 7/19, de 19 de Abril;
+Em conformidade com os poderes delegados pelo Presidente da República, nos termos do artigo 137.º da Constituição da República de Angola, e de acordo com o artigo 2.º do Decreto Presidencial n.º 180/19, de 24 de Maio, determino:
