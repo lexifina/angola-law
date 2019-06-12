@@ -1,0 +1,3 @@
+Considerando que o local conhecido como «Pedra Escrita», é um lugar histórico marcado pelas guerras de resistência impostas pelos nativos da região do Libolo, Província do Cuanza-Sul, durante a tentativa de ocupação pelas tropas coloniais, no período de 1912-1932;
+Havendo necessidade de reconhecer o Sítio Histórico da «Pedra Escrita», como um importante marco de resistência da população contra a ocupação colonial, para conhecimento e preservação da história de Angola;
+Em conformidade com os poderes delegados pelo Presidente da República, nos termos do artigo 137.º da Constituição da República de Angola, e de acordo com o n.º 1 do Despacho Presidencial n.º 289/17, de 13 de Outubro, e no uso das faculdades que me são conferidas pelo
