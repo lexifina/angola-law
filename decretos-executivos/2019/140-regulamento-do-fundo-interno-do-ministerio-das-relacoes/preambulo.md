@@ -1,0 +1,3 @@
+Havendo necessidade de se regulamentar a organização e o funcionamento, bem como disciplinar a distribuição de receitas e a definição e aprovação das despesas do Fundo Interno do Ministério das Relações Exteriores, criado pelo Decreto Presidencial n.º 68/19, de 28 de Fevereiro:
+Convindo criar um instrumento jurídico que estabeleça as normas para a materialização do disposto no n.º 8 do artigo 41.º do Estatuto Orgânico do Ministério das Relações Exteriores;
+Estatuto Orgânico do Ministério das Relações Exteriores, aprovado pelo Decreto Presidencial n.º 69/18, de 6 de Março, e o artigo 6.º do Decreto Presidencial n.º 68/19, de 28 de Fevereiro, determino:
