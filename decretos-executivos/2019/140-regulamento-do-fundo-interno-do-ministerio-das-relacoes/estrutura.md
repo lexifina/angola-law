@@ -1,0 +1,5 @@
+- CAPÍTULO I OBJECTO E CONSTITUIÇÃO (antes do art-003)
+- CAPÍTULO II DURAÇÃO E OBJECTIVOS (antes do anexo/art-002)
+- CAPÍTULO III BENEFICIÁRIOS, RECEITAS E AFECTAÇÃO (antes do anexo/art-004)
+- CAPÍTULO IV ÓRGÃO DE GESTÃO (antes do anexo/art-017)
+- CAPÍTULO V DISPOSIÇÕES FINAIS E TRANSITÓRIAS (antes do anexo/art-022)
