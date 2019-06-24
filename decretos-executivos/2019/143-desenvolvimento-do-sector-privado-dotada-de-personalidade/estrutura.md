@@ -1,0 +1,7 @@
+- SECÇÃO I NATUREZA, OBJECTO E ATRIBUIÇÕES (antes do art-004)
+- SECÇÃO II ORGANIZAÇÃO EM GERAL (antes do anexo/art-003)
+- SECÇÃO III ORGANIZAÇÃO EM ESPECIAL (antes do anexo/art-005)
+- SUBSECÇÃO I PRESIDENTE (antes do anexo/art-005)
+- SUBSECÇÃO II SECRETARIADO (antes do anexo/art-019)
+- SUBSECÇÃO III ACTAS DAS REUNIÕES (antes do anexo/art-023)
+- SECÇÃO IV DISPOSIÇÕES FINAIS (antes do anexo/art-026)
