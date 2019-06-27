@@ -1,0 +1,7 @@
+Considerando o impacto significativo que as alterações do comportamento do preço do barril de petróleo no mercado internacional representam nas contas fiscais do Estado, bem como ao nível do mercado cambial, uma vez que constitui a principal mercadoria de exportação nacional: Tendo em conta que apesar do cuidado e do rigor com que são elaboradas e projectadas as contas nacionais, nem sempre são capazes de atenuar o carácter instável e imprevisível dos mercados internacionais:
+- Verificando-se uma tendência baixista do preço do barril de petróleo relativamente ao preço médio previsto no Orçamento Geral do Estado para o Exercício Económico de 2019, por um lado, e a redução da produção, por outro lado: Considerando a necessidade de garantir, ao Executivo, condições financeiras para implementar os Projectos de Investimentos Públicos com impacto directo na vida das populações, prosseguindo, deste modo, o interesse público:
+- Torna-se imperioso proceder à revisão do Orçamento Geral do Estado para o Exercício Económico de 2019, aprovado pela Lei n.º 18/18, de 28 de Dezembro, com vista a ajustar a receita estimada e a despesa fixada:
+A Assembleia Nacional aprova, por mandato do povo, nos termos das disposições combinadas dos n.os 1 e 2 do artigo 104.º, da alínea e) do artigo 161.º e da alínea d) do n.º 2 do artigo 166.º, todos da Constituição da República de Angola, a seguinte:
+LEI QUE APROVA A REVISÃO
+DO ORÇAMENTO GERAL DO ESTADO
+PARA O EXERCÍCIO ECONÓMICO DE 2019
