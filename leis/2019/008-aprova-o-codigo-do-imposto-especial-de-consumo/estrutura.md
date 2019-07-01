@@ -1,0 +1,8 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-004)
+- CAPÍTULO II ISENÇÕES E SUSPENSÃO DO IMPOSTO ESPECIAL DE CONSUMO (antes do anexo/art-004)
+- CAPÍTULO III DETERMINAÇÃO DA MATÉRIA COLECTÁVEL (antes do anexo/art-006)
+- CAPÍTULO IV LIQUIDAÇÃO (antes do anexo/art-008)
+- CAPÍTULO V TAXAS (antes do anexo/art-010)
+- CAPÍTULO VI PAGAMENTO (antes do anexo/art-011)
+- CAPÍTULO VII PENALIDADES (antes do anexo/art-013)
+- CAPÍTULO VIII DISPOSIÇÕES FINAIS (antes do anexo/art-014)
