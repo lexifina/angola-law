@@ -1,0 +1,2 @@
+Considerando que a Política de Investimento do Fundo Soberano de Angola (FSDEA) é o instrumento que define as directrizes que norteiam a gestão e aplicação estratégica de activos do Fundo, com vista a prossecução dos seus objectivos: Havendo necessidade de se aprovar a Política de Investimento do Fundo Soberano de Angola para o quinquénio 2019 - 2023:
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 2 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
