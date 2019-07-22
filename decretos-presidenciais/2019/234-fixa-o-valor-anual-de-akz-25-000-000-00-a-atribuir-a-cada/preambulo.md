@@ -1,0 +1,2 @@
+Havendo necessidade de se definir o valor a afectar a cada Município, no âmbito do Orçamento Participativo para o ano de 2019: Em conformidade com o disposto no artigo 7.º da Lei n.º 18/18, de 28 de Dezembro, do Orçamento Geral do Estado para o Exercício Económico de 2019:
+O Presidente da República decreta, nos termos da alínea l) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
