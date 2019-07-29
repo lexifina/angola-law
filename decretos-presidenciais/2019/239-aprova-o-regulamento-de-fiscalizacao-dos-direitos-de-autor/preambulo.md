@@ -1,0 +1,2 @@
+Considerando que a Lei n.º 15/14, de 31 de Julho, que regula a Protecção dos Direitos de Autor e Conexos, prevê a criação de mecanismos de protecção e defesa dos direitos de autor e conexos; Havendo necessidade de regulamentar os procedimentos e actos para a garantia e protecção dos titulares de obras protegidas, bem como a aplicação de sanções às infracções a lei;
+O Presidente da República decreta, nos termos da alínea l) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
