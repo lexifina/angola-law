@@ -1,0 +1,3 @@
+Tendo em conta a necessidade de se efectuar uma cuidada avaliação sobre o melhor enquadramento técnico jurídico e social da empresa LOGITÉCNICA, UEE, criada pelo Decreto n.º 155/80, do Conselho de Ministros, por causa da extemporaneidade do seu objecto social:
+Considerando-se imperiosa, a obediência do princípio do rigor e da transparência, conforme estabelecido por Lei: Havendo necessidade de se garantir o racional aproveitamento do património da empresa LOGITÉCNICA, UEE:
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, conjugados com o n.º 1 do artigo 56.º da Lei n.º 11/13, de 3 de Setembro, Lei de Bases do Sector Empresarial Público, o seguinte:
