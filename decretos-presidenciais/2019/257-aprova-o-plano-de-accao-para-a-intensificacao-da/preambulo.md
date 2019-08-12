@@ -1,0 +1,2 @@
+Havendo necessidade de se intensificar e redinamizar o processo de Alfabetização e Educação dos Jovens e Adultos, ao nível de todo o País, visando alcançar as metas preconizadas pelo Executivo no Plano de Desenvolvimento Nacional - PDN 2017-2022:
+O Presidente da República decreta, nos termos da alínea l) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
