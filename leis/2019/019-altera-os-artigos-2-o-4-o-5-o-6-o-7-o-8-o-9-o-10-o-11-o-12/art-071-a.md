@@ -1,0 +1,4 @@
+# Artigo 71.º-A (Efectivação) 1. A fiscalização concomitante prevista no artigo 9.º-A efectiva-se através de auditorias, inquéritos e averiguações.
+- As auditorias, inquéritos e averiguações ordenadas por despacho do Juiz Relator ou por deliberação do Plenário do Tribunal é assegurada pelas divisões da Direcção dos Serviços Técnicos, que as exerce de acordo com padrões nacionais e internacionais.
+- Pela fiscalização concomitante de um programa, acto ou contrato em execução que deveria ter sido submetido à fiscalização preventiva, são devidos emolumentos, sem prejuízo de eventual apuramento da responsabilidade sancionatória.
+- A execução de programa, acto ou contrato por urgência, resultante de catástrofe natural ou similar deve ser objecto de fiscalização concomitante, devendo a entidade pública contratante comunicar ao Tribunal a data do início da obra.
