@@ -1,0 +1,6 @@
+Considerando que o Instituto Superior Politécnico Evangélico do Lubango é uma Instituição de Ensino Superior Privada, criada pelo Decreto Presidencial n.º 173/17, de 3 de Agosto, está vocacionada a ministrar cursos de formação graduada e pós-graduada, nos termos do disposto no artigo 30.º do Decreto n.º 90/09, de 15 de Dezembro;
+Considerando que, após apreciação do processo documental inerente à criação de cursos de graduação e vistoria às instalações do Instituto Superior Politécnico Evangélico do Lubango, constatou-se que esta instituição privada de ensino superior preenche os pressupostos técnicopedagógicos para ministrar cursos de Licenciatura em Educação Pré-Escolar, Gestão e Inspecção Escolar, Supervisão Escolar, Ensino de Psicologia, Contabilidade e Auditoria,
+Enfermagem, Análises Clínicas, Farmácia, Psicologia Clínica, Nutrição Humana e em Gestão de Empresas, que têm sido ministrados desde o ano de 2011;
+Em conformidade com os poderes delegados pelo Presidente da República, nos termos do artigo
+137.º da Constituição da República de Angola, e de acordo com o ponto n.º 3 do Despacho
+Presidencial n.º 289/17, de 13 de Outubro, e com a alínea g) do artigo 15.º do Decreto n.º 90/09, de 15 de Dezembro, determino:
