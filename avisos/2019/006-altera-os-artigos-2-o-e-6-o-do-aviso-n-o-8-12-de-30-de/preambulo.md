@@ -1,0 +1,2 @@
+Com o objectivo de se estimular a concessão de crédito para o desenvolvimento de actividades económicas por pequenos empreendedores:
+- Ao abrigo das disposições combinadas das alíneas d) e f) do n.º 1 do artigo 21.º e alínea d) do n.º 1 do artigo 51.º, ambos da Lei n.º 16/10, de 15 de Julho - Lei do Banco Nacional de Angola, e do n.º 1 do artigo 65.º da Lei n.º 12/15, de 17 de Junho - Lei de Bases das Instituições Financeiras, determino:
