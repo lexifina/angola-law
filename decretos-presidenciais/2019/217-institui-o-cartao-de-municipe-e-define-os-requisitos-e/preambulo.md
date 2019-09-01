@@ -1,0 +1,3 @@
+Considerando que a Lei n.º 6/16, de 1 de Junho, sobre a Comunicação da Fixação e Alteração da Residência dos Cidadãos, determina a necessidade de os Órgãos da Administração Pública criarem mecanismos para a concretização do registo da fixação e mobilidade dos cidadãos: Havendo necessidade de se instituir o Cartão de Munícipe como um expediente de actualização dos dados referentes à residência dos cidadãos:
+O Presidente da República decreta, nos termos da alínea 1) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
+CAPÍTULO I DISPOSIÇÕES GERAIS
