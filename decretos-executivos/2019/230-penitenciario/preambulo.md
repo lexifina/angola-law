@@ -1,0 +1,3 @@
+O Regulamento Orgânico da Direcção-Geral do Serviço Penitenciário, aprovado pelo Decreto Presidencial n.º 184/17, de 11 de Agosto, regula os órgãos que integram, prevendo a necessidade de existirem Regulamentos dos Serviços de Apoio Técnico e Serviços Executivos Centrais, aprovados pelo Ministro do Interior.
+Convindo ajustar o Regulamento do Gabinete de Intercâmbio e Cooperação do Serviço Penitenciário ao conteúdo do Regulamento Orgânico da Direcção-Geral do Serviço Penitenciário;
+Orgânico da Direcção-Geral do Serviço Penitenciário, aprovado pelo Decreto Presidencial n.º 184/17, de 11 de Agosto, determino:
