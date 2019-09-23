@@ -1,0 +1,3 @@
+Nos termos dos artigos 176.º e 183.º da Constituição da República de Angola foram institucionalizados o Supremo Tribunal Militar e os Tribunais Militares de Região, cuja composição, organização, competências e funcionamento são estabelecidos por lei própria: Com vista a materializar tais pressupostos e adoptar o regime jurídico do funcionamento do Supremo Tribunal Militar e da sua articulação com os Tribunais Militares de Região:
+A Assembleia Nacional aprova, por mandato do povo, nos termos da alínea h) do artigo 164.º e da alínea b) do n.º 2 do artigo 166.º, ambos da Constituição da República de Angola, a seguinte:
+LEI ORGÂNICA DOS TRIBUNAIS DE JURISDIÇÃO MILITAR CAPÍTULO I DISPOSIÇÕES GERAIS
