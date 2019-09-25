@@ -1,0 +1,3 @@
+A Constituição da República de Angola prevê, nos artigos 176.º e 183.º, que o sistema de organização e funcionamento dos Tribunais compreende a existência de uma jurisdição encabeçada pelo Supremo Tribunal Militar e integrada por Tribunais Militares de Região cuja composição, organização, competências e funcionamento são estabelecidos por Lei. Atendendo à necessidade de se materializar a orientação constitucional referida:
+A Assembleia Nacional aprova, por mandato do povo, nos termos das disposições combinadas da alínea h) do artigo 164.º e da alínea b) do n.º 2 do artigo 166.º, ambos da Constituição da República de Angola, a seguinte:
+LEI ORGÂNIC A DO SUPREMO TRIBUNAL MILITAR CAPÍTULO I DISPOSIÇÕES GERAIS
