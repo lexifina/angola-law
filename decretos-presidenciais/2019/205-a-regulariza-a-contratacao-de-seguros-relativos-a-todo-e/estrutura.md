@@ -1,0 +1,4 @@
+- CAPÍTULO II AQUISIÇÃO DE BENS (antes do art-005)
+- CAPÍTULO III CONDIÇÕES E RECUSA DO SEGURO (antes do art-006)
+- CAPÍTULO IV FISCALIZAÇÃO (antes do art-009)
+- CAPÍTULO V DISPOSIÇÕES FINAIS (antes do art-012)
