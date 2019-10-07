@@ -1,0 +1,2 @@
+Considerando a necessidade de se proceder ao alargamento do leque de produtos nacionais considerados essenciais, cuja produção nacional ainda não satisfaz a procura interna, bem como a necessidade de fomento do volume de exportações e da redução das importações:
+- Ao abrigo das disposições combinadas das alíneas d) e f) do n.º 1 do artigo 21.º e alínea d) do n.º 1 do artigo 51.º, ambos da Lei n.º 16/10, de 15 de Julho - Lei do Banco Nacional de Angola, determino:
