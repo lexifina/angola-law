@@ -1,0 +1,2 @@
+Havendo necessidade de aprovar o Aditamento ao Acordo de Instalação da Agência Francesa de Desenvolvimento e da PROPARCO em território nacional: Atendendo o disposto na alínea b) do artigo 5.º da Lei n.º 4/11, de 14 de Janeiro, dos Tratados Internacionais:
+O Presidente da República decreta, nos termos da alínea c) do artigo 121.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
