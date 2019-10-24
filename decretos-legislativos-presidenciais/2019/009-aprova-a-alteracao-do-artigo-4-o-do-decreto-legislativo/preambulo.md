@@ -1,0 +1,2 @@
+Tendo em conta a alteração da organização e funcionamento dos Órgãos Auxiliares do Presidente da República, aprovada pelo Decreto Legislativo Presidencial n.º 8/19, de 19 de Junho: Havendo necessidade de se adequar a composição do Conselho de Ministros, aprovada pelo Decreto Legislativo Presidencial n.º 4/17, de 13 de Outubro, que estabelece o seu Regime Orgânico:
+O Presidente da República decreta, nos termos das disposições combinadas da alínea e) do artigo 120.º e do n.º 2 do artigo 125.º, ambos da Constituição da República de Angola o seguinte:
