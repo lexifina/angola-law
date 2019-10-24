@@ -1,0 +1,2 @@
+Considerando a necessidade de se reconhecer o contributo prestado pela República de Cuba à conquista da Libertação de Angola, a sua afirmação e a consolidação da Soberania Nacional:
+O Presidente da República decreta, nos termos da alínea q) do artigo 119.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, conjugado com o artigo 6.º e o n.º 1 do artigo 13.º, ambos da Lei n.º 14/02, de 18 de Outubro, o seguinte:
