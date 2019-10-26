@@ -1,0 +1,6 @@
+Considerando a necessidade de eliminar a dispersão de receitas, actualmente existente nos Serviços de Justiça, e promover um modelo que permita ao Cofre Geral de Justiça maior eficiência e eficácia na arrecadação, registo, distribuição e controlo das receitas emolumentares e das que resultam da tramitação de processos judiciais, nomeadamente das custas judiciais e depósitos obrigatórios, cobradas pelos Serviços dos Registos e do Notariado, Cartórios Judiciais, Tribunais da Jurisdição Comum, Procuradoria-Geral da República junto dos Serviços de Investigação Criminal, Serviços de Identificação Civil e Criminal e Centros de Resolução Extrajudicial de Litígios:
+Havendo necessidade de se criar condições para o cumprimento dos Diplomas Legais que orientam no sentido da obrigatoriedade da recolha de todas as receitas do Estado na Conta Única do Tesouro, de acordo com o princípio da unidade de tesouraria consagrado na Lei n.º 15/10, de 14 de Julho, Quadro do Orçamento Geral do Estado;
+O Presidente da República decreta, nos termos da alínea l) do artigo 120.º e dos n.os 1 e 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
+REGRAS DE ARRECADAÇÃO, DISTRIBUIÇÃO E CONTROLO DAS RECEITAS EMOLUMENTARES, CUSTAS E OUTROS DEPÓSITOS OBRIGATÓRIOS DOS SERVIÇOS DE JUSTIÇA
+CAPÍTULO I
+DISPOSIÇÕES GERAIS
