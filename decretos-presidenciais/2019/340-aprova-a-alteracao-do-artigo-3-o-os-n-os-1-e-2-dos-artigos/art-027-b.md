@@ -1,0 +1,15 @@
+# Artigo 27.º-B (Gabinete do Ministro de Estado para a Área Social)
+- O Gabinete do Ministro de Estado para a Área Social é o serviço que tem por missão prestar assistência, assessoria e apoio técnico directo e imediato ao Ministro de Estado para Área Social, enquanto auxiliar do Presidente da República.
+- O Gabinete do Ministro de Estado para a Área Social tem as seguintes competências:
+    - a)- Organizar toda a actividade do Gabinete;
+    - b)- Propor medidas concretas com vista a melhorar o desempenho dos responsáveis e técnicos afectos ao Gabinete;
+    - c)- Coordenar a elaboração dos planos e relatórios de actividades do Gabinete;
+    - d)- Emitir pareceres sobre matérias de natureza diversa que lhes sejam solicitados;
+    - e)- Organizar a agenda diária do Ministro de Estado para a Área Social;
+    - f)- Assegurar as relações entre o Ministro de Estado para a Área Social e os restantes órgãos e serviços da Administração do Estado;
+    - g)- Supervisionar a organização dos arquivos de toda a documentação e correspondência sob sua responsabilidade;
+    - h)- Controlar as remessas para as diversas entidades de todos os documentos despachados pelo Ministro de Estado para a Área Social;
+    - i)- Coordenar as questões relativas às relações públicas, protocolo e transporte do Ministro de Estado para a Área Social com a Secretaria Geral do Presidente República;
+    - j)- Exercer as demais funções estabelecidas por lei ou determinadas pelo Ministro de Estado para a Área Social.
+- O Gabinete do Ministro de Estado para a Área Social é dirigido por um Director dos Serviços dos OAPR que, para efeitos remuneratórios e protocolares, é equiparado a Secretário de Estado, e, no exercício das suas funções, é coadjuvado por um Director-Adjunto.
+- O Gabinete do Ministro de Estado para a Área Social é apoiado por técnicos da carreira de Assistentes dos OAPR e dispõe de um Secretariado dirigido por um Chefe de Departamento dos OAPR.»

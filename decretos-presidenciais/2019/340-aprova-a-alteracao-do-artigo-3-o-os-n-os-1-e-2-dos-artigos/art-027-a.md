@@ -1,0 +1,12 @@
+# Artigo 27.º-A (Ministro de Estado Para a Área Social)
+- O Ministro de Estado para a Área Social é o auxiliar do Presidente da República a quem compete prestar assistência, assessoria e apoio técnico directo e imediato ao Presidente da República, especialmente na coordenação dos assuntos de governação relativos ao Sector Social.
+- O Ministro de Estado para a Área Social tem as seguintes atribuições:
+    - a)- Coordenar metodologicamente a actividade do Secretário do Presidente da República para os Assuntos Sociais;
+    - b)- Apoiar o Presidente da República na qualidade de Titular do Poder Executivo em todas as medidas que visam orientar, controlar e fiscalizar o grau de cumprimento das suas decisões relativas ao Sector Social;
+    - c)- Assistir às reuniões dos Órgãos Colegiais Auxiliares do Presidente da República;
+    - d)- Representar o Presidente da República em actos públicos, cerimónias oficiais, audiências e reuniões sempre que o Presidente da República o determine;
+    - e)- Apresentar ao Presidente da República propostas e sugestões para melhoria da acção do Executivo no domínio social;
+    - f)- Nomear e exonerar o Director de Gabinete, os Consultores dos Serviços dos OAPR, assim como o pessoal afecto ao Gabinete;
+    - g)- Exercer as demais atribuições estabelecidas por lei ou determinadas pelo Presidente da República.
+- O Ministro de Estado para a Área Social pode nomear 5 (cinco) Consultores dos Serviços dos OAPR para o apoiarem em matéria de especialidade no desempenho das suas funções.
+- No exercício das suas funções, o Ministro de Estado para a Área Social exara Decretos Executivos, Despachos e Circulares.
