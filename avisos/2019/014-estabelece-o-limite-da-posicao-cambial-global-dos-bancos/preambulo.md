@@ -1,0 +1,2 @@
+Havendo necessidade de actualizar a regulamentação sobre o limite de posição cambial diário dos Bancos Comerciais:
+- Ao abrigo das disposições combinadas das alíneas d) e f) do n.º 1 do artigo 21.º e alínea d) do n.º 1 do artigo 51.º, ambos da Lei n.º 16/10, de 15 de Julho - Lei do Banco Nacional de Angola, da alínea l) do n.º 1 do artigo 90.º da Lei n.º 12/15, de 17 de Junho - Lei de Bases das Instituições Financeiras e do artigo 12.º da Lei n.º 5/97 de 27 de Junho - Lei Cambial, determino:
