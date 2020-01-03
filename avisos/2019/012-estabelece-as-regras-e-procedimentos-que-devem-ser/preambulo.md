@@ -1,0 +1,2 @@
+Havendo necessidade de se proceder à actualização e clarificação das regras e procedimentos de realização de pagamentos sobre o exterior de operações cambiais de invisíveis correntes, mercadorias e de capitais ordenadas por pessoas singulares residentes e não residentes cambiais: No uso da competência que me é conferida pelas disposições conjugadas do n.º 2 do artigo 28.º da Lei n.º 5/97, de 27 de Junho - Lei Cambial e do artigo 40.º da Lei n.º 16/10, de 15 de Julho - Lei do Banco Nacional de Angola, determino:
+CAPÍTULO I DISPOSIÇÕES GERAIS
