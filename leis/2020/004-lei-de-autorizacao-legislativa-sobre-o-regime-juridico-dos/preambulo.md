@@ -1,0 +1,5 @@
+A Assembleia Nacional, por via da Lei n.º 4/13, de 17 de Abril, concedeu Autorização Legislativa ao Presidente da República, para aprovar as Regras de Criação, Estruturação e Funcionamento dos Institutos Públicos, que foram aprovadas pelo Decreto Legislativo Presidencial n.º 2/13, de 25 de Junho, com a finalidade de conformá-las ao novo quadro jurídico-constitucional: Considerando que está em curso um amplo processo de reforma da Administração Pública, com base no qual se recomenda a introdução de ajustamentos ao Regime Jurídico dos Institutos Públicos vigente, de maneira a possibilitar uma avaliação mais objectiva da sua oportunidade, viabilidade e conveniência, bem como uma classificação e estruturação mais apropriada com o alcance das metas estabelecidas nos diversos documentos programáticos do Executivo:
+
+A Assembleia Nacional aprova, por mandato do povo, nos termos das disposições conjugadas da alínea c) do artigo 161.º, da alínea b) do n.º 1 do artigo 165.º, da alínea e) do n.º 2 do artigo 166.º e do artigo 170.º, todos da Constituição da República de Angola, a seguinte:
+
+LEI DE AUTORIZAÇÃO LEGISLATIVA SOBRE O REGIME JURÍDICO DOS INSTITUTOS PÚBLICOS
