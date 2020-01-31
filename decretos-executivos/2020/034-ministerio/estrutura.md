@@ -1,0 +1,5 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-004)
+- CAPÍTULO II CARACTERÍSTICAS TÉCNICAS DO CARTÃO (antes do anexo/art-004)
+- CAPÍTULO III EMISSÃO, REEMISSÃO E AUTENTICAÇÃO (antes do anexo/art-006)
+- CAPÍTULO IV USO DO CARTÃO (antes do anexo/art-009)
+- CAPÍTULO V DISPOSIÇÕES TRANSITÓRIAS E FINAIS (antes do anexo/art-011)
