@@ -1,0 +1,3 @@
+Considerando que a actividade do Banco de Desenvolvimento de Angola (BDA) contribui para a materialização das políticas de promoção do desenvolvimento económico e social do País: Havendo necessidade de se adequar o modelo de controlo e acompanhamento das actividades do BDA, de modo a assegurar o cumprimento das metas e medidas contidas no Plano de Desenvolvimento Nacional, urge a necessidade de alterar o Estatuto Orgânico do Banco de Desenvolvimento de Angola, aprovado pelo Decreto Presidencial n.º 241/14, de 8 de Setembro:
+
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
