@@ -1,0 +1,6 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-003)
+- CAPÍTULO II ORGANIZAÇÃO EM GERAL (antes do anexo/art-002)
+- SECÇÃO I ESTRUTURA INTERNA (antes do anexo/art-002)
+- SECÇÃO II ESTRUTURA INTERNA DA UTC-PRODESI (antes do anexo/art-006)
+- CAPÍTULO III PROCEDIMENTOS PARA A REALIZAÇÃO DE REUNIÕES (antes do anexo/art-009)
+- CAPÍTULO IV SUPERVISÃO (antes do anexo/art-012)
