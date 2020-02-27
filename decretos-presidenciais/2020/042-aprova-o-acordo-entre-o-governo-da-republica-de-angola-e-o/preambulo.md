@@ -1,0 +1,3 @@
+Considerando as excelentes relações de cooperação existentes entre a República de Angola e a República do Ghana: Considerando o Acordo Geral de Cooperação Económico, Científico, Técnico e Cultural entre a República de Angola e a República do Ghana: Tendo em conta a necessidade de regular o funcionamento da Comissão Bilateral para a efectivação da vontade dos dois países expressa no Acordo Geral de Cooperação, com vista ao estreitamento das relações bilaterais: Atendendo o disposto na alínea b) do artigo 5.º da Lei n.º 4/11, de 14 de Janeiro, dos Tratados Internacionais:
+
+O Presidente da República decreta, nos termos da alínea c) do artigo 121.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
