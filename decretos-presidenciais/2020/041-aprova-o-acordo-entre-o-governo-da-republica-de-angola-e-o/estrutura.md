@@ -1,0 +1,4 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-004)
+- CAPÍTULO II DISPOSIÇÕES SOBRE INVESTIMENTOS (antes do anexo/art-003)
+- CAPÍTULO III INTERPRETAÇÃO E APLICAÇÃO DO ACORDO (antes do anexo/art-009)
+- CAPÍTULO IV DISPOSIÇÕES FINAIS (antes do anexo/art-013)
