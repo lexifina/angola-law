@@ -1,0 +1,5 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-004)
+- CAPÍTULO II TRAMITAÇÃO ADMINISTRATIVA (antes do anexo/art-007)
+- SECÇÃO I DISPOSIÇÕES GERAIS (antes do anexo/art-007)
+- SECÇÃO II RECONHECIMENTO DE CONFISSÕES RELIGIOSAS (antes do anexo/art-018)
+- CAPÍTULO III DISPOSIÇÕES FINAIS E TRANSITÓRIAS (antes do anexo/art-024)
