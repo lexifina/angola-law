@@ -1,0 +1,5 @@
+Considerando que o exercício da actividade de jogos sujeita-se, em virtude do artigo 43.º da Lei n.º 5/16, de 17 de Maio - Lei da Actividade de Jogos, à prévia obtenção de títulos habilitantes, nomeadamente licenças e autorizações;
+
+Tendo em conta que, por força da alínea g) do n.º 1 do artigo 5.º do Regulamento de Exploração dos Jogos Sociais, aprovado pelo Decreto Presidencial n.º 139/17, de 22 de Junho, e da alínea g) do n.º 1 do artigo 3.º do Regulamento de Exploração dos Jogos de Fortuna ou Azar, aprovado pelo Decreto Presidencial n.º 141/17, de 23 de Junho, atribui-se ao Titular do Departamento Ministerial responsável pelas Finanças Públicas a faculdade para aprovar os modelos das referidas licenças e autorização;
+
+Em conformidade com os poderes delegados pelo Presidente da República, nos termos do artigo 137.º da Constituição da República de Angola, e da alínea d) do n.º 1 do artigo 6.º do Estatuto Orgânico do Ministério das Finanças, aprovado pelo Decreto Presidencial n.º 31/18, de 7 de Fevereiro, determino:
