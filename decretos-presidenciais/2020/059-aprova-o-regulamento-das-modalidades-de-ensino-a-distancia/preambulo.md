@@ -1,0 +1,5 @@
+- Reconhecendo que as Modalidades de Ensino a Distância e Semi-Presencial podem ter um papel importante no alcance de uma maior equidade no acesso à formação superior, através da possibilidade de beneficiar um maior número de cidadãos na sua frequência:
+- Considerando que a implementação das Modalidades de Ensino a Distância e Semi-Presencial implica a aprovação de regras e procedimentos específicos, bem como a existência de infra-estrutura virtual e condições técnicas para que possa ser uma realidade a ser ministrada por instituições de ensino superior nacionais:
+- Havendo necessidade de se ampliar a oferta educativa, bem como estabelecer regras de organização e funcionamento das Modalidades de Ensino a Distância e Semi-Presencial no Subsistema de Ensino Superior: Atendendo ao disposto no artigo 13.º da Lei n.º 17/16, de 7 de Outubro, que aprova as Bases do Sistema de Educação e Ensino:
+
+O Presidente da República decreta, nos termos das disposições combinadas da alínea l) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
