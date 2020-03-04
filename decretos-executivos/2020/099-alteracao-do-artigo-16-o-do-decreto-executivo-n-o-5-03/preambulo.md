@@ -1,0 +1,3 @@
+Havendo necessidade de se alterar o Decreto Executivo n.º 5/03, de 24 de Janeiro, que aprova o Regulamento sobre as Regras e Procedimentos de Autorização para a Constituição e Funcionamento das Seguradoras, visando adequar às normas sobre a execução das receitas provenientes dos recursos próprios, em obediência à Lei n.º 15/10, de 14 de Julho, Lei Quadro do Orçamento Geral do Estado;
+
+Em conformidade com os poderes delegados pelo Presidente da República, nos termos do artigo 137.º da Constituição da República de Angola, e de acordo com as disposições do artigo 34.º da Lei n.º 15/10, de 14 de Julho, e da alínea j) do n.º 1 do artigo 2.º do Estatuto Orgânico do Ministério das Finanças, aprovado pelo Decreto Presidencial n.º 31/18, de 7 de Fevereiro, determino:
