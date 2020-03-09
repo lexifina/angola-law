@@ -1,0 +1,6 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-003)
+- CAPÍTULO II (antes do anexo/art-007)
+- SECÇÃO I DA PARTICIPAÇÃO DOS INTERVENIENTES E DAS ATRIBUIÇÕES DOS (antes do anexo/art-007)
+- SECÇÃO II ORGANIZAÇÃO DO PROCESSO DE AUTO-AVALIAÇÃO (antes do anexo/art-011)
+- SECÇÃO III RELATÓRIO DE AUTO-AVALIAÇÃO (antes do anexo/art-018)
+- CAPÍTULO III DISPOSIÇÕES FINAIS E TRANSITÓRIAS (antes do anexo/art-021)
