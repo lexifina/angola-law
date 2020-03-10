@@ -1,0 +1,5 @@
+Considerando que o Instituto Superior Politécnico Tocoísta é uma Instituição De Ensino Superior Privada, criada pelo Decreto Presidencial n.º 83/16, de 18 de Abril, que está vocacionada para ministrar cursos de formação graduada e pós-graduada, nos termos do disposto no artigo 30.º do Decreto n.º 90/09, de 15 de Dezembro;
+
+Considerando que, após apreciação do processo documental inerente à criação de cursos de graduação e vistoria às instalações do Instituto Superior Politécnico Tocoísta, constatou-se que esta Instituição Privada de Ensino Superior preenche os pressupostos técnico-pedagógicos para que nela sejam, formalmente, criados os cursos de Licenciatura em Psicologia, Engenharia Informática, Estatística e Direito, a ministrar a partir do Ano Académico 2020;
+
+Em conformidade com os poderes delegados pelo Presidente da República, nos termos do artigo 137.º da Constituição da República de Angola, e de acordo com o ponto n.º 3 do Despacho Presidencial n.º 289/17, de 13 de Outubro, e com a alínea g) do artigo 15.º do Decreto n.º 90/09, de 15 de Dezembro, determino:
