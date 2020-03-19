@@ -1,0 +1,2 @@
+Considerando que os Governos da República de Angola e a República Oriental do Uruguai pretendem promover uma cooperação bilateral no domínio do Ensino Superior, Ciência, Tecnologia e Inovação, com o objectivo de consolidar, cada vez mais, as relações de amizade e de cooperação: Atendendo o disposto na alínea b) do artigo 5.º da Lei n.º 4/11, de 14 de Janeiro, dos Tratados Internacionais:
+O Presidente da República decreta, nos termos da alínea a) do artigo 121.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
