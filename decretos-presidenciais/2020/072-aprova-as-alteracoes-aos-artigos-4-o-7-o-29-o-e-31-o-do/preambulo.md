@@ -1,0 +1,3 @@
+Havendo necessidade de se proceder ao ajustamento do Estatuto Orgânico do Instituto de Gestão de Activos e Participações do Estado, aprovado pelo Decreto Presidencial n.º 141/18, de 7 de Junho: Convindo alargar o seu leque de atribuições em virtude da assunção de novas funções, designadamente nos domínios do acompanhamento do processo de atribuição de subsídios operacionais e a preços, da execução da política de preços, bem como da gestão de activos recuperados pelo Estado:
+
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
