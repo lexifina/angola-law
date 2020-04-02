@@ -1,0 +1,3 @@
+Havendo a necessidade de se promover a actualização das regras e procedimentos para a contratação e funcionamento dos agentes bancários, visando potenciar a expansão da rede bancária por todo o País, bem como o acesso aos produtos e serviços financeiros à população, particularmente a que reside em áreas recônditas e, por esta via, contribuir para o incremento dos níveis de inclusão financeira; Nestes termos, ao abrigo das disposições combinadas do artigo 38.º da Lei n.º 12/15, de 17 de Junho - Lei de Bases das Instituições Financeiras, e da alínea f) do n.º 1 do artigo 21.º e da alínea d) do n.º 1 do artigo 51.º, ambos da Lei n.º 16/10, de 15 de Julho - Lei do Banco Nacional de Angola, determino:
+
+CAPÍTULO I DISPOSIÇÕES GERAIS
