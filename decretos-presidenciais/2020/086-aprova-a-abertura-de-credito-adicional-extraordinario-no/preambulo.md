@@ -1,0 +1,2 @@
+Havendo necessidade de se proceder à implementação de mecanismos e medidas para prevenir e conter a transmissão e a expansão do COVID-19, bem como assegurar as condições mínimas indispensáveis para o combate da pandemia:
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, conjugados com o n.º 1 do artigo 27.º da Lei n.º 15/10, de 14 de Julho (Lei Quadro do Orçamento Geral do Estado), o seguinte:
