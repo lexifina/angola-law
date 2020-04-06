@@ -1,0 +1,3 @@
+A Constituição da República de Angola estabelece como uma das tarefas fundamentais do Estado a protecção do património histórico, cultural e artístico nacional. Havendo necessidade de se implementar as normas previstas na Convenção do UNIDROIT sobre bens culturais roubados ou ilicitamente exportados, assinada em Roma, aos 24 de Junho de 1995, aprovada, para adesão, através da Resolução n.º 28/11, de 28 de Novembro, da Assembleia Nacional: Convindo salvaguardar os bens culturais móveis em território nacional contra a exportação ilícita, prevista no artigo 3.º da Convenção de Paris, de 14 de Novembro de 1970:
+
+O Presidente da República decreta, nos termos da alínea l) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
