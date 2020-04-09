@@ -1,0 +1,7 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-004)
+- CAPÍTULO II CATEGORIAS DO PRÉMIO NACIONAL (antes do anexo/art-006)
+- CAPÍTULO III PROCESSO DE CANDIDATURAS (antes do anexo/art-008)
+- SECÇÃO I DISPOSIÇÕES GERAIS (antes do anexo/art-008)
+- SECÇÃO II CRITÉRIOS GERAIS DE SELECÇÃO (antes do anexo/art-010)
+- CAPÍTULO IV JÚRI DO PRÉMIO NACIONAL (antes do anexo/art-014)
+- CAPÍTULO V DISPOSIÇÕES FINAIS (antes do anexo/art-020)
