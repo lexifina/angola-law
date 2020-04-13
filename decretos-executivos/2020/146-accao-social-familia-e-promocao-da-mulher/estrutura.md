@@ -1,0 +1,6 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-004)
+- CAPÍTULO II ORGANIZAÇÃO (antes do anexo/art-003)
+- CAPÍTULO III COMPETÊNCIA EM ESPECIAL (antes do anexo/art-004)
+- SECÇÃO I (antes do anexo/art-004)
+- SECCÃO II DEPARTAMENTOS (antes do anexo/art-006)
+- CAPÍTULO IV DISPOSIÇÕES FINAIS (antes do anexo/art-010)
