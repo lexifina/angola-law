@@ -1,0 +1,3 @@
+Considerando a necessidade do reforço das relações de cooperação bilateral existentes entre a República de Angola e a República Portuguesa no domínio da Administração Local: Considerando os desafios específicos de recolha comparada de modelos de descentralização, passíveis de servirem de referência ao modelo pretendido pelo Estado Angolano, para a implantação efectiva das Autarquias Locais: Atendendo o disposto na alínea b) do artigo 5.º da Lei n.º 4/11, de 14 de Janeiro, sobre os Tratados Internacionais:
+
+O Presidente da República decreta, nos termos da alínea c) do artigo 121.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
