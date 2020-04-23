@@ -1,0 +1,3 @@
+Considerando a necessidade de se redimensionar o processo de saneamento do Banco de Poupança e Crédito, S.A., com uma adequada realização do capital social, para além da aquisição de crédito bancário de cobrança duvidosa: Tendo em conta que as Obrigações do Tesouro emitidas especificamente para a aquisição de crédito bancário de cobrança duvidosa excedem o valor da referida carteira de crédito malparado: Havendo necessidade de utilizar o valor remanescente para a operação de capitalização do Banco de Poupança e Crédito pelo Ministério das Finanças:
+
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º da Constituição da República de Angola, o seguinte:
