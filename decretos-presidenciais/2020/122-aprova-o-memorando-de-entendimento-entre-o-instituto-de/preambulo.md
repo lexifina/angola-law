@@ -1,0 +1,3 @@
+Considerando a necessidade de se estabelecer e fortalecer as relações bilaterais entre o Instituto de Desenvolvimento Agrário do Ministério da Agricultura e Florestas da República de Angola e o Gabinete Pessoal de S.A. Sheikh Ahmed Dalmook Al Maktoum: Reconhecendo o interesse da República de Angola em melhorar significativamente o Sistema de Produção Agrícola, através de desenvolvimento de centros de excelência de serviços para agricultores familiares: Atendendo o disposto na alínea b) do artigo 5.º da Lei n.º 4/11, de 14 de Janeiro, sobre os Tratados Internacionais:
+
+O Presidente da República decreta, nos termos da alínea c) do artigo 121.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
