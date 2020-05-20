@@ -1,0 +1,3 @@
+Reconhecendo os esforços que o Governo Angolano tem feito no sentido de resolver os problemas que afectam a população através de programas e projectos estruturantes: Atendendo que as questões do saneamento são indispensáveis para garantir a qualidade de vida dos cidadãos: Considerando que a implementação de uma Estratégia Nacional do Saneamento Total liderada pelas Comunidades e Escolas em Angola irá contribuir de forma significativa para o surgimento de um quadro institucional forte: Havendo necessidade de se aprovar a Estratégia Nacional de Saneamento Total liderada pelas Comunidades e Escolas em Angola:
+
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
