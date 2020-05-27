@@ -1,0 +1,4 @@
+Considerando que foi aprovado o Programa Integrado de Intervenção nos Municípios (PIIM), enquanto subprograma do Programa de Investimento Público - PIP, sendo uma das principais âncoras para alavancar o crescimento económico em 2020;
+Tendo em conta que a execução dos projectos constantes do PIIM é feita mediante a celebração de Contratos Públicos, e que tem sido recorrente a solicitação da reposição do equilíbrio económico-financeiro dos respectivos contratos, em virtude da alteração substancial do contexto macroeconómico em que estes foram celebrados;
+Havendo a necessidade de se orientar as Entidades Públicas Contratantes executoras do PIIM sobre a abordagem aos pedidos de reposição do equilíbrio económico-financeiro dos Contratos Públicos;
+Em conformidade com os poderes delegados pelo Presidente da República, nos termos do disposto no artigo 137.º da Constituição da República de Angola, conjugado com a alínea d) do
