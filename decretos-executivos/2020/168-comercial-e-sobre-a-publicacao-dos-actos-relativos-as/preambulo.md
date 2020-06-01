@@ -1,0 +1,6 @@
+Tendo em conta a implementação de medidas que visam tornar o Sector da Justiça um factor de desenvolvimento económico, bem como a concretização dos objectivos traçados no PDN 20182022 para a «Política de Melhoria do Ambiente de Negócios, Competitividade e Produtividade», mediante o reforço da atractividade da economia angolana ao investimento privado, propiciando-se o recurso a soluções tecnológicas nos serviços;
+
+Havendo necessidade de se aprovar as regras para promoção online de actos de registo comercial e a emissão electrónica de certidão permanente de registo comercial, bem como a publicação electrónica dos actos relativos à vida das sociedades comerciais, em ambos os casos em portal electrónico de acesso público, conforme previsto nos n.os 1 e 2 do artigo 15.º do Decreto Presidencial n.º 153/16, de 5 de Agosto, com as alterações introduzidas pelo Decreto
+Presidencial n.º 60/20, de 3 de Março.
+
+O Ministro da Justiça e dos Direitos Humanos decreta, nos termos do n.º 1 do artigo 6.º do Decreto Presidencial n.º 77/18, de 15 de Março, Estatuto Orgânico do Ministério da Justiça e dos Direitos Humanos, bem como dos n.os 1 e 3 do Despacho Presidencial n.º 289/17, de 13 de Outubro, o seguinte:
