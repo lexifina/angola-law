@@ -1,0 +1,3 @@
+Tendo em conta as alterações introduzidas no Diploma que estabelece a organização e o funcionamento dos Órgãos Auxiliares do Presidente da República, que levaram à fusão dos então Ministério da Indústria e Ministério do Comércio, dando lugar ao Ministério da Indústria e Comércio; Havendo necessidade de se adequar a orgânica e o funcionamento do Ministério da Indústria e Comércio, com vista a sua maior eficiência e eficácia na prossecução das atribuições que lhe estão afectadas;
+
+O Presidente da República decreta, nos termos da alínea g) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República, o seguinte:
