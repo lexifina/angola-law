@@ -1,0 +1,3 @@
+Considerando o importante papel a desempenhar pelo Instituto de Estradas de Angola (INEA), no âmbito das atribuições do Sector do Ordenamento do Território e Obras Públicas: Tendo em conta a importância das infra-estruturas rodoviárias no contexto do desenvolvimento e crescimento do País: Convindo proceder à alteração do actual Estatuto Orgânico do Instituto de Estradas de Angola, visando adequá-lo à nova dinâmica requerida face aos novos desafios do Sector do Ordenamento do Território e Obras Públicas:
+
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
