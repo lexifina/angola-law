@@ -1,0 +1,3 @@
+Considerando a alteração da organização e funcionamento dos Órgãos Auxiliares do Presidente da República, aprovada por Decreto Legislativo Presidencial n.º 4/20, de 1 de Abril, que determina a concretização dos objectivos de eficiência e eficácia no desenvolvimento das atribuições da Administração Central do Estado; Havendo necessidade de se adequar a orgânica e o modo de funcionamento do Ministério das Telecomunicações, Tecnologias de Informação e Comunicação Social a actual estrutura dos Órgãos da Administração Central do Estado, aprovado pelo Decreto Legislativo Presidencial n.º 3/13, de 23 de Agosto;
+
+O Presidente da República decreta, nos termos da alínea g) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
