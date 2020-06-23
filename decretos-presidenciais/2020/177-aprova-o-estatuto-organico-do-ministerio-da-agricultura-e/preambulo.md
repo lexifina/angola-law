@@ -1,0 +1,3 @@
+O Decreto Legislativo Presidencial n.º 4/20, de 1 de Abril procedeu à fusão do Ministério da Agricultura e Florestas com o Ministério das Pescas e do Mar, dando lugar ao Ministério da Agricultura e Pescas, com objectivo de assegurar maior eficiência e eficácia na realização das suas atribuições e racionalizar as despesas públicas; Havendo necessidade de se adequar a orgânica e o funcionamento do Ministério da Agricultura e Pescas, dotando-o de maior capacidade institucional e de um modelo organizacional mais flexível e moderno, apropriado para assegurar maior eficiência no alcance dos resultados pretendidos pelo sector.
+
+O Presidente da República decreta, nos termos da alínea g) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República, o seguinte:
