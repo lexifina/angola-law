@@ -1,0 +1,3 @@
+Tendo em conta as alterações introduzidas no Diploma que estabelece a organização e o funcionamento dos Órgãos Auxiliares do Presidente da República, que levaram à fusão dos então Ministérios da Defesa Nacional e dos Antigos Combatentes e Veteranos da Pátria, dando lugar ao Ministério da Defesa Nacional e Veteranos da Pátria, ao abrigo do Decreto Presidencial n.º 4/20, de 1 de Abril: Havendo necessidade de se adequar a orgânica e o funcionamento do Ministério da Defesa Nacional e Veteranos da Pátria, com vista à sua maior eficiência e eficácia na prossecução das atribuições que lhe estão afectas:
+
+O Presidente da República decreta, nos termos da alínea g) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
