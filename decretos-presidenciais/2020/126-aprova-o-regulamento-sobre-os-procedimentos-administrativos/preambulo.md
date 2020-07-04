@@ -1,0 +1,3 @@
+Considerando que algumas normas previstas no Regulamento sobre os Procedimentos Administrativos a Observar no Licenciamento de Importações, Exportações e Reexportações estão desajustadas ao actual contexto político, económico e social: Havendo necessidade de definir-se um modelo simplificado e desburocratizado de Procedimentos Administrativos a Observar no Licenciamento de Importações e Exportações, com vista a melhorar o ambiente de negócio, garantir a estabilidade e confiança no licenciamento das operações de comércio externo:
+
+O Presidente da República decreta, nos termos da alínea 1) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
