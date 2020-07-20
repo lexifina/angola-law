@@ -1,0 +1,4 @@
+Considerando que, com a entrada em vigor da Constituição da República de Angola, no ano de 2010, se afigura necessário proceder à conformação da Lei Orgânica da Provedoria de Justiça, com vista a garantir a prestação de um melhor apoio técnico e administrativo necessário à realização das atribuições e das competências do Provedor de Justiça; Havendo a necessidade de se conferir maior celeridade, eficiência e rigor na defesa dos direitos, das liberdades e das garantias dos cidadãos, face aos poderes públicos, e tendo em conta o carácter independente que a Constituição atribui ao Provedor de Justiça;
+A Assembleia Nacional aprova, por mandato do povo, nos termos das disposições combinadas da alínea b) do artigo 161.º e da alínea d) do n.º 2 do artigo 166.º, ambos da Constituição da República de Angola, a seguinte:
+LEI DA PROVEDORIA DE JUSTIÇA
+CAPÍTULO I DISPOSIÇÕES GERAIS
