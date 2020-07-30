@@ -1,0 +1,7 @@
+Tendo em conta que o Livro Branco das TIC 19-22, aprovado pelo Executivo, orienta ao desenvolvimento de infra-estruturas fundamentais que assegurem o crescimento da economia e a aceleração do processo de transformação digital da mesma, como princípio basilar para a modernização da sociedade da informação e do conhecimento;
+
+Considerando a necessidade de se actualizar e reforçar a articulação entre os processos de negócios, a organização e o sistema de informação de suporte às Finanças Públicas, tendente à modernização e transformação do actual Sistema de Informação da Administração Financeira da Administração Pública;
+
+Havendo a necessidade de se instituir, neste contexto, um mecanismo de coordenação da actuação do Ministério das Finanças que garanta a definição das linhas estratégicas e das políticas específicas da administração das finanças públicas em matéria de Sistemas de Informação alinhadas com os objectivos do Executivo e consistentes com as directrizes e políticas comuns à Administração Pública no tocante à modernização de seus sistemas tecnológicos;
+
+Em conformidade com os poderes delegados pelo Presidente da República, nos termos do artigo 137.º da Constituição da República de Angola, conjugado com o n.º 3 do Despacho Presidencial n.º 289/17, de 13 de Outubro, que delega poderes aos Ministros de Estado e Ministros e com a alínea d) do n.º 1 do artigo 6.º do Estatuto Orgânico do Ministério das Finanças, aprovado pelo Decreto Presidencial n.º 31/18, de 7 de Fevereiro, determino:
