@@ -1,0 +1,2 @@
+Havendo a necessidade de se proceder à autorização do crédito adicional no Orçamento Geral do Estado, para o exercício económico de 2020, para suportar as despesas relacionadas com projectos do Programa de Investimento Público do Ministério da Saúde:
+- O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, conjugados com as alíneas b) do n.º 1 e a) do n.º 2 do artigo 26.º e o artigo 27.º, da Lei n.º 15/10, de 14 de Julho - Lei Quadro do Orçamento Geral do Estado, o seguinte:
