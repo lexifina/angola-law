@@ -1,0 +1,2 @@
+# Artigo 124.º-C (Adequação) As instituições de ensino em funcionamento que não estejam em conformidade com o disposto na presente Lei devem conformar-se às referidas disposições no prazo de 24 meses, contados a partir da data de entrada em vigor da presente Lei, apresentando, para o efeito, um Plano Específico de Adequação à entidade competente pela supervisão ou licenciamento da sua actividade.»
+
