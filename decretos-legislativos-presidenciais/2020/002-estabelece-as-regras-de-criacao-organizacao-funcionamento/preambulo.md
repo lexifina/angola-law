@@ -1,0 +1,4 @@
+Havendo necessidade de se adoptar as regras adequadas para a criação, organização, funcionamento, avaliação e extinção dos institutos públicos, com vista a assegurar a racionalização e a eficácia dos serviços da administração indirecta do Estado: Considerando a necessidade do cumprimento das recomendações decorrentes do estudo sobre a macroestrutura da Administração Pública quanto a observância dos princípios da não duplicação, concorrência ou sobreposição de atribuições entre os organismos do sector público administrativo, bem como da uniformização do modo de criação, organização, funcionamento, avaliação e extinção dos institutos públicos:
+O Presidente da República decreta, no uso da Autorização Legislativa concedida pela Assembleia Nacional, através da Lei n.º 4/20, de 27 de Janeiro, e nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
+
+CAPÍTULO I DISPOSIÇÕES GERAIS
