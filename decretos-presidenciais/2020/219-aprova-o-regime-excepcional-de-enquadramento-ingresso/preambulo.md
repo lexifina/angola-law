@@ -1,0 +1,3 @@
+Na sequência da aprovação do Decreto Legislativo Presidencial n.º 4/20, de 1 de Abril, que altera o Decreto Legislativo Presidencial n.º 8/19, de 19 de Junho, sobre a Organização e Funcionamento dos Órgãos Auxiliares do Presidente da República: Havendo necessidade de se adoptar medidas excepcionais para a salvaguarda dos lugares no quadro de pessoal dos serviços da Administração Pública, resultantes da fusão ou alteração das estruturas orgânicas de alguns Departamentos Ministeriais e Institutos Públicos:
+
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
