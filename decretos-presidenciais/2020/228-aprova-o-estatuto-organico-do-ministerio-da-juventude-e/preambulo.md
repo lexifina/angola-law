@@ -1,0 +1,3 @@
+Havendo necessidade de se adequar a estrutura orgânica e o modo de funcionamento do Ministério da Juventude e Desportos às directivas decorrentes do Roteiro da Reforma do Estado, aprovado pelo Decreto Presidencial n.º 105/19, de 29 de Março, que prevê a limitação da despesa estrutural da Administração Pública às possibilidades financeiras do Estado e a reestruturação da máquina administrativa do Estado de modo a torná-la mais eficiente;
+
+O Presidente da República decreta, nos termos da alínea g) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
