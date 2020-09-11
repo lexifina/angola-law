@@ -1,0 +1,3 @@
+Considerando que o Regulamento do Fundo Nacional de Desenvolvimento, aprovado pelo Decreto Presidencial n.º 156/16, de 10 de Agosto, não prevê, no leque de operações a débito da respectiva conta, a utilização de recursos pelo Tesouro Nacional, para o financiamento de programas de desenvolvimento social: Havendo necessidade de se proceder ao ajustamento pontual do Regulamento em causa, para viabilizar os referidos financiamentos:
+
+O Presidente da República decreta, ao abrigo da alínea d) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte: ALTERAÇÃO DO ARTIGO 3.º DO REGULAMENTO DO FUNDO NACIONAL DE DESENVOLVIMENTO APROVADO PELO DECRETO PRESIDENCIAL N.º 156/16, DE 10 DE AGOSTO
