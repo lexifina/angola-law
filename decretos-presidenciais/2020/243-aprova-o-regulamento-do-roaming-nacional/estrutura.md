@@ -1,0 +1,5 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-004)
+- CAPÍTULO II PRINCÍPIOS GERAIS (antes do anexo/art-005)
+- CAPÍTULO III CONTRATO DE ROAMING NACIONAL (antes do anexo/art-008)
+- CAPÍTULO IV FISCALIZAÇÃO E REGIME SANCIONATÓRIO (antes do anexo/art-017)
+- CAPÍTULO V DISPOSIÇÕES FINAIS (antes do anexo/art-027)
