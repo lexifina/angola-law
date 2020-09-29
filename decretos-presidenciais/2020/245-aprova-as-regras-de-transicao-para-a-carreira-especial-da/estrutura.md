@@ -1,0 +1,3 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-004)
+- CAPÍTULO II REGRAS DE TRANSIÇÃO (antes do anexo/art-002)
+- CAPÍTULO III DISPOSIÇÕES FINAIS E TRANSITÓRIAS (antes do anexo/art-007)
