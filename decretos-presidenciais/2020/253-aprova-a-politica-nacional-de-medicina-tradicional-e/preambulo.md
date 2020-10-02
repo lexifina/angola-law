@@ -1,0 +1,2 @@
+Havendo necessidade de se adoptar e implementar a Política Nacional de Medicina Tradicional e Complementar, como ferramenta da sua integração no Sistema Nacional de Saúde, com vista a contribuir para o desenvolvimento socioeconómico do País:
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
