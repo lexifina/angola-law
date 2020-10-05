@@ -1,0 +1,2 @@
+A premente necessidade de ser garantida que as empresas objecto de privatização ou as sociedades comerciais inseridas em sectores estratégicos em que o Estado ou outras entidades públicas detenham participações públicas minoritárias tenham mecanismos de salvaguarda dos interesses estratégicos do Estado. A Assembleia Nacional aprova, por mandato do Povo, nos termos da alínea b) do n.º 1 do artigo 165.º e da alínea c) do n.º 2 do artigo 166.º, ambos da Constituição da República de Angola, a seguinte:
+LEI QUE ALTERA A LEI DE BASES DO SECTOR EMPRESARIAL PÚBLICO
