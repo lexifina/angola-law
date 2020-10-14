@@ -1,0 +1,3 @@
+Considerando as alterações introduzidas ao Decreto Legislativo Presidencial n.º 8/19, de 19 de Junho, sobre a Organização e o Funcionamento dos Órgãos Auxiliares do Presidente da República, no âmbito do processo de reforma administrativa do Estado, que visa conferir maior eficiência e eficácia no desenvolvimento das atribuições da Administração Central do Estado; Havendo necessidade de se adequar a orgânica do Ministério das Finanças à nova estrutura dos serviços da Administração Central do Estado;
+
+O Presidente da República decreta, nos termos da alínea g) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
