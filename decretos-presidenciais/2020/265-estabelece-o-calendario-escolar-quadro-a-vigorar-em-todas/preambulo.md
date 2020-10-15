@@ -1,0 +1,5 @@
+Considerando que o calendário escolar é um instrumento fundamental de planificação e organização das actividades a desenvolver nas Instituições de Educação Pré-Escolar, do Ensino Primário e Ensino Secundário, conforme a Lei n.º 17/16, de 7 de Outubro, que aprova as Bases do Sistema de Educação e Ensino, alterada e republicada pela Lei n.º 32/20, de 12 de Agosto: Havendo necessidade de se promover um ambiente de organização, harmonia e estabilidade, definindo os períodos para a realização das actividades mais relevantes, em cada ano, em todas as Instituições de Educação e Ensino que integram os Subsistemas de Educação Pré-Escolar, Ensino Geral, Ensino Secundário Técnico-Profissional, Ensino Secundário Pedagógico e Educação de Adultos: Atendendo ao disposto nos n.os 2, 4, 5 e 6 do artigo 115.º da Lei n.º 17/16, de 7 de Outubro, que aprova as Bases do Sistema de Educação e Ensino, alterada e republicada pela Lei n.º 32/20, de 12 de Agosto:
+
+O Presidente da República decreta, nos termos da alínea l) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
+
+CAPÍTULO I DISPOSIÇÕES GERAIS
