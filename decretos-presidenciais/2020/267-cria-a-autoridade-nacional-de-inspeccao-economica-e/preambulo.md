@@ -1,0 +1,3 @@
+Considerando que o estágio actual da administração pública é caracterizado pela existência de várias estruturas inspectivas, que actuam de forma sobreposta, sobre as actividades económicas e controlo da qualidade dos produtos: Havendo necessidade de se instituir no quadro das medidas decorrentes da Reforma do Estado, uma única entidade para o exercício da referida actividade inspectiva, visando a melhoria do ambiente de negócios, evitando assim os constrangimentos e os embaraços administrativos sobre os agentes económicos:
+
+O Presidente da República decreta, nos termos das disposições combinadas da alínea d) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
