@@ -1,0 +1,8 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-004)
+- CAPÍTULO II EXERCÍCIO DA ACTIVIDADE DO CONTEÚDO LOCAL (antes do anexo/art-010)
+- CAPÍTULO III RELAÇÕES COMERCIAIS (antes do anexo/art-016)
+- SECÇÃO I REGIMES DE CONTRATAÇÃO (antes do anexo/art-016)
+- SECÇÃO II COMPETÊNCIAS E ATRIBUIÇÕES (antes do anexo/art-019)
+- CAPÍTULO IV PROCEDIMENTOS DE CONTRATAÇÃO (antes do anexo/art-022)
+- CAPÍTULO V TRANSGRESSÕES ADMINISTRATIVAS E SANÇÕES (antes do anexo/art-024)
+- CAPÍTULO VI DISPOSIÇÕES FINAIS (antes do anexo/art-033)
