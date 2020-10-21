@@ -1,0 +1,51 @@
+# Decreto Presidencial n.º 274/20 de 21 de outubro
+
+Aprova o Regime de Carreiras e o Estatuto Remuneratório dos Agentes da Agência Nacional de Petróleo, Gás e Biocombustíveis. - Revoga toda a legislação que contrarie o disposto no presente Diploma.
+
+- Publicação: Diário da República Iª Série n.º 168 de 21 de Outubro de 2020 (Pág. 5221)
+- Entrada em vigor: 2020-10-21
+- Texto: LEX.AO, https://lex.ao/docs/presidente-da-republica/2020/decreto-presidencial-n-o-274-20-de-21-de-outubro/
+- PDF do Diário da República (via LEX.AO): https://files.lex.ao/presidente-da-republica/2020/decreto-presidencial-n-o-274-20-de-21-de-outubro/download/decreto-presidencial-n-o-274-20-de-21-de-outubro_presidente-da-republica_lex-ao.pdf
+
+| Ficheiro | Disposição |
+| --- | --- |
+| [preambulo](preambulo.md) | A Agência Nacional de Petróleo, Gás e Biocombustíveis foi criada ao abrigo do Decreto Presidencial n.º 49/19, de 6 de Fe |
+| [art-001](art-001.md) | Artigo 1.º (Aprovação) |
+| [art-002](art-002.md) | Artigo 2.º (Revogação) |
+| [art-003](art-003.md) | Artigo 3.º (Dúvidas e Omissões) |
+| [art-004](art-004.md) | Artigo 4.º (Entrada em Vigor) |
+| [anexo/art-001](anexo/art-001.md) | Artigo 1.º (Objecto) |
+| [anexo/art-002](anexo/art-002.md) | Artigo 2.º (Âmbito de Aplicação) |
+| [anexo/art-003](anexo/art-003.md) | Artigo 3.º (Definições) |
+| [anexo/art-004](anexo/art-004.md) | Artigo 4.º (Direito Aplicável) |
+| [anexo/art-005](anexo/art-005.md) | Artigo 5.º (Princípios Orientadores) |
+| [anexo/art-006](anexo/art-006.md) | Artigo 6.º (Política de Compensação e Benefícios) |
+| [anexo/art-007](anexo/art-007.md) | Artigo 7.º (Estrutura da Carreira) |
+| [anexo/art-008](anexo/art-008.md) | Artigo 8.º (Acesso à Carreira) |
+| [anexo/art-009](anexo/art-009.md) | Artigo 9.º (Evolução na Carreira) |
+| [anexo/art-010](anexo/art-010.md) | Artigo 10.º (Revisão) |
+| [anexo/art-011](anexo/art-011.md) | Artigo 11.º (Direito a Remuneração) |
+| [anexo/art-012](anexo/art-012.md) | Artigo 12.º (Natureza da Remuneração Total) |
+| [anexo/art-013](anexo/art-013.md) | Artigo 13.º (Salário-base Mensal) |
+| [anexo/art-014](anexo/art-014.md) | Artigo 14.º (Subsídio de Alimentação) |
+| [anexo/art-015](anexo/art-015.md) | Artigo 15.º (Subsídio de Habitação) |
+| [anexo/art-016](anexo/art-016.md) | Artigo 16.º (Subsídio de Transporte) |
+| [anexo/art-017](anexo/art-017.md) | Artigo 17.º (Subsídio de Antiguidade) |
+| [anexo/art-018](anexo/art-018.md) | Artigo 18.º (Complemento para o Fundo de Pensões) |
+| [anexo/art-019](anexo/art-019.md) | Artigo 19.º (Subsídio de Gestão) |
+| [anexo/art-020](anexo/art-020.md) | Artigo 20.º (Subsídio de team leader) |
+| [anexo/art-021](anexo/art-021.md) | Artigo 21.º (Subsídio de Empregada Doméstica) |
+| [anexo/art-022](anexo/art-022.md) | Artigo 22.º (Ajudas de Custo) |
+| [anexo/art-023](anexo/art-023.md) | Artigo 23.º (Subsídio de Risco) |
+| [anexo/art-024](anexo/art-024.md) | Artigo 24.º (Subsídio de Campo) |
+| [anexo/art-025](anexo/art-025.md) | Artigo 25.º (Subsídio de Mar) |
+| [anexo/art-026](anexo/art-026.md) | Artigo 26.º (Subsídio de Substituição) |
+| [anexo/art-027](anexo/art-027.md) | Artigo 27.º (Brinde de Natal) |
+| [anexo/art-028](anexo/art-028.md) | Artigo 28.º (Brinde de Reforma) |
+| [anexo/art-029](anexo/art-029.md) | Artigo 29.º (Prestações e Benefícios Sociais) |
+| [anexo/art-030](anexo/art-030.md) | Artigo 30.º (Prémios de Desempenho) |
+| [anexo/art-031](anexo/art-031.md) | Artigo 31.º (Outros Benefícios) |
+| [anexo/art-032](anexo/art-032.md) | Artigo 32.º (Benefícios dos Membros Cessantes do Conselho de Administração) |
+| [anexo/art-033](anexo/art-033.md) | Artigo 33.º (Descontos) |
+| [anexo/art-034](anexo/art-034.md) | Artigo 34.º (Actualizações Anuais) |
+| [estrutura](estrutura.md) | - CAPÍTULO I (antes do art-004) |
