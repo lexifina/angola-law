@@ -1,0 +1,3 @@
+Considerando as relações de amizade e cooperação existentes entre a República de Angola e a República da Namíbia: Sendo necessário fortalecer e desenvolver a cooperação nos domínios de interesse entre os Órgãos de Justiça de ambos os Países, com base nos princípios e normas do direito internacional: Convindo criar um mecanismo de cooperação que assegure o diálogo permanente e a troca de experiências e de informações entre os dois países, necessário para a prossecução dos objectivos de justiça: Atendendo o disposto na alínea b) do artigo 5.º da Lei n.º 4/11, de 14 de Janeiro, dos Tratados Internacionais:
+
+O Presidente da República decreta, nos termos da alínea c) do artigo 121.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
