@@ -1,0 +1,3 @@
+Considerando a necessidade de se adequar a estrutura do Ministério da Saúde à nova dinâmica social, política e económico-financeira do País, introduzindo órgãos e serviços que visam dar resposta à reforma do Sector em curso e aos novos desafios; Havendo necessidade de se criarem condições orgânicas e funcionais para a implementação da Política Nacional de Saúde, da regulação do Sector e da garantia da assistência médica e sanitária da população;
+
+O Presidente da República decreta, nos termos da alínea g) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
