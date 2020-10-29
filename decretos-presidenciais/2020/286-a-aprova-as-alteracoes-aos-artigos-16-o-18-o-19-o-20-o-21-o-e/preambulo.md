@@ -1,0 +1,3 @@
+Considerando que por Decreto Presidencial n.º 241/14, de 8 de Setembro, foi aprovado o Estatuto Orgânico do Banco de Desenvolvimento de Angola, o qual determina a concentração de funções de Presidente do Conselho de Administração e da Comissão Executiva na mesma individualidade: Tendo em conta que o Aviso n.º 1/13, de 19 de Abril, estabelece para as instituições financeiras um novo modelo de governação corporativa nas instituições sob sua supervisão: Havendo necessidade de conformação do modelo de governação corporativa do Banco de Desenvolvimento de Angola ao modelo definido pelo Banco Nacional de Angola:
+
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
