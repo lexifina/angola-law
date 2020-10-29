@@ -1,0 +1,5 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-004)
+- CAPÍTULO II REMUNERAÇÕES E SUBSÍDIOS (antes do anexo/art-002)
+- SECÇÃO I REMUNERAÇÕES (antes do anexo/art-002)
+- SECÇÃO II SUBSÍDIOS (antes do anexo/art-005)
+- CAPÍTULO III OUTRAS REGALIAS (antes do anexo/art-012)
