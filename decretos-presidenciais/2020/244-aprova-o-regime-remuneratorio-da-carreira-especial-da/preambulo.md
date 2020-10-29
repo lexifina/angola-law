@@ -1,0 +1,3 @@
+Considerando a unificação dos serviços inspectivos num único órgão da Inspecção Geral da Administração do Estado, constituindo um novo paradigma inspectivo dos extintos Gabinetes de Inspecção dos Departamentos Ministeriais e dos Governos Provinciais: Havendo necessidade de se adoptar medidas de uniformização das posições remuneratórias, bem como conferir dignidade à função inspectiva assente numa política remuneratória de integridade profissional:
+
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
