@@ -1,0 +1,4 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-004)
+- CAPÍTULO II DO REGISTO DAS ASSOCIAÇÕES JUVENIS E ESTUDANTIS (antes do anexo/art-004)
+- CAPÍTULO III DA BASE DE DADOS DO REGISTO (antes do anexo/art-010)
+- CAPÍTULO IV DISPOSIÇÃO FINAL (antes do anexo/art-016)
