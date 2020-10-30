@@ -1,0 +1,3 @@
+Considerando a necessidade de se estabelecer as listas de produtos e serviços sujeitos aos regimes de preços regulados e não regulados, previstos no Decreto Presidencial n.º 206/11, de 29 de Julho, que aprova as Bases Gerais para a Reforma do Sistema Nacional de Preços;
+
+Em conformidade com os poderes delegados peio Presidente da República, nos termos do artigo 137.º da Constituição da República de Angola, combinado com o artigo 5.º do Estatuto Orgânico do Ministério das Finanças, aprovado pelo Decreto Presidencial n.º 264/20, de 14 de Outubro, e com artigo 14.º do Decreto Presidencial n.º 206/11, de 29 de Julho, ouvido o Conselho Nacional de Preços, determino:
