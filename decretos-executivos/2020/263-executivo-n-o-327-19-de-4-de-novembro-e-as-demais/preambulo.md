@@ -1,0 +1,2 @@
+Havendo necessidade de se assegurar a elaboração da Conta Geral do Estado de 2020, em harmonia com o disposto no artigo 58.º da Lei n.º 15/10, de 14 de Julho, do Orçamento Geral do Estado;
+Em conformidade com os poderes delegados pelo Presidente da República, nos termos do artigo 137.º da Constituição da República de Angola, e de acordo com as disposições do n.º 1 do artigo 77.º da Lei n.º 15/10, de 14 de Julho, e da alínea n) do artigo 2.º do Estatuto Orgânico do Ministério das Finanças, aprovado pelo Decreto Presidencial n.º 264/20, de 14 de Outubro, determino:
