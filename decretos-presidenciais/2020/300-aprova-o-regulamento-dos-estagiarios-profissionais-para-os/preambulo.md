@@ -1,0 +1,3 @@
+Considerando que um dos maiores desafios do desenvolvimento do País consiste em dotar o capital humano com ferramentas essenciais para a sua inserção no mercado de trabalho, contribuindo desta forma para o progresso e bem-estar social das famílias; Havendo a necessidade de se implementar medidas que promovam a educação e formação profissional adequadas às exigências do mercado de trabalho, elevando desta feita as oportunidades de inserção dos activos laborais na economia; Atendendo ao disposto na alínea f) do artigo 7.º da Lei n.º 1/06, de 18 de Janeiro, de Bases do Primeiro Emprego.
+
+O Presidente da República decreta, nos termos da alínea l) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
