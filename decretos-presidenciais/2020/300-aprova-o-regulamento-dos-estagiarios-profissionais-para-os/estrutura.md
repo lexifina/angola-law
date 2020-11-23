@@ -1,0 +1,6 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-004)
+- CAPÍTULO II INTERVENIENTES (antes do anexo/art-013)
+- CAPÍTULO III CANDIDATURA (antes do anexo/art-020)
+- SECÇÃO I CANDIDATURAS DAS ENTIDADES EMPREGADORAS (antes do anexo/art-020)
+- SECÇÃO II CANDIDATURA PARA O ESTÁGIO (antes do anexo/art-023)
+- CAPÍTULO IV FINANCIAMENTO (antes do anexo/art-025)
