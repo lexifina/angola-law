@@ -1,0 +1,4 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-004)
+- CAPÍTULO II ORGANIZAÇÃO E FUNCIONAMENTO (antes do anexo/art-004)
+- CAPÍTULO III QUADRO DE PESSOAL E ORGANIGRAMA (antes do anexo/art-010)
+- CAPÍTULO IV DISPOSIÇÕES FINAIS (antes do anexo/art-012)
