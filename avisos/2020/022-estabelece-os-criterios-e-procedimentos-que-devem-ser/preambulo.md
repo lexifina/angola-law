@@ -1,0 +1,1 @@
+Havendo necessidade de se estabelecer critérios e os procedimentos para a contratação de operações de câmbio a prazo: Nos termos das disposições combinadas do artigo 40.º e do n.º 1 do artigo 51.º, ambos da Lei n.º 16/10, de 15 de Julho, Lei do Banco Nacional de Angola, determino:
