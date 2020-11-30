@@ -1,0 +1,3 @@
+Considerando a actual conjuntura financeira e havendo a necessidade de se proceder aos ajustes orçamentais e garantir uma melhor alocação dos recursos financeiros do Estado, em linha com a nova realidade económico-financeira;
+
+Em conformidade com os poderes delegados pelo Presidente da República, nos termos do artigo 137.º da Constituição da República de Angola, conjugado com o n.º 3 do Despacho Presidencial n.º 289/17, de 13 de Outubro, que delega poderes aos Ministros de Estado e Ministros sobre matérias do Poder Executivo, e do n.º 1 do artigo 398.º do Código Aduaneiro, aprovado pelo Decreto-Lei n.º 5/06, de 4 de Outubro e do artigo 5.º do Estatuto Orgânico do Ministério das Finanças, aprovado pelo Decreto Presidencial n.º 264/20, de 14 de Outubro, determino:
