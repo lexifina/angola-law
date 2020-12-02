@@ -1,0 +1,3 @@
+Considerando que o Decreto Legislativo Presidencial n.º 2/20, de 19 de Fevereiro, estabelece uma nova configuração orgânica para os Institutos Públicos: Havendo necessidade de se proceder à adequação do Estatuto Orgânico do Instituto Nacional de Avaliação, Acreditação e Reconhecimento de Estudos do Ensino Superior, ao novo paradigma de organização e funcionamento dos Institutos Públicos, aprovado pelo Decreto Legislativo Presidencial n.º 2/20, de 19 de Fevereiro:
+
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
