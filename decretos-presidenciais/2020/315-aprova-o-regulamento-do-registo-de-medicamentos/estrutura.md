@@ -1,0 +1,4 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-003)
+- CAPÍTULO II REGISTO (antes do anexo/art-009)
+- CAPÍTULO III TRANSGRESSÕES (antes do anexo/art-025)
+- CAPÍTULO IV DISPOSIÇÕES FINAIS E TRANSITÓRIAS (antes do anexo/art-027)
