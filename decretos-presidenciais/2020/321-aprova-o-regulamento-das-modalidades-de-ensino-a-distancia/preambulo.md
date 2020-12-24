@@ -1,0 +1,3 @@
+Considerando que a Lei n.º 17/16, de 7 de Outubro, que aprova a Lei de Bases do Sistema da Educação e Ensino estabelece no seu artigo 81.º as modalidades diferenciadas de educação: Convindo definir as regras para o funcionamento das Modalidades de Ensino à Distância Semi- Presencial no Ensino Primário e Ensino Secundário e adequar o perfil, previsto nos artigos 89.º a 94.º da Lei n.º 17/16, de 7 de Outubro, alterada pela Lei n.º 32/20, de 12 de Agosto, que aprova a Lei de Bases do Sistema da Educação e Ensino:
+
+O Presidente da República decreta, nos termos da alínea 1) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
