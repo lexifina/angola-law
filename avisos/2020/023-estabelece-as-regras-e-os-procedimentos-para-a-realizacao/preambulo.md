@@ -1,0 +1,1 @@
+Havendo necessidade de se clarificar os procedimentos para o processamento de transferências para o exterior ordenadas por Órgãos do Estado: No uso da competência que me é conferida pelo artigo 40.º da Lei n.º 16/10, de 15 de Julho - Lei do Banco Nacional de Angola, conjugada com o n.º 2 do artigo 28.º da Lei n.º 5/97, de 27 de Junho - Lei Cambial, determino:
