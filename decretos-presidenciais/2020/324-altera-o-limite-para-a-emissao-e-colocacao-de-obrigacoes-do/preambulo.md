@@ -1,0 +1,3 @@
+Considerando que o Decreto Presidencial n.º 10/20, de 24 de Janeiro, autoriza a Ministra das Finanças a recorrer à emissão especial de Obrigações do Tesouro em Moeda Nacional por conversão, após validação, de atrasados dos exercícios de 2012, 2013, 2014, 2015, 2016, 2017, 2018 e 2019, definindo o limite máximo para a sua emissão: Havendo necessidade de se reajustar o referido montante máximo à nova configuração do Plano Anual de Endividamento de 2020 aprovado pelo Executivo:
+
+O Presidente da República decreta, nos termos das disposições combinadas da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
