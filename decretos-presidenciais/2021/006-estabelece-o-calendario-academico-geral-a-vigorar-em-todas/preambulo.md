@@ -1,0 +1,5 @@
+Considerando que o Calendário Académico é um instrumento fundamental de planificação e organização das actividades dos cursos de graduação e pós-graduação em cada Instituição de Ensino Superior, conforme estabelecido na Lei n.º 17/16, de 7 de Outubro, que aprova as Bases do Sistema de Educação e Ensino, alterada e republicada pela Lei n.º 32/20, de 12 de Agosto: Havendo a necessidade de se promover um ambiente de organização, harmonia e estabilidade, definindo os períodos para a realização das actividades mais relevantes, em cada ano, em todas as Instituições de Ensino Superior Públicas, Público-Privadas e Privadas que integram o Subsistema de Ensino Superior: Atendendo ao disposto nos n.os 3, 4 e 6 do artigo 115.º da Lei n.º 17/16, de 7 de Outubro, que aprova as Bases do Sistema de Educação e Ensino, alterada e republicada pela Lei n.º 32/20, de 12 de Agosto:
+
+O Presidente da República decreta, nos termos da alínea l) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
+
+CAPÍTULO I DISPOSIÇÕES GERAIS
