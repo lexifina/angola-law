@@ -1,0 +1,3 @@
+Tendo em conta a importância da auscultação que deve ser realizada junto das entidades empresariais, sindicais e demais organizações sociais, no quadro da análise de matérias situadas no seu domínio de intervenção, que se revestem de significativo impacto para a sociedade, norteada por uma gestão cada vez mais participativa dos cidadãos na consolidação do processo decisório: Considerando a necessidade de aprovação do Regimento do Conselho Nacional de Concertação Social:
+
+O Presidente da República decreta, nos termos da alínea l) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, conjugados com o n.º 3 do artigo 50.º do Decreto Legislativo Presidencial n.º 8/19, de 19 de Junho, o seguinte:
