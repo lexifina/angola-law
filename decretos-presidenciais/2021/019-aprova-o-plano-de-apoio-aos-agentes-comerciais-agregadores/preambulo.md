@@ -1,0 +1,3 @@
+Considerando que o potencial da produção nacional, previstos para os próximos anos agrícolas, exige do Sector da Indústria e Comércio o acompanhamento do seu desenvolvimento, tornando imperioso o envolvimento urgente de uma rede de transporte em todo o território nacional: Havendo a necessidade de se aumentar a capacidade de transporte de mercadorias do campo para as zonas de consumo e permitir o escoamento e a comercialização dos produtos da agro- pecuária e da agro-indústria, com vista à materialização da Medida n.º 4 do Plano de Acção do Programa Integrado de Desenvolvimento do Comércio Rural:
+
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
