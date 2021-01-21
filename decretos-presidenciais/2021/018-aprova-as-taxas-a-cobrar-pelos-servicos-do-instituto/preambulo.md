@@ -1,0 +1,3 @@
+Considerando que no quadro da Lei n.º 12/19, de 14 de Maio, sobre a Liberdade de Religião e de Culto, e do respectivo Regulamento, aprovado pelo Decreto Presidencial n.º 51/20, de 28 de Fevereiro, o Instituto Nacional para os Assuntos Religiosos presta diversos serviços de emissão de documentos a favor de pessoas singulares e colectivas: Havendo a necessidade de se definir as taxas a cobrar como contrapartida pelos referidos serviços, em conformidade com o n.º 1 do artigo 12.º da Lei n.º 7/11, de 16 de Fevereiro, sobre o Regime Geral das Taxas:
+
+O Presidente da República decreta, nos termos da alínea l) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
