@@ -1,0 +1,5 @@
+Havendo a necessidade de adaptar os conteúdos normativos da contratação pública à nova realidade socioeconómica do País, precisar e reajustar normas, suprir lacunas, bem como conferir maior eficácia e eficiência na formação e execução dos contratos públicos; Convindo proporcionar aos operadores públicos e privados uma legislação de aplicação mais fácil, célere, uniforme e coerente, assegurando a promoção dos princípios típicos da gestão dos contratos públicos; Considerando que o cumprimento e a aplicação plena da Lei dos Contratos Públicos ainda se tem deparado com alguns constrangimentos aquando da abertura e condução de procedimentos concursais para a execução de empreitadas de obras públicas, aquisição, concessões e locação de bens móveis e de serviços;
+A Assembleia Nacional aprova, por mandato do povo, nos termos das disposições combinadas da alínea b) do artigo 161.º e do n.º 2 do artigo 165.º, todos da Constituição da República de Angola, a seguinte:
+LEI DOS CONTRATOS PÚBLICOS
+TÍTULO I PRINCÍPIOS GERAIS
+CAPÍTULO I DISPOSIÇÕES GERAIS
