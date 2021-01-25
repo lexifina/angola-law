@@ -1,0 +1,3 @@
+A Constituição da República de Angola dispõe, no n.º 4 do artigo 217.º, a existência de um poder regulamentar próprio das autarquias locais, a ser exercido nos termos da lei. Considerando que é por intermédio do poder regulamentar que os Órgãos das Autarquias Locais exercem as suas competências: Havendo a necessidade de se definir o regime, a forma e a estrutura dos diversos actos dos órgãos autárquicos:
+A Assembleia Nacional aprova, por mandato do povo, nos termos das disposições combinadas da alínea b) do artigo 161.º e da alínea d) do n.º 2 do artigo 166.º, ambos da Constituição da República de Angola, a seguinte:
+LEI SOBRE OS ACTOS E FORMULÁRIOS DOS ÓRGÃOS DAS AUTARQUIAS LOCAIS CAPÍTULO I DISPOSIÇÕES GERAIS
