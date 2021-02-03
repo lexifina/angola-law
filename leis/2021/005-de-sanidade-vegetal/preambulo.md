@@ -1,0 +1,4 @@
+Considerando que ao Estado impende o dever de efectivar as normas e adopção de medidas necessárias à protecção do território nacional contra a introdução, estabelecimento e disseminação de pragas e outros inimigos dos vegetais, partes dos vegetais e objectos regulamentados, de modo a garantir a produção de alimentos saudáveis, o aumento da produção, produtividade e a segurança alimentar; Havendo a necessidade de actualização de normas que visam garantir a protecção fitossanitária da produção agrícola e florestal, bem como o trânsito, comércio, importação e exportação de plantas, partes de plantas e objectos regulamentados destinados ao consumo e à exploração agrícola e florestal;
+A Assembleia Nacional aprova, por mandato do povo, nos termos das disposições combinadas da alínea b) do artigo 161.º e da alínea d) do n.º 2 do artigo 166.º, todos da Constituição da República de Angola, a seguinte:
+LEI DE SANIDADE VEGETAL
+CAPÍTULO I DISPOSIÇÕES GERAIS
