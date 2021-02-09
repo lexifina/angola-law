@@ -1,0 +1,4 @@
+O contexto político, económico, social e cultural da Angola independente e soberana e os desafios da globalização no domínio criminal tornam imperiosa a substituição do Código Penal Português de 1886 por um Código Penal Angolano que tutele os bens jurídicos essenciais à salvaguarda do Estado e dos cidadãos, bem como do desenvolvimento das instituições;
+- Impondo-se que se adopte um Código Penal adequado aos princípios e valores fundamentais em que assenta a República de Angola, consagrados na Constituição, aos progressos da ciência do direito penal e às fundamentais linhas orientadoras da política criminal moderna;
+- A Assembleia Nacional aprova, por mandato do povo, ao abrigo das disposições conjugadas das alíneas b), c) e e) do artigo 164.º da Constituição da República de Angola, a seguinte:
+LEI QUE APROVA O CÓDIGO PENAL ANGOLANO
