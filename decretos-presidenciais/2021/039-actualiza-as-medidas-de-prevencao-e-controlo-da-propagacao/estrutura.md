@@ -1,0 +1,3 @@
+- CAPÍTULO II MEDIDAS (antes do art-014)
+- CAPÍTULO III INFRACÇÕES (antes do art-032)
+- CAPÍTULO IV DISPOSIÇÕES FINAIS E TRANSITÓRIAS (antes do art-037)
