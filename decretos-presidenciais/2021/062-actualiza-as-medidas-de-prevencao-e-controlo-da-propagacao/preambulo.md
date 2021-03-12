@@ -1,0 +1,5 @@
+Considerando terem sido detectados, em território nacional, casos das novas variantes do Vírus SARS-CoV-2 cujo potencial de propagação obriga o reforço da vigilância das medidas de controlo e combate da sua propagação: Havendo a necessidade de se proceder à actualização das medidas decretadas ao abrigo do Decreto Presidencial n.º 39/21, de 9 de Fevereiro, que actualiza as medidas de prevenção e controlo da propagação do Vírus SARS-CoV-2 e da COVID-19, assim como as regras de funcionamento dos serviços públicos e privados e dos equipamentos sociais, durante a vigência da Situação de Calamidade Pública:
+
+O Presidente da República decreta, nos termos da alínea l) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, conjugados com os artigos 5.º e 19.º da Lei n.º 5/87, de 23 de Fevereiro, a alínea c) do n.º 2 do artigo 11.º da Lei n.º 28/03, de 7 de Novembro, com as alterações introduzidas pela Lei n.º 14/20, de 22 de Maio, o seguinte:
+
+MEDIDAS EXCEPCIONAIS E TEMPORÁRIAS A VIGORAR DURANTE A SITUAÇÃO DE CALAMIDADE PÚBLICA DECLARADA POR FORÇA DA COVID-19 CAPÍTULO I DISPOSIÇÕES GERAIS
