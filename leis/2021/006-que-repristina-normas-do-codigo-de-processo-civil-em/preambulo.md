@@ -1,0 +1,5 @@
+A Constituição da República de Angola determinou alterações à Lei do Sistema Unificado de Justiça e ao quadro legislativo vigente em matéria de organização e funcionamento dos Tribunais de Jurisdição Comum, estabelecendo directrizes para um novo modelo de organização da justiça, onde se evidencia a criação dos Tribunais da Relação. Considerando que com a implementação e entrada em funcionamento dos Tribunais da Relação torna-se necessário adequar o quadro normativo imprescindível à aplicação da Lei Processual em Matéria de Recurso, mediante repristinação de normas que estão previstas no Código de Processo Civil vigente, mas revogadas pela Lei n.º 20/88, de 31 de Dezembro - Do Ajustamento das Leis Processuais Penal e Civil:
+
+A Assembleia Nacional aprova, por mandato do povo, nos termos das disposições combinadas do n.º 2 do artigo 165.º e da alínea d) do n.º 2 do artigo 166.º, ambos da Constituição da República de Angola, a seguinte:
+
+LEI QUE REPRISTINA NORMAS DO CÓDIGO DE PROCESSO CIVIL EM MATÉRIA DE RECURSO
