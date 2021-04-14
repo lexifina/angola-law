@@ -1,0 +1,5 @@
+No quadro da criação de condições de melhoria do ambiente de negócios, da competitividade e da afirmação internacional da economia angolana, o Executivo pretende dinamizar a Rede Nacional de Plataformas Logísticas, garantindo a integração das várias plataformas logísticas e deste modo, melhorar a oferta de um serviço público que viabilize a articulação mais eficiente e eficaz entre o mercado de produção e o mercado de consumo. Havendo a necessidade de se proceder à revisão do Decreto Legislativo Presidencial n.º 3/15, de 16 de Setembro, sobre o Regime Jurídico da Rede Nacional de Plataformas Logísticas, que havia sido aprovado por via da Autorização Legislativa conferida ao Presidente da República, enquanto Titular do Poder Executivo, pela Lei n.º 21/15, de 24 de Agosto:
+
+A Assembleia Nacional aprova por mandato do povo, nos termos da alínea c) do artigo 161.º, do n.º 2 do artigo 165.º, da alínea e) do n.º 2 do artigo 166.º e do artigo 170.º, todos da Constituição da República de Angola, a seguinte:
+
+LEI DE AUTORIZAÇÃO LEGISLATIVA SOBRE O REGIME JURÍDICO DA REDE NACIONAL DE PLATAFORMAS LOGÍSTICAS
