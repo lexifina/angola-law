@@ -1,0 +1,8 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-004)
+- CAPÍTULO II CLASSIFICAÇÃO, CERTIFICAÇÃO E CONSTITUIÇÃO (antes do anexo/art-003)
+- SECÇÃO I CLASSIFICAÇÃO (antes do anexo/art-003)
+- SECÇÃO II CONSTITUIÇÃO E CERTIFICAÇÃO (antes do anexo/art-005)
+- CAPÍTULO III REGIME DE PRESTAÇÃO DE CONTAS (antes do anexo/art-009)
+- CAPÍTULO IV MECANISMOS DE APOIO INSTITUCIONAL (antes do anexo/art-011)
+- SECÇÃO I BENEFÍCIOS FISCAIS (antes do anexo/art-011)
+- SECÇÃO II INCENTIVOS NÃO FINANCEIROS (antes do anexo/art-012)
