@@ -1,0 +1,7 @@
+Considerando que o artigo 4.º da Lei n.º 42/20, de 31 de Dezembro, que aprova o Orçamento Geral do Estado para o Exercício Económico de 2021, autoriza o Presidente da República, enquanto Titular do Poder Executivo, a contrair empréstimos e a realizar operações de crédito no mercado interno e externo, para fazer face às necessidades de financiamento decorrentes dos investimentos públicos:
+
+Considerando que compete ao Titular do Poder Executivo definir as condições complementares, a que obedecem a negociação, contratação e emissão de Obrigações do Tesouro, em conformidade com o estabelecido nos artigos 6.º e 11.º da Lei n.º 1/14, de 6 de Fevereiro - do Regime Jurídico de Emissão e Gestão da Dívida Pública Directa e Indirecta:
+
+Havendo a necessidade de liquidar a prestação do Estado Angolano no Acordo REPO III, no montante inicial de USD 500 000 000,00 (quinhentos milhões de dólares dos Estados Unidos da América), contraídos pelo Banco Nacional de Angola e repassados ao Ministério das Finanças, nos termos do Acordo de Repasse firmado entre as duas instituições em 31 de Dezembro de 2017:
+
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, conjugados com o n.º 1 do artigo 6.º da Lei n.º 1/14, de 6 de Fevereiro - do Regime Jurídico de Emissão e Gestão da Dívida Pública Directa e Indirecta, o seguinte:
