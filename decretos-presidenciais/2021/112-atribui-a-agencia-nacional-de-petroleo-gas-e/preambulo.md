@@ -1,0 +1,5 @@
+A Constituição da República de Angola e a Lei n.º 10/04, de 12 de Novembro, das Actividades Petrolíferas determinam que todos os jazigos de hidrocarbonetos líquidos e gasosos existentes nas áreas disponíveis da superfície e submersas do território nacional nas águas interiores, no mar territorial, na zona económica exclusiva e na plataforma continental fazem parte do domínio público do Estado:
+
+A referida lei determina também que, os direitos mineiros para a prospecção, pesquisa, desenvolvimento e produção de hidrocarbonetos líquidos e gasosos são concedidos à Concessionária Nacional: Considerando que a Agência Nacional de Petróleo, Gás e Biocombustíveis - ANPG, pretende associar-se a um Grupo Empreiteiro seleccionado no âmbito do concurso público para desenvolver operações petrolíferas através de um Contrato de Partilha de Produção do Bloco 28: Atendendo ao disposto no n.º 2 do artigo 44.º da Lei n.º 10/04, de 12 de Novembro, das Actividades Petrolíferas:
+
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º, do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
