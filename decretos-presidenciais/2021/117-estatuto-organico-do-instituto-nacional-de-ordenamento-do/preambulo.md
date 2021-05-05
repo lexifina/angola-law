@@ -1,0 +1,3 @@
+Tendo sido aprovado o Decreto Legislativo Presidencial n.º 2/20, de 19 de Fevereiro, que estabelece as regras de criação, organização, funcionamento, avaliação e extinção dos institutos públicos: Havendo necessidade de se adequar o Estatuto Orgânico do Instituto Nacional de Ordenamento do Território e Desenvolvimento Urbano - INOTU, ao novo Regime Jurídico sobre os Institutos Públicos, nos termos do n.º 1 do artigo 53.º do referido Diploma:
+
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
