@@ -1,0 +1,7 @@
+- SECÇÃO II PRINCÍPIOS (antes do art-003)
+- CAPÍTULO II IMPORTAÇÃO DE MERCADORIA (antes do art-007)
+- SECÇÃO I MODALIDADES DE PAGAMENTO E LIQUIDAÇÃO (antes do art-007)
+- SECÇÃO II REQUISITOS DOCUMENTAIS Artigo 10.º (Documentos Obrigatórios para a Contratação e Liquidação de Importações) (antes do art-009)
+- SECÇÃO III MODALIDADES ESPECIAIS DE IMPORTAÇÃO (antes do art-011)
+- CAPÍTULO III EXPORTAÇÃO DE MERCADORIA (antes do art-013)
+- CAPÍTULO IV DISPOSIÇÕES FINAIS (antes do art-016)
