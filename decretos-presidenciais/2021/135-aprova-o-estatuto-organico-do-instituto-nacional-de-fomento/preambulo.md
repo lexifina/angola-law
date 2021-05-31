@@ -1,0 +1,3 @@
+Considerando a necessidade de se racionalizar os recursos humanos e materiais adstritos ao Instituto Nacional de Fomento da Sociedade da Informação - INFOSI, no âmbito das respectivas atribuições: Tendo em conta a garantia da rentabilização das estruturas públicas ligadas à coordenação, gestão e desenvolvimento de iniciativas relacionadas com a sociedade de informação, modernização tecnológica, visando a promoção da inclusão digital, com a integração de novos serviços dos Sistemas de Informação:
+
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
