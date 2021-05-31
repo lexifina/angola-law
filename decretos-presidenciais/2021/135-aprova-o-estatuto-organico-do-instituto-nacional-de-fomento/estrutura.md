@@ -1,0 +1,5 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-005)
+- SECÇÃO I ÓRGÃOS DE GESTÃO (antes do anexo/art-007)
+- SECÇÃO II SERVIÇOS EXECUTIVOS (antes do anexo/art-012)
+- SECÇÃO III SERVIÇOS DE APOIO AGRUPADOS (antes do anexo/art-016)
+- SECÇÃO IV SERVIÇOS LOCAIS (antes do anexo/art-019)
