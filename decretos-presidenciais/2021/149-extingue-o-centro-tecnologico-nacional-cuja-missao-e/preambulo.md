@@ -1,0 +1,3 @@
+Tendo em conta que o processo de reforma administrativa em curso obriga que sejam redefinidos os objectivos do Centro Nacional de Investigação Científica e do Centro Tecnológico Nacional em função da sua relação de complementaridade: Considerando a necessidade de racionalização dos recursos e consequentemente a integração das suas atribuições no Centro Nacional de Investigação Científica, nos termos do disposto nos n.os 2 e 3 do artigo 22.º do Decreto Legislativo Presidencial n.º 2/20, de 19 de Fevereiro:
+
+O Presidente da República decreta, nos termos das disposições combinadas da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
