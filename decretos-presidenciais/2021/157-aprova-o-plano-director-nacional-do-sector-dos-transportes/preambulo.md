@@ -1,0 +1,2 @@
+- O ordenamento do território e desenvolvimento urbano, pelas implicações que tem em todos os aspectos do desenvolvimento do território nacional, ocupa um lugar de primordial importância no contexto sócio-económico e político do País. Havendo necessidade de se aprovar o Plano Nacional do Sector dos Transportes e Infra- Estruturas Rodoviárias, ao abrigo do disposto no artigo 45.º do Decreto n.º 2/06, de 23 de Janeiro:
+O Presidente da República decreta, nos termos da alínea l) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
