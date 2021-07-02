@@ -1,0 +1,3 @@
+Considerando que a actividade dos Escritórios de Representação compreende fundamentalmente o acompanhamento das transacções comerciais entre a empresa estrangeira, casa-mãe do Escritório de Representação em território nacional e as entidades residentes no país de representação que adquiram bens ou serviços da referida empresa: Tendo em conta que o estabelecimento dos Escritórios de Representação contribui para o fomento do investimento estrangeiro no País: Havendo a necessidade de proporcionar um quadro legal adequado ao actual contexto:
+
+O Presidente da República decreta, nos termos da alínea 1) do artigo 120.º e do n.º 3 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
