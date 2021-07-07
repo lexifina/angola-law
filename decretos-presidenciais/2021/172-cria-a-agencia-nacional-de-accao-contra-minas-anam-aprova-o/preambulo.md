@@ -1,0 +1,3 @@
+Havendo a necessidade de se transformar a Comissão Nacional Inter-Sectorial de Desminagem e Assistência Humanitária em Agência Nacional de Acção Contra Minas, assegurando assim a existência de uma Entidade Reguladora do Sector da Desminagem em Angola: Atendendo a necessidade de se definir o quadro jurídico-legal da Entidade Reguladora do Sector de Desminagem, bem como de melhorar a articulação entre os órgãos que intervêm nas acções contra minas:
+
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
