@@ -1,0 +1,3 @@
+- CAPÍTULO II MEDIDAS (antes do art-016)
+- CAPÍTULO III INFRACÇÕES (antes do art-034)
+- CAPÍTULO IV DISPOSIÇÕES FINAIS E TRANSITÓRIAS (antes do art-039)
