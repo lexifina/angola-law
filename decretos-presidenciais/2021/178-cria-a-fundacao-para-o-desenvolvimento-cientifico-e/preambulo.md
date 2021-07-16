@@ -1,0 +1,2 @@
+Havendo a necessidade de se criar uma instituição pública encarregue de implementar as políticas de ciência, tecnologia e inovação e proceder à avaliação e acreditação das instituições que se dedicam à investigação científica e desenvolvimento tecnológico no País, integradas no Sistema Nacional de Ciência, Tecnologia e Inovação:
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
