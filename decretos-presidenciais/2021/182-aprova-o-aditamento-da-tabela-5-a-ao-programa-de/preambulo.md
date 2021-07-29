@@ -1,0 +1,3 @@
+Considerando que o Programa de Privatizações é o instrumento vinculativo onde constam a indicação das empresas e/ou activos a privatizar, bem como a definição das modalidades e procedimentos de privatização: Havendo a necessidade de se proceder à actualização do Programa de Privatizações aprovado pelo Decreto Presidencial n.º 250/19, de 5 de Agosto, mediante o aditamento de novos activos:
+
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, conjugados com o n.º 1 do artigo 6.º da Lei n.º 10/19, de 14 de Maio - Lei de Bases das Privatizações, o seguinte:
