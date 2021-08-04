@@ -1,0 +1,2 @@
+Considerando que o Projecto de Simplificação de Procedimentos na Administração Pública - SIMPLIFICA 1.0 aprovado no âmbito da Reforma do Estado, através do Decreto Presidencial n.º 161/21, de 21 de Junho, prevê várias medidas que obedecem à uma dinâmica de implementação gradual: Havendo a necessidade de se impulsionar a execução das medidas constantes do referido Projecto:
+- O Presidente da República decreta, nos termos das disposições combinadas das alíneas b) e d) do artigo 120.º e do n.º 3 do artigo 125.º, todos da Constituição da República de Angola, o seguinte:
