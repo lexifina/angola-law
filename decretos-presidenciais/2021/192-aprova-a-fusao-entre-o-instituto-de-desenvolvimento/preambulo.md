@@ -1,0 +1,3 @@
+O processo de Reforma do Estado que vem sendo implementado pelo Executivo Angolano definiu como um dos seus eixos estratégicos o redimensionamento do Sector Público Administrativo Institucional, visando à redução e não duplicação das estruturas administrativas, o que implica a extinção ou fusão de Institutos Públicos existentes com atribuições semelhantes ou sobrepostas. Tornando-se necessário fundir o Instituto de Desenvolvimento Industrial de Angola e o Instituto Nacional de Inovação e Tecnologias Industriais e adequar a estrutura orgânica e funcional do novo Instituto resultante da fusão:
+
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
