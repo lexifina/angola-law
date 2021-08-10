@@ -1,0 +1,5 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-004)
+- CAPÍTULO II ORGANIZAÇÃO EM GERAL (antes do anexo/art-004)
+- CAPÍTULO III ORGANIZAÇÃO EM ESPECIAL (antes do anexo/art-008)
+- CAPÍTULO IV GESTÃO FINANCEIRA DO COMITÉ NACIONAL (antes do anexo/art-018)
+- CAPÍTULO V DISPOSIÇÕES FINAIS (antes do anexo/art-019)
