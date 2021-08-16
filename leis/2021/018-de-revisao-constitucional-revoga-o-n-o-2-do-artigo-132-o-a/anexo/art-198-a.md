@@ -1,0 +1,2 @@
+# Artigo 198.º-A (Âmbito)(32)
+A Administração Pública integra a Administração Directa e Indirecta do Estado, a Administração autónoma e a Administração Independente. 31 Alterado pelo artigo 1.º da Lei n.º 18/21 - Lei de Revisão Constitucional, publicada no Diário da República n.º 154, de 16 de Agosto, I Série. 32 Aditado pelo artigo 2.º da Lei n.º 18/21 - Lei de Revisão Constitucional, publicada no Diário da República n.º 154, de 16 de Agosto, I Série.
