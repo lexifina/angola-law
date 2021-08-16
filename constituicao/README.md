@@ -261,3 +261,5 @@ CRA · 1 versions, from 2021-08-16 (latest in force: 2021-08-16) · <https://gov
 | Estrutura (títulos, capítulos e secções) | [estrutura.md](estrutura.md) | 0 |  |
 | Fórmula de aprovação | [formula-final.md](formula-final.md) | 0 |  |
 | Preâmbulo | [preambulo.md](preambulo.md) | 0 |  |
+
+Amendment notes (the Diário da República's footnotes "Alterado / Aditado / Revogado pelo artigo … da Lei n.º 18/21", one per provision) and the provisions repealed: [notes.json](notes.json). Source PDF sha256 8911c2d518f0814abeab7262d168f3b53ba6f80343095bfe9fd287ea81d6c3a0.
