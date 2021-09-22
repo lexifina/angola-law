@@ -1,0 +1,3 @@
+Considerando que o Decreto Legislativo Presidencial n.º 2/20, de 19 de Fevereiro, que aprova Regras de Criação, Organização, Funcionamento, Avaliação e Extinção dos Institutos Públicos, estabelece uma nova estruturação para os Institutos Públicos, no âmbito do Programa de Reforma Administrativa: Havendo a necessidade de se proceder à adequação do Estatuto Orgânico do Serviço Integrado de Atendimento ao Cidadão, ao novo paradigma de organização e funcionamento dos Institutos Públicos, previsto no Decreto Legislativo Presidencial n.º 2/20, de 19 de Fevereiro:
+
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
