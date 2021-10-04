@@ -1,0 +1,2 @@
+Havendo a necessidade de aprovar novas taxas de direitos aduaneiros na exportação de alguns produtos derivados do petróleo, como alternativa à mitigação da exportação ilegal destes produtos, enquanto produtos subvencionados:
+O Presidente da República decreta, no uso da autorização legislativa concedida pela Assembleia Nacional, ao abrigo do artigo 1.º da Lei n.º 20/21, de 2 de Setembro e nos termos do n.º 1 do artigo 102.º, do n.º 1 do artigo 125.º e da alínea o) do n.º 1 do artigo 165.º, todos da Constituição da República de Angola, o seguinte:
