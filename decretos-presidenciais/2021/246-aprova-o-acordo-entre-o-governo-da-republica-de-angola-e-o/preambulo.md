@@ -1,0 +1,3 @@
+Considerando a vontade dos Governos da República de Angola e da República de Cuba em continuar a desenvolver e a fortalecer a cooperação bilateral no domínio da isenção recíproca de pagamento de renda dos imóveis entregues às respectivas Missões Diplomáticas com base no princípio da reciprocidade: Tendo em conta a vontade de fortalecer as relações de amizade, no intuito de garantir as condições favoráveis para a estadia e o desempenho das suas respectivas funções diplomáticas: Atendendo o disposto na Lei n.º 4/11, de 14 de Janeiro, sobre os Tratados Internacionais:
+
+O Presidente da República decreta, nos termos da alínea c) do artigo 121.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
