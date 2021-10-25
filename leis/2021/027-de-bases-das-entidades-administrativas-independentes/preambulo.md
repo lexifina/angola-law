@@ -1,0 +1,4 @@
+A Constituição da República de Angola legítima, no n.º 4 do artigo 199.º, a criação de Entidades Administrativas Independentes, enquanto instituições não sujeitas aos poderes de direcção, orientação e controlo do Executivo. Havendo a necessidade de se estabelecer, no âmbito da Reforma do Estado, um regime ou quadro de referência da administração independente, visando assegurar o rigor técnico e profissional, a neutralidade, a objectividade e a isenção da actividade administrativa;
+A Assembleia Nacional aprova, por mandato do povo, nos termos das disposições conjugadas da alínea b) do artigo 161.º, da alínea b) do artigo 165.º, da alínea c) do artigo 166.º e do n.º 4 do artigo 199.º, todos da Constituição da República de Angola, a seguinte:
+LEI DE BASES DAS ENTIDADES ADMINISTRATIVAS INDEPENDENTES
+TÍTULO I DISPOSIÇÕES GERAIS
