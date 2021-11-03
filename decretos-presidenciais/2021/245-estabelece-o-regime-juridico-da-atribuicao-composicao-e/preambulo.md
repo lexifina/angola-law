@@ -1,0 +1,8 @@
+Considerando que o actual sistema de cadastro de contribuintes, bem como o regime jurídico do Número de Identificação Fiscal são elementos relevantes que visam garantir o alargamento da base de contribuintes, e devem estar adequados às necessidades de modernização do cadastro e do tratamento da informação fiscal, conforme recomendam as Linhas Gerais do Executivo para a Reforma Tributária; Tendo em conta os princípios da praticabilidade e do gradualismo de implementação subjacentes ao processo de Reforma Tributária, revela-se importante a introdução de alterações no plano legislativo e que deverão ser complementadas com outras de carácter administrativo, com vista a vencer o desfasamento ainda patente do quadro jurídico vigente sobre o sistema de cadastro de contribuintes, bem como as regras de composição, atribuição e utilização do NIF;
+O regime jurídico do Número de Identificação Fiscal compreende os vários aspectos relativos ao procedimento para a sua atribuição, a sua composição, menção obrigatória nos procedimentos e actos administrativos, e nas transacções comerciais, com vista a adequar o sistema de cadastro de contribuintes ao nível das exigências de modernização do sistema tributário e assegurar a correcta aplicação da legislação tributária e o respeito pelos direitos e garantias dos contribuintes; Havendo a necessidade de se adequar o Número de Identificação Fiscal, bem como aprovar o regime jurídico da sua composição, utilização, actualização, fiscalização e gestão.
+O Presidente da República decreta, nos termos da alínea m) do artigo 120.º e do n.º 4 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
+
+REGIME JURÍDICO DO NÚMERO DE IDENTIFICAÇÃO FISCAL
+
+CAPÍTULO I
+DISPOSIÇÕES GERAIS
