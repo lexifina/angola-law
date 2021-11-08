@@ -1,0 +1,3 @@
+Tendo em conta que um dos principais objectivos da Reforma do Estado é a racionalização de estruturas a nível das instituições públicas: Havendo a necessidade de se proceder à redefinição da estrutura orgânica e da alteração da nomenclatura da Casa de Segurança do Presidente da República para Casa Militar do Presidente da República:
+
+O Presidente da República decreta, nos termos das disposições combinadas da alínea e) do artigo 120.º e do n.º 2 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte: PRIMEIRA ALTERAÇÃO AO DECRETO LEGISLATIVO PRESIDENCIAL N.º 1/21, DE 24 DE FEVEREIRO
