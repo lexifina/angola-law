@@ -1,0 +1,3 @@
+Tendo em conta a necessidade de garantir e dar seguimento, sem interrupções, ao financiamento dos programas de interesse nacional, enquadrados no Plano Nacional de Desenvolvimento de Angola: Considerando que a Lei n.º 1/14, de 6 de Fevereiro, que aprova o Regime Jurídico de Emissão e Gestão da Dívida Pública Directa e Indirecta, estabelece no seu artigo 6.º que o Titular do Poder Executivo pode delegar ou estabelecer, a qualquer momento, orientações específicas a observar pela Ministra das Finanças na gestão da dívida pública directa, visando o adequado financiamento do Estado:
+
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
