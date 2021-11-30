@@ -1,0 +1,5 @@
+Vista e aprovada pela Assembleia Nacional, em Luanda, aos 9 de Dezembro de 2011. Gerais, publicada no Diário da República n.º 224, de 30 de Novembro I Série. 94 Alterado pelo artigo 1.º da Lei n.º 30/21 Lei que Altera a Lei n.º 36/11, de 21 de Dezembro - Lei Orgânica sobre as Eleições Gerais, publicada no Diário da República n.º 224, de 30 de Novembro I Série. 95 Aditado pelo artigo 2.º da Lei n.º 30/21 Lei que Altera a Lei n.º 36/11, de 21 de Dezembro - Lei Orgânica sobre as Eleições Gerais, publicada no Diário da República n.º 224, de 30 de Novembro I Série. 96 Revogado pelo artigo 5.º da Lei n.º 9/14, de 30 de Julho - Lei de Alteração à Lei n.º 36/11, de 21 de Dezembro - Lei Orgânica sobre as Eleições Gerais, publicada no Diário da República n.º 140, I Série. 97 Revogado pelo artigo 5.º da Lei n.º 9/14, de 30 de Julho - Lei de Alteração à Lei n.º 36/11, de 21 de Dezembro - Lei Orgânica sobre as Eleições Gerais, publicada no Diário da República n.º 140, I Série.
+O Presidente da Assembleia Nacional, António Paulo Kassoma.
+Promulgada aos 19 de Dezembro de 2011.
+- Publique-se.
+O Presidente da República, JOSÉ EDUARDO DOS SANTOS.
