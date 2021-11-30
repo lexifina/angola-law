@@ -1,0 +1,3 @@
+Considerando que a Revisão Constitucional, aprovada pela Lei n.º 18/21, de 16 de Agosto, introduziu alterações substanciais à Constituição da República de Angola, alargando o âmbito das eleições gerais para o voto de cidadãos angolanos no exterior:
+- Tornando-se imprescindível a actualização e adequação da legislação sobre o processo eleitoral ao espírito e à letra da Constituição da República de Angola:
+A Assembleia Nacional aprova, por mandato do povo, nos termos das disposições conjugadas da alínea d) do artigo 164.º, da alínea b) do n.º 2 do artigo 166.º, ambos da Constituição da República de Angola, a seguinte: LEI QUE ALTERA A LEI N.º 36/11, DE 21 DE DEZEMBRO - LEI ORGÂNICA SOBRE AS ELEIÇÕES GERAIS 2.ª REVISÃO/2021
