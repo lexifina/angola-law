@@ -1,0 +1,3 @@
+Atendendo à necessidade de se criar uma Instituição especializada na divulgação ou popularização do conhecimento científico e tecnológico no seio da nossa sociedade, com o intuito de estimular e cultivar o interesse de todos pela ciência e tecnologia: Convindo criar um Centro de Ciência na Província de Luanda e aprovar o respectivo Estatuto Orgânico, instrumento fundamental para a sua organização e funcionamento no plano administrativo, financeiro e patrimonial, com vista ao cumprimento da sua missão e atribuições:
+
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
