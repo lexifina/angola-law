@@ -1,0 +1,5 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-003)
+- CAPÍTULO II REVISÃO DE PREÇOS (antes do anexo/art-006)
+- CAPÍTULO III ÍNDICES DAS FÓRMULAS-TIPO (antes do anexo/art-012)
+- CAPÍTULO IV INDICADORES ECONÓMICOS (antes do anexo/art-016)
+- CAPÍTULO V DISPOSIÇÕES FINAIS E TRANSITÓRIAS (antes do anexo/art-019)
