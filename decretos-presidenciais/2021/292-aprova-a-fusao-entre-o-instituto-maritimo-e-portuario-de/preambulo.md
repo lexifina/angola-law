@@ -1,0 +1,5 @@
+Considerando que o estágio actual da Administração Indirecta do Estado é caracterizado pela existência de várias estruturas reguladoras que actuam, de forma sobreposta, sobre as actividades económicas, técnico-científicas, recreativas, de lazer, de gestão e ordenamento do território: Tendo em conta a necessidade de instituir, no quadro das medidas decorrentes da reforma do Estado, uma entidade única para o exercício de regulação marítima portuária, hidrográfica, de segurança marítima e de ajuda à navegação, no âmbito da melhoria do ambiente de negócios e do fomento económico, evitando-se assim os constrangimentos e os embaraços administrativos sobre os agentes económicos e em estreito cumprimento das medidas estabelecidas pela lei e pelas organizações internacionais:
+
+- Tornando-se necessário fundir o Instituto Marítimo e Portuário de Angola (IMPA) e o Instituto Hidrográfico e de Sinalização Marítima de Angola (IHSMA), e adequar a estrutura orgânica e funcional do novo ente resultante da fusão:
+
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
