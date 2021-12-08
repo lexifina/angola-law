@@ -1,0 +1,3 @@
+Tendo em conta que o processo de revisão pontual da Constituição da República consagrou uma nova orgânica do Conselho da República, aprovada pela Lei n.º 18/21, de 16 de Agosto, e por força desta alteração o Decreto Presidencial n.º 1/19, de 7 de Janeiro, que aprova o Regimento do Conselho da República carece de uma actualização: Havendo a necessidade de se ajustar o Regimento do Conselho da República ao normativo constitucional ora aprovado:
+
+O Presidente da República decreta, nos termos da alínea m) do artigo 120.º e do n.º 4 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte: SEGUNDA ALTERAÇÃO AO DECRETO PRESIDENCIAL N.º 1/19, DE 7 DE JANEIRO
