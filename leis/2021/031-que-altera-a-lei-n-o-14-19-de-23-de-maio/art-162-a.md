@@ -1,0 +1,3 @@
+# Artigo 162.º-A (Tarifas) 1. A fixação de preços pela prestação de serviços aéreos públicos é livre, devendo, contudo, os respectivos provedores notificar a Autoridade Aeronáutica sobre os mesmos e promover a sua publicação.
+2. Sempre que houver indícios fundados de que a aplicação de uma tarifa constitui uma prática proibida ou persegue fins predatórios, monopolísticos ou busque vantagens comerciais indevidas, as autoridades competentes do Estado devem intervir para restringir a aplicação de tal tarifa.
+3. As restrições a que se refere o número anterior são definidas pela ANAC em coordenação com a autoridade competente no domínio da concorrência.»
