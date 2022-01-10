@@ -1,0 +1,2 @@
+- SECÇÃO I QUADRO DE ROTAS (antes do anexo/art-022)
+- SECÇÃO II CLÁUSULA DA PARTILHA DE CÓDIGO (antes do anexo/art-022)
