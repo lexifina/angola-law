@@ -1,0 +1,3 @@
+Considerando que a Caixa de Segurança Social das Forças Armadas foi criada através do Decreto n.º 38/96, de 29 de Novembro, como instituição responsável pela gestão do Sistema de Segurança Social das Forças Armadas Angolanas: Havendo a necessidade de se redimensionar a Caixa de Segurança Social das Forças Armadas e definir uma nova forma de organização e funcionamento, em harmonia com o disposto no Decreto Legislativo Presidencial n.º 2/20, de 19 de Fevereiro, que estabelece as regras de criação, organização, funcionamento, avaliação e extinção dos Institutos Públicos:
+
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
