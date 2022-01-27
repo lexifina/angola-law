@@ -1,0 +1,7 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-004)
+- CAPÍTULO II PRINCÍPIOS DA AVALIAÇÃO DE DESEMPENHO (antes do anexo/art-004)
+- CAPÍTULO III AVALIAÇÃO DE DESEMPENHO (antes do anexo/art-012)
+- SECÇÃO I PRESSUPOSTOS DA AVALIAÇÃO (antes do anexo/art-012)
+- SECÇÃO II COMPETÊNCIA DO ÓRGÃO PARA AVALIAR (antes do anexo/art-023)
+- CAPÍTULO IV IMPUGNAÇÃO DA CLASSIFICAÇÃO DA AVALIAÇÃO (antes do anexo/art-027)
+- CAPÍTULO V DISPOSIÇÕES FINAIS (antes do anexo/art-031)
