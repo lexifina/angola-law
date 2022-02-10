@@ -1,0 +1,2 @@
+Havendo a necessidade de se adequar o quadro jurídico-legal de suporte à partilha de infra- estruturas de telecomunicações electrónicas, nos termos previstos no Livro Branco das Tecnologias de Informação e Comunicação, aprovado pelo Despacho Presidencial n.º 129/19, de 22 de Julho, e no Decreto Presidencial n.º 108/16, de 25 de Maio, que aprova o Regulamento Geral das Comunicações Electrónicas:
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 4 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
