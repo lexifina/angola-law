@@ -1,0 +1,5 @@
+Considerando que os direitos da criança e do adolescente constituem direitos fundamentais e prioridade absoluta do Estado, da família e da sociedade, que estão estes constitucionalmente obrigados a criar condições para garantir a protecção dos seus direitos, o seu desenvolvimento integral e harmonioso, a protecção da sua saúde, condições de vida, educação e ensino; Havendo a necessidade de reforçar os mecanismos de implementação da Lei n.º 9/96, de 19 de Abril, sobre o Julgado de Menores, iniciados com aprovação da Lei n.º 25/12, de 22 de Agosto, sobre a Protecção e Desenvolvimento Integral da Criança, garantindo a criação de condições infra-estruturais e orgânicas com carácter especializado, capazes de atender, de forma integrada e harmoniosa, as necessidades da criança em contacto com o Sistema de Justiça e em conflito com a lei;
+
+O Presidente da República Decreta, nos termos da alínea m) do artigo 120.º e do n.º 4 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
+
+CAPÍTULO I DISPOSIÇÕES GERAIS
