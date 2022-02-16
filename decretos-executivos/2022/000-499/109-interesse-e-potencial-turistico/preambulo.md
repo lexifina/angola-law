@@ -1,0 +1,3 @@
+Havendo a necessidade de regular a organização e funcionamento da Comissão de Avaliação das Propostas das Áreas de Interesse e Potencial Turístico, a que se refere o n.º 3 do artigo 13.º do Decreto Presidencial n.º 92/21, de 16 de Abril, que aprova o Regime Jurídico das Áreas de Interesse e Potencial Turístico;
+
+Em conformidade com os poderes delegados pelo Presidente da República, nos termos do artigo 137.º da Constituição da República de Angola, e de acordo com o n.º 1 do Despacho Presidencial n.º 289/17, de 13 de Outubro, e alínea b) do n.º 1 e n.º 2 do artigo 5.º do Decreto Presidencial n.º 162/20, de 8 de Junho, que aprova o Estatuto Orgânico do Ministério da Cultura, Turismo e Ambiente, determino:
