@@ -1,0 +1,3 @@
+Havendo a necessidade de ajustar a estrutura, a organização e o funcionamento da Direcção Nacional do Orçamento do Estado ao estabelecido no artigo 17.º do Estatuto Orgânico do Ministério das Finanças, aprovado pelo Decreto Presidencial n.º 264/20, de 14 de Outubro;
+
+Em conformidade com os poderes delegados pelo Presidente da República, nos termos do artigo 137.º da Constituição da República de Angola, conjugado com as disposições combinadas dos n.os 1, 2, 3 e a alínea a) do n.º 4 do Despacho Presidencial n.º 289/17, de 13 de Outubro, bem como o artigo 5.º do Estatuto Orgânico do Ministério das Finanças, aprovado pelo Decreto Presidencial n.º 264/20, de 14 de Outubro, determino:
