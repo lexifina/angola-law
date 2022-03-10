@@ -1,0 +1,5 @@
+e as normas de organização e funcionamento dos órgãos da Administração Local do Estado, fixando as respectivas estruturas organizacionais, bem como os mecanismos de operacionalização dos entes Administrativos Comunais, de modo a permitir uma maior participação das pessoas residentes nestas circunscrições administrativas, na gestão da coisa pública, maior racionalidade orgânico-funcional e de recursos humanos neles integrados;
+Havendo necessidade de se adequar o regime de organização e de funcionamento dos órgãos e serviços da Administração Comunal do Luangue à luz do actual paradigma definido;
+Em conformidade com os poderes delegados pelo Presidente da República, nos termos do artigo
+137.º da Constituição da República de Angola, em conjugação com o disposto no n.º1 do artigo
+129.º do Decreto Presidencial n.º 202/19, de 25 de Junho, determino:
