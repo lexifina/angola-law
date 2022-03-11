@@ -1,0 +1,8 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-003)
+- CAPÍTULO II ORGANIZAÇÃO DO GABINETE DE INSPECÇÃO (antes do anexo/art-003)
+- SECÇÃO I ORGANIZAÇÃO EM GERAL (antes do anexo/art-003)
+- SECÇÃO II ÓRGÃO DE DIRECÇÃO (antes do anexo/art-004)
+- SECÇÃO III ÓRGÃO DE APOIO CONSULTIVO (antes do anexo/art-006)
+- SECÇÃO IV SERVIÇOS EXECUTIVOS DO GABINETE DE INSPECÇÃO (antes do anexo/art-007)
+- SECÇÃO V SERVIÇO DE APOIO ADMINISTRATIVO (antes do anexo/art-010)
+- CAPÍTULO III DISPOSIÇÕES FINAIS (antes do anexo/art-011)
