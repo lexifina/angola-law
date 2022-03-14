@@ -1,0 +1,2 @@
+Havendo a necessidade de se proceder a um ajustamento que se afigura necessário ao artigo 54.º do Decreto Legislativo Presidencial n.º 1/21, de 24 de Fevereiro, que aprova a Organização e Funcionamento dos Órgãos Auxiliares do Presidente da República, no que concerne à direcção e chefia do Serviço de Inteligência e Segurança Militar:
+O Presidente da República decreta, nos termos da alínea e) do artigo 120.º e do n.º 2 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte: SEGUNDA ALTERAÇÃO AO DECRETO LEGISLATIVO PRESIDENCIAL N.º 1/21, DE 24 DE FEVEREIRO
