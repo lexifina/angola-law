@@ -1,0 +1,3 @@
+Considerando que a organização judiciária, recentemente aprovada, tem como pressuposto a melhor organização do sistema de funcionamento dos tribunais a todos os níveis, ou seja, a nível do Tribunal Supremo, dos Tribunais da Relação e dos Tribunais de Comarca: Havendo a necessidade de estabelecer a organização e funcionamento das Secretarias Judiciais e Administrativas, dos Serviços de Apoio Técnico aos Magistrados e o respectivo quadro de pessoal:
+A Assembleia Nacional aprova, por mandato do povo, nos termos da alínea h) do artigo 164.º e da alínea d) do n.º 2 do artigo 166.º, todos da Constituição da República de Angola, a seguinte:
+LEI DAS SECRETARIAS JUDICIAIS E ADMINISTRATIVAS CAPÍTULO I DISPOSIÇÕES GERAIS
