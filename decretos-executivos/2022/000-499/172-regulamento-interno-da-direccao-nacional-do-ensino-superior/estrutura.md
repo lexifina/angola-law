@@ -1,0 +1,8 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-003)
+- CAPÍTULO II ORGANIZAÇÃO DA DIRECÇÃO NACIONAL DO ENSINO SUPERIOR (antes do anexo/art-003)
+- SECÇÃO I ORGANIZAÇÃO EM GERAL (antes do anexo/art-003)
+- SECÇÃO II ÓRGÃO SINGULAR DE DIRECÇÃO (antes do anexo/art-004)
+- SECÇÃO III ÓRGÃO DE APOIO CONSULTIVO (antes do anexo/art-006)
+- SECÇÃO IV SERVIÇOS EXECUTIVOS DA DIRECÇÃO NACIONAL DO ENSINO (antes do anexo/art-007)
+- SECÇÃO V SERVIÇO DE APOIO ADMINISTRATIVO (antes do anexo/art-010)
+- CAPÍTULO III DISPOSIÇÕES FINAIS (antes do anexo/art-011)
