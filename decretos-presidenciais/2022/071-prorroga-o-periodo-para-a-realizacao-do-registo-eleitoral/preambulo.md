@@ -1,0 +1,3 @@
+Considerando que a Lei n.º 21/21, de 21 de Setembro - Lei de Alteração à Lei n.º 8/15, de 15 de Junho - Lei do Registo Eleitoral Oficioso, estabelece que o registo dos cidadãos maiores rege-se pelo princípio da permanência: Havendo a necessidade de se prorrogar o período específico para a realização do Registo Eleitoral Presencial e Actualização de Residência dos Cidadãos Maiores, com vista a incrementar a sua participação voluntária e consciente: Tendo sido efectuada a auscultação da Comissão Nacional Eleitoral, nos termos dos artigos 66.º e 67.º da Lei acima referida:
+
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
