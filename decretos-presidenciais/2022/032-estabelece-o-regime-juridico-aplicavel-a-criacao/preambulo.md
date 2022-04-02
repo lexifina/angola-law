@@ -1,0 +1,5 @@
+Tendo em conta que a Lei n.º 7/04, de 15 de Outubro - Lei de Bases da Protecção Social, prevê o Regime de Protecção Social Complementar, que pode ser desenvolvido através de Associações Mutualistas: Considerando que o actual Regulamento das Associações Mutualistas, aprovado pelo Decreto n.º 1/99, de 12 de Março, se encontra desajustado face à realidade actual: Havendo a necessidade de se adequar o Regime de Protecção Social Complementar, desenvolvido pelas Associações Mutualistas, aos desafios impostos ao Sistema de Protecção Social Angolano, de forma geral, bem como ao desenvolvimento do Regime de Protecção Social Obrigatória, em especial: Atendendo ao disposto nos artigos 27.º a 30.º, 41.º, 42.º, 52.º e no n.º 1 do artigo 59.º da Lei n.º 7/04, de 15 de Outubro - Lei de Bases da Protecção Social:
+
+O Presidente da República decreta, nos termos da alínea m) do artigo 120.º e do n.º 4 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
+
+CAPÍTULO I DISPOSIÇÕES GERAIS
