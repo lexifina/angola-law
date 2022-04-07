@@ -1,0 +1,5 @@
+Considerando a necessidade de aperfeiçoar a organização e aplicação da estrutura indiciária das tabelas salariais e dos suplementos remuneratórios da Função Pública e de se corrigir a disparidade salarial que existe entre os funcionários e agentes administrativos enquadrados na Carreira Não Técnica e nas demais carreiras dos regimes geral e especial: Convindo proceder à transição dos Professores Auxiliares do 6.º, 5.º e 4.º Graus para o Índice dos Professores Auxiliares de 3.º Grau por força da correcção a ocorrer na Carreira Não Técnica e para se salvaguardar a equidade interna e a dignidade da Carreira de Professor:
+
+A Assembleia Nacional aprova, por mandato do povo, nos termos da alínea c) do artigo 161.º, do n.º 2 do artigo 165.º, da alínea e) do n.º 2 do artigo 166.º e do artigo 170.º, todos da Constituição da República de Angola, a seguinte:
+
+LEI DE AUTORIZAÇÃO LEGISLATIVA SOBRE A ESTRUTURA INDICIÁRIA DAS TABELAS SALARIAIS E DOS SUBSÍDIOS OU SUPLEMENTOS REMUNERATÓRIOS DA FUNÇÃO PÚBLICA
