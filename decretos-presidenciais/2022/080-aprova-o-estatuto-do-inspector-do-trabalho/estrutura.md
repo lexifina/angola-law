@@ -1,0 +1,5 @@
+- CAPÍTULO II PODERES (antes do art-005)
+- CAPÍTULO III INFRACÇÕES (antes do art-008)
+- CAPÍTULO IV REGIME LABORAL (antes do art-010)
+- CAPÍTULO V CARREIRA (antes do art-012)
+- CAPÍTULO VI DISPOSIÇÕES FINAIS (antes do art-014)
