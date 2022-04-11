@@ -1,0 +1,3 @@
+O Decreto n.º 42/01, de 6 de Julho, estabelece o regime jurídico da carreira de inspecção dos serviços de inspecção, fiscalização e controlo da Administração do Estado, de acordo com a especificidade das funções, o elevado grau de responsabilidade e autonomia, bem como as exigências da sua qualificação técnica: Convindo adoptar medidas de uniformização do exercício da actividade dos Inspectores do Trabalho, bem como a forma de ingresso e acesso na respectiva carreira de inspecção:
+O Presidente da República decreta, nos termos da alínea m) do artigo 120.º e do n.º 4 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
+CAPÍTULO I DISPOSIÇÕES GERAIS
