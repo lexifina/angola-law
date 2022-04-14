@@ -1,0 +1,3 @@
+- CAPÍTULO II ACTIVIDADE DE CREMAÇÃO (antes do art-003)
+- CAPÍTULO III INSPECÇÃO E FISCALIZAÇÃO (antes do art-010)
+- CAPÍTULO IV DISPOSIÇÕES FINAIS (antes do art-012)
