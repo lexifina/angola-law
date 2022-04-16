@@ -1,0 +1,5 @@
+Considerando que o cadastro predial é um instrumento que contribui para a segurança jurídica relativamente a situação dos imóveis e sua localização, permitindo uma correcta identificação dos prédios rústicos e urbanos, com reflexos directos e imediatos na resolução de conflitos relativos à titularidade, requerendo, por isso, um quadro legal específico e regulamentado: Tendo em conta que o cadastro predial é indispensável para o desenvolvimento nacional e que ao Estado é atribuída toda a responsabilidade no domínio cadastral, partindo da premissa de que o cadastro é uma questão de relevante interesse nacional, imprescindível para a obtenção de informações fidedignas sobre o território, para viabilizar a elaboração de políticas públicas alicerçadas em dados oficiais: Havendo a necessidade de se estabelecer a metodologia de base e as normas para a execução, renovação e conservação do cadastro:
+
+A Assembleia Nacional aprova, por mandato do povo, nos termos do n.º 2 do artigo 165.º e da alínea d) do n.º 2 do artigo 166.º da Constituição da República de Angola, a seguinte:
+
+LEI SOBRE O REGIME JURÍDICO DO CADASTRO PREDIAL CAPÍTULO I DISPOSIÇÕES GERAIS
