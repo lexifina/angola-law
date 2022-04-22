@@ -1,0 +1,4 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-004)
+- CAPÍTULO II GESTÃO DO PROJECTO (antes do anexo/art-004)
+- CAPÍTULO III BENEFICIÁRIOS DO PAC (antes do anexo/art-006)
+- CAPÍTULO IV ACESSO AO FINANCIAMENTO (antes do anexo/art-008)
