@@ -1,0 +1,5 @@
+Considerando que o Sistema de Protecção Social das Forças Armadas Angolanas constitui um instrumento essencial para a materialização de políticas de acção e desenvolvimento social dos efectivos das Forças Armadas Angolanas: Tendo em conta que o Decreto-Lei n.º 16/94, de 10 de Agosto, sobre o Sistema de Segurança Social das Forças Armadas Angolanas encontra-se desajustado à actual realidade económica e social do País, limitando em certa medida, a execução de políticas de cariz social que visam assegurar os direitos básicos dos militares e a igualdade de oportunidades, bem como promover o seu bem-estar e a coesão social:
+
+O Presidente da República decreta, no uso da Autorização Legislativa concedida pela Assembleia Nacional, ao abrigo do artigo 1.º da Lei de Autorização Legislativa n.º 6/22, de 7 de Abril, e nos termos da alínea i) do artigo 120.º e dos n.os 1 e 2 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
+
+REGIME JURÍDICO DO SISTEMA DE PROTECÇÃO SOCIAL DAS FORÇAS ARMADAS ANGOLANAS CAPÍTULO I DISPOSIÇÕES GERAIS
