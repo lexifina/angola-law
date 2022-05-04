@@ -1,0 +1,2 @@
+Havendo a necessidade de se definir o valor mínimo do capital social e dos fundos próprios regulamentares das Instituições Financeiras Não Bancárias sob supervisão do Banco Nacional de Angola:
+- Nos termos das disposições do n.º 1 do artigo 19.º da Lei n.º 14/21, de 19 de Maio, Lei do Regime Geral das Instituições Financeiras, combinadas com as alíneas a) e f) do n.º 1 do artigo 31.º e o n.º 1 do artigo 98.º da Lei n.º 24/21, de 18 de Outubro, Lei do Banco Nacional de Angola, determino:
