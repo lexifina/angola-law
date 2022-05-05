@@ -1,0 +1,3 @@
+Havendo a necessidade de se proceder à autorização do crédito adicional no Orçamento Geral do Estado para suportar as despesas no âmbito da reabilitação e expansão das infra-estruturas de apoio à gestão da Reserva Estratégica Alimentar: Tendo em conta que a Lei n.º 15/10, de 14 de Julho - Lei-Quadro do Orçamento Geral do Estado determina no n.º 1 do artigo 27.º que os Créditos Suplementares e Especiais autorizados por Lei são abertos por Decreto Presidencial:
+
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, conjugados com os artigos 26.º e 27.º da Lei n.º 15/10, de 14 de Julho - Lei-Quadro do Orçamento Geral do Estado, o seguinte:
