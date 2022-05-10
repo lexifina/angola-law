@@ -1,0 +1,9 @@
+Nos últimos anos têm-se verificado um aumento significativo do uso de tecnologias nucleares no País, e consequentemente, a produção ou geração de grandes quantidades de Resíduos Radioactivos devido principalmente a actividades industriais, com especial realce nos Sectores Petrolífero e Mineiro:
+
+A Lei n.º 4/07, de 5 de Setembro, de Energia Atómica estabelece normas reguladoras relacionadas com a produção e uso de energia atómica, de modo a garantir que a sua utilização assegure a efectiva protecção do ambiente, da vida e saúde dos cidadãos, dos perigos de actividades ou fontes de radiação ionizante, bem como uso seguro pacífico e adequado ao desenvolvimento sustentável de energia nuclear e suas aplicações: Atendendo que o artigo 26.º da Lei n.º 4/07, de 5 de Setembro, dá competência ao Executivo para aprovar normas e padrões relacionados com o manuseamento, caracterização, segregação, tratamento, transporte, armazenamento de todo o tipo de resíduos radioactivos, bem como para estabelecer e definir limites e níveis de descargas radioactivas ao ambiente, adoptando procedimentos e normas de manuseamento seguro desses resíduos radioactivos, com o propósito de garantir a protecção e segurança dos trabalhadores ocupacionalmente expostos, membros do público e o ambiente contra a exposição de radiações ionizantes: Considerando a necessidade de estabelecer-se critérios gerais para o licenciamento de depósitos iniciais, intermédios, provisórios e finais de resíduos dos níveis baixo e médio de radioactividade, em conformidade com o disposto no artigo 26.º e na alínea a) do artigo 83.º da Lei n.º 4/07, de 5 de Setembro, sobre Energia Atómica:
+
+O Presidente da República decreta, nos termos da alínea m) do artigo 120.º e do n.º 4 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
+
+REGULAMENTO PARA LICENCIAMENTO DE DEPÓSITOS DE RESÍDUOS DE NÍVEIS BAIXO E MÉDIO DE RADIOACTIVIDADE
+
+CAPÍTULO I DISPOSIÇÕES GERAIS
