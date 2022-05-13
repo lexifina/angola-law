@@ -1,0 +1,4 @@
+Atendendo que a Acção Social é um sector crucial que se prende com as necessidades e interesses das pessoas mais vulneráveis, cujos profissionais exercem as suas actividades junto das comunidades urbanas, suburbanas, rurais e instituições sociais e cooperam com outros profissionais que complementam a sua acção; Considerando ainda que a Instituição das Carreiras do Trabalhador Social visa a legitimação, a garantia, a organização e o exercício de actividades sociais, com base nas habilitações profissionais, sua evolução em termos de formação permanente e prática social;
+O Presidente da República decreta, nos termos da alínea m) do artigo 120.º e do n.º 4 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
+REGIME DA CARREIRA DO TRABALHADOR SOCIAL
+CAPÍTULO I DISPOSIÇÕES GERAIS
