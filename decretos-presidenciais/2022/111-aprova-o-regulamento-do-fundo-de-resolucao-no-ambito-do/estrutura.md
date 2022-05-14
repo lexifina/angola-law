@@ -1,0 +1,5 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-003)
+- CAPÍTULO II COMPOSIÇÃO E FUNCIONAMENTO (antes do anexo/art-003)
+- CAPÍTULO III RECURSOS FINANCEIROS DO FUNDO (antes do anexo/art-012)
+- CAPÍTULO IV PARTILHA DE INFORMAÇÃO (antes do anexo/art-015)
+- CAPÍTULO V FISCALIZAÇÃO (antes do anexo/art-017)
