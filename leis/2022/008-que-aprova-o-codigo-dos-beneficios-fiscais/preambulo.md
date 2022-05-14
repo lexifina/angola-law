@@ -1,0 +1,7 @@
+A reforma estrutural do Sistema Tributário Angolano orienta a criação de um quadro tributário moderno e capaz de dar respostas às necessidades financeiras públicas, sendo premente o alargamento da base tributária, facto que implica a criação de mecanismos coerentes que permitam um maior controlo e racionalização dos benefícios fiscais;
+
+Os benefícios fiscais constituem um meio de intervenção estatal para a prossecução e concretização de determinados objectivos extrafiscais de carácter social, económico, cultural, ambiental e outros que, em dado momento e contexto, se revelam superiores à arrecadação de receitas; Considerando que o Quadro Jurídico-Tributário Angolano não dispõe de um instrumento normativo autónomo que regule de forma exaustiva os benefícios fiscais e que seja capaz de garantir maior simplicidade, evitando, deste modo, dispersões de normas que regulam a concessão destes benefícios; Havendo necessidade de se estabelecer um conjunto estruturado de regras e princípios a que deve obedecer a criação e concessão dos benefícios fiscais e que permitam o seu melhor controlo e acompanhamento;
+
+A Assembleia Nacional aprova, por mandato do povo, nos termos do artigo 102.º, da alínea b) do artigo 161.º, da alínea o) do n.º 1 do artigo 165.º e da alínea d) do n.º 2 do artigo 166.º, todos da Constituição da República de Angola, a seguinte:
+
+LEI QUE APROVA O CÓDIGO DOS BENEFÍCIOS FISCAIS
