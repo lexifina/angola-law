@@ -1,0 +1,2 @@
+A Lei n.º 14/21, de 19 de Maio, do Regime Geral das Instituições Financeiras, criou o Fundo de Resolução, que tem por objecto principal a prestação de apoio financeiro à aplicação de medidas de resolução adoptadas pelo Banco Nacional de Angola: Havendo a necessidade de se regulamentar a actividade do Fundo de Resolução, ao abrigo do artigo 316.º da Lei do Regime Geral das Instituições Financeiras:
+O Presidente da República decreta, nos termos da alínea m) do artigo 120.º e do n.º 4 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
