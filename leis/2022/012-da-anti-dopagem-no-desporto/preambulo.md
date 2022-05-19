@@ -1,0 +1,4 @@
+A República de Angola aderiu à Convenção Internacional Contra a Dopagem no Desporto, após a aprovação da Resolução n.º 8/09, de 21 de Janeiro. Considerando que o uso de substâncias dopantes no desporto viola os princípios da ética, da verdade desportiva e o espírito do Fair-Play previstos no Código Mundial Anti-Dopagem, que norteiam o desporto mundial; Havendo a necessidade de se promover e conduzir uma educação cultural e moral dos cidadãos e a protecção da saúde contínua dos atletas, pessoal de apoio e demais agentes desportivos, através da luta contra o uso de substâncias dopantes no desporto;
+A Assembleia Nacional aprova, por mandato do povo, nos termos das disposições combinadas do n.º 2 do artigo 165.º e da alínea d) do n.º 2 do artigo 166.º, ambos da Constituição da República de Angola, a seguinte:
+LEI ANTI-DOPAGEM NO DESPORTO
+CAPÍTULO I DISPOSIÇÕES GERAIS
