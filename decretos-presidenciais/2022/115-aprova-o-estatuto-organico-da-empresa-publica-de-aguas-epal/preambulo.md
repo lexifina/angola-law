@@ -1,0 +1,3 @@
+Tendo em conta a importância que o Sector Empresarial Público representa para a economia nacional, foi aprovada a Lei n.º 11/13, de 3 de Setembro, Lei de Bases do Sector Empresarial Público, cujo objectivo visa assegurar maior eficiência na gestão das Empresas Públicas: Havendo a necessidade de se proceder à alteração do Estatuto Orgânico da Empresa Pública de Águas, EPAL-E.P., com vista a adequá-lo à Lei n.º 11/13, de 3 de Setembro, Lei de Bases do Sector Empresarial Público: Atendendo o disposto no n.º 1 do artigo 41.º da supramencionada Lei n.º 11/13, de 3 de Setembro:
+
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
