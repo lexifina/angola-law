@@ -1,0 +1,3 @@
+Considerando que a Clínica Multiperfil foi criada como uma unidade pertencente aos Órgãos Auxiliares do Presidente da República, vocacionada à assistência médico-cirúrgica, promoção da formação e investigação em Ciências da Saúde; Havendo a necessidade de se conformar a organização e o funcionamento da Clínica Multiperfil aos novos desafios que se impõem no domínio da assistência médica e de cuidados de saúde e aos regimes jurídicos do Sector;
+
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
