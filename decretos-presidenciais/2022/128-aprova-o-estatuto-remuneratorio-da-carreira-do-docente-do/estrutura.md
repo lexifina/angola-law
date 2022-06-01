@@ -1,0 +1,3 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-004)
+- CAPÍTULO II REMUNERAÇÃO, SUPLEMENTOS E PRESTAÇÕES SOCIAIS (antes do anexo/art-002)
+- CAPÍTULO III DISPOSIÇÕES FINAIS (antes do anexo/art-015)
