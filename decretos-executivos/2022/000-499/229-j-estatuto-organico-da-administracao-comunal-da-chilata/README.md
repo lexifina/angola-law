@@ -1,0 +1,44 @@
+# Decreto Executivo n.º 229-J/22 de 09 de junho
+
+
+
+- Publicação: Diário da República Iª Série Sup n.º 105 de 9 de Junho de 2022 (Pág. 1(102))
+- Entrada em vigor: 2022-06-09
+- Texto: LEX.AO, https://lex.ao/docs/ministerio-da-administracao-do-territorio/2022/decreto-executivo-n-o-229-j-22-de-09-de-junho/
+- PDF do Diário da República (via LEX.AO): https://files.lex.ao/ministerio-da-administracao-do-territorio/2022/decreto-executivo-n-o-229-j-22-de-09-de-junho/download/decreto-executivo-n-o-229-j-22-de-09-de-junho_ministerio-da-administracao-do-territorio_lex-ao.pdf
+
+| Ficheiro | Disposição |
+| --- | --- |
+| [preambulo](preambulo.md) | e as normas de organização e funcionamento dos órgãos da Administração Local do Estado, fixando as respectivas estrutura |
+| [art-001](art-001.md) | Artigo 1.º (Aprovação) |
+| [art-002](art-002.md) | Artigo 2.º (Dúvidas e Omissões) |
+| [art-003](art-003.md) | Artigo 3.º (Revogação) |
+| [art-004](art-004.md) | Artigo 4.º (Entrada em Vigor) |
+| [anexo/art-001](anexo/art-001.md) | Artigo 1.º (Natureza) |
+| [anexo/art-002](anexo/art-002.md) | Artigo 2.º (Competências) |
+| [anexo/art-003](anexo/art-003.md) | Artigo 3.º (Estrutura Orgânica) |
+| [anexo/art-004](anexo/art-004.md) | Artigo 4.º (Direcção) |
+| [anexo/art-005](anexo/art-005.md) | Artigo 5.º (Composição e Reunião) |
+| [anexo/art-006](anexo/art-006.md) | Artigo 6.º (Competências do Administrador Comunal) |
+| [anexo/art-007](anexo/art-007.md) | Artigo 7.º (Provimento e Responsabilidade) |
+| [anexo/art-008](anexo/art-008.md) | Artigo 8.º (Posse) |
+| [anexo/art-009](anexo/art-009.md) | Artigo 9.º (Audição Prévia) |
+| [anexo/art-010](anexo/art-010.md) | Artigo 10.º (Provimento e Competência do Administrador Comunal-Adjunto) |
+| [anexo/art-011](anexo/art-011.md) | Artigo 11.º (Conselho Comunal de Auscultação da Comunidade) |
+| [anexo/art-012](anexo/art-012.md) | Artigo 12.º (Conselho Comunal de Vigilância Comunitária) |
+| [anexo/art-013](anexo/art-013.md) | Artigo 13.º (Secção de Recursos Humanos, Secretaria Geral e Investimento Público) |
+| [anexo/art-014](anexo/art-014.md) | Artigo 14.º (Secção de Assuntos Jurídicos e Intercâmbio) |
+| [anexo/art-015](anexo/art-015.md) | Artigo 15.º (Gabinete do Administrador Comunal e do Administrador ComunalAdjunto) |
+| [anexo/art-016](anexo/art-016.md) | Artigo 16.º (Secções Comunais) |
+| [anexo/art-017](anexo/art-017.md) | Artigo 17.º (Secção Comunal da Educação) |
+| [anexo/art-018](anexo/art-018.md) | Artigo 18.º (Secção Comunal da Saúde) |
+| [anexo/art-019](anexo/art-019.md) | Artigo 19.º (Secção Comunal do Desenvolvimento Económico Integrado) |
+| [anexo/art-020](anexo/art-020.md) | Artigo 20.º (Secção Comunal do Ambiente e Saneamento Básico) |
+| [anexo/art-021](anexo/art-021.md) | Artigo 21.º (Secção Comunal da Juventude, Desportos, Turismo e Cultura) |
+| [anexo/art-022](anexo/art-022.md) | Artigo 22.º (Secção Comunal de Energia e Águas) |
+| [anexo/art-023](anexo/art-023.md) | Artigo 23.º (Secção Comunal da Acção Social, Antigos Combatentes e Veteranos da Pátria) |
+| [anexo/art-024](anexo/art-024.md) | Artigo 24.º (Secção Comunal da Agricultura, Pescas, Pecuária e Aquicultura) |
+| [anexo/art-025](anexo/art-025.md) | Artigo 25.º (Quadro de Pessoal) |
+| [anexo/art-026](anexo/art-026.md) | Artigo 26.º (Organigrama) |
+| [estrutura](estrutura.md) | - CAPÍTULO I DEFINIÇÃO, NATUREZA E ATRIBUIÇÕES (antes do art-004) |
+| [formula-final](formula-final.md) | O Ministro, Marcy Cláudio Lopes. |
