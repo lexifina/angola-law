@@ -1,0 +1,7 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-004)
+- CAPÍTULO II ESPAÇOS VERDES PÚBLICOS (antes do anexo/art-003)
+- SECÇÃO I REGRAS GERAIS DE UTILIZAÇÃO (antes do anexo/art-003)
+- SECÇÃO II REGRAS ESPECÍFICAS DE UTILIZAÇÃO (antes do anexo/art-004)
+- CAPÍTULO III PROTECÇÃO E SALVAGUARDA DE ÁRVORES E ARBUSTOS (antes do anexo/art-007)
+- CAPÍTULO IV CONSTRUÇÃO, MANUTENÇÃO OU RECUPERAÇÃO DE ESPAÇOS VERDES (antes do anexo/art-014)
+- CAPÍTULO V FISCALIZAÇÃO E SANÇÕES (antes do anexo/art-019)
