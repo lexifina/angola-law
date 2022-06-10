@@ -1,0 +1,3 @@
+Considerando que o ordenamento do território ocupa, de modo fundamental, um lugar de capital importância na criação de condições favoráveis que assegurem os fins gerais do desenvolvimento económico e social da defesa do ambiente e qualidade de vida dos cidadãos: Havendo a necessidade de se ratificar o Plano Director Municipal de Londuimbali, Província do Huambo, ao abrigo do disposto na alínea a) do n.º 1 do artigo 57.º e do artigo 59.º da Lei n.º 3/04, de 25 de Junho, do Ordenamento do Território e do Urbanismo:
+
+O Presidente da República decreta, nos termos da alínea m) do artigo 120.º e do n.º 4 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
