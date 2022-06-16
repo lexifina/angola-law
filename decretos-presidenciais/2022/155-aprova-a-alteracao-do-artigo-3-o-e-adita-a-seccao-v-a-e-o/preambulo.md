@@ -1,0 +1,2 @@
+Considerando que no Estatuto Orgânico do Ministério das Relações Exteriores, aprovado pelo Decreto Presidencial n.º 257/20, de 13 de Outubro, não foram indicados os Órgãos Superintendidos previstos no n.º 6 do artigo 3.º: Havendo a necessidade de se corrigir este lapso, de forma a permitir que tais órgãos possam ser criados, sob a superintendência do Ministério das Relações Exteriores:
+O Presidente da República decreta, nos termos da alínea g) do artigo 120.º e do n.º 4 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
