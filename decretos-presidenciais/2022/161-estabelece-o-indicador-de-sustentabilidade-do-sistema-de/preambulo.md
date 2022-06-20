@@ -1,0 +1,3 @@
+Havendo a necessidade de se estabelecer o Indicador de Sustentabilidade do Sistema de Protecção Social Obrigatória para a Actualização das Pensões e Determinação dos respectivos Limites Mínimos e Máximos e a Obrigatoriedade da Declaração Electrónica de Remunerações para o Requerimento de Prestações: Atendendo ao disposto no n.º 2 do artigo 13.º e no artigo 21.º da Lei n.º 7/04, de 15 de Outubro, Lei de Bases da Protecção Social e no artigo 12.º do Decreto Presidencial n.º 299/20, de 23 de Novembro, que aprova o Regime Jurídico da Protecção Social na Velhice, no âmbito do Sistema da Protecção Social Obrigatória:
+
+O Presidente da República decreta, nos termos da alínea m) do artigo 120.º e do n.º 4 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
