@@ -1,0 +1,6 @@
+# Artigo 46.º-E (Proibições)
+1. A entidade detentora de autorização para a execução do serviço de radiodifusão comunitária não pode estabelecer ou manter vínculos que a subordinem ou a sujeitem à administração, à orientação de qualquer outra entidade, mediante compromissos ou relações financeiras, religiosas, familiares, político-partidárias ou comerciais.
+2. É proibida:
+    - a) A formação de redes na exploração de serviço de radiodifusão comunitária, excepto em situações de estado de emergência, estado de sítio, estado de guerra, de calamidade pública e epidemias, bem como as transmissões obrigatórias de actos dos Poderes Executivo, Legislativo e Judicial, definidas na lei;
+    - b) A autorização para a exploração de serviço de radiodifusão comunitária a favor de entidades prestadoras de qualquer outra modalidade de serviços de radiodifusão ou de serviços de distribuição de sinais de televisão mediante assinatura, bem como a entidade que tenha como interesse de seus quadros de sócios e de administradores pessoas que, nestas condições, participem de outra entidade detentora de outorga para exploração de qualquer dos serviços mencionados;
+    - c) A transferência, a qualquer título, das autorizações para a exploração do serviço de radiodifusão comunitária.
