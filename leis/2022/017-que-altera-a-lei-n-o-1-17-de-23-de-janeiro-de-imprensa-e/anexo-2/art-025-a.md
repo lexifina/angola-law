@@ -1,0 +1,4 @@
+# Artigo 25.º-A (Proibição de Práticas Restritivas da Concorrência)
+1. É aplicável às empresas ou Órgãos de Comunicação Social o regime de defesa e promoção da concorrência, no que diz respeito às práticas proibidas, em especial o abuso de posição dominante, o abuso de dependência económica e os acordos colectivos entre empresas, que falseiem a concorrência.
+2. É proibida a concentração de empresas, ou Órgãos de Comunicação Social numa única entidade, de modo a impedir a constituição de monopólio ou oligopólio, pondo em causa a isenção, o direito de resposta e de rectificação, o pluralismo da informação e a sã concorrência.
+3. É proibida a discriminação arbitrária na prestação de auxílio financeiro público aos Órgãos Privados de Comunicação Social, atendendo aos princípios do investimento público e à natureza das obrigações do Estado face a estes actores económicos.»
