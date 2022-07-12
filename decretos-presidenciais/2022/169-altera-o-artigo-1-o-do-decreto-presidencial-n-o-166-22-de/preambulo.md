@@ -1,0 +1,2 @@
+Considerando que o Decreto Presidencial n.º 166/22, de 24 de Junho, fixou o montante de financiamento público a atribuir a cada uma das candidaturas aprovadas pelo Tribunal Constitucional, no âmbito da realização das Eleições Gerais de 2022: Havendo a necessidade de se ajustar o valor inicialmente definido nos temos do Diploma acima referido:
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte: ALTERAÇÃO AO DECRETO PRESIDENCIAL N.º 166/22, DE 24 DE JUNHO
