@@ -1,0 +1,3 @@
+Considerando a importância do sal iodado para a saúde humana e animal, bem como a demanda e o acesso desse produto no mercado e os riscos associados à sua produção e comercialização sem observância de critérios de qualidade, havendo, com efeito, a necessidade de ser produzido com respeito às normas que garantam a sua qualidade;
+Havendo a necessidade de tornar obrigatória a Norma Técnica Angolana sobre o Sal Iodado para uso alimentar, utilizado no território nacional;
+Em conformidade com os poderes delegados pelo Presidente da República, nos termos do artigo 137.º da Constituição da República de Angola, e de acordo com o disposto nos n.os 1 e 3 do Despacho Presidencial n.º 289/17, de 13 de Outubro, conjugado com a alínea g) do n.º 1 do
