@@ -1,0 +1,4 @@
+Considerando que o açúcar em qualquer das suas formas é um dos produtos com alta demanda e acesso no mercado, devendo, por isso, merecer a protecção do Estado em relação a eventuais inconformidades na sua produção e comercialização;
+Considerando ainda que a avaliação da conformidade compulsiva é um mecanismo usado para tornar obrigatório, a quem competir a produção, importação ou venda, bem como o controlo da qualidade dos produtos, com vista à garantia da qualidade e protecção da vida, da saúde humana e animal, e do meio ambiente;
+Em conformidade com os poderes delegados pelo Presidente da República, nos termos do artigo
+137.º da Constituição da República de Angola, e de acordo com o disposto nos n.os 1 e 3 do Despacho Presidencial n.º 289/17, de 13 de Outubro, conjugado com a alínea g) do n.º 1 do
