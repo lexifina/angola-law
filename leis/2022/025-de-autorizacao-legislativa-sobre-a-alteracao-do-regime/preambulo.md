@@ -1,0 +1,11 @@
+Considerando que o Decreto-Lei n.º 10/07, de 3 de Outubro, que aprova a implementação do Projecto Angola LNG e define o seu regime jurídico, nomeadamente a comercialização dos recursos de gás provenientes das áreas marítimas de Angola, a promoção da diversificação da economia angolana através da criação de indústrias baseadas no gás natural e o fomento do uso doméstico de gás natural: Tendo em conta que o regime jurídico específico para o Projecto Angola LNG promove um equilíbrio entre os interesses do Estado, enquanto titular dos recursos de gás, e os interesses das empresas promotoras na obtenção de um justo retorno dos seus investimentos: Considerando que o abastecimento de gás ao Projecto Angola LNG por via de diferentes fontes é necessário para garantir o cumprimento dos objectivos do projecto definidos pelo Governo de Angola, nomeadamente:
+
+- i. O desenvolvimento de novas reservas de gás, permitindo que o Projecto Angola LNG tenha acesso a fontes adicionais de gás:
+- ii. O contributo para a diversificação da economia angolana através da criação de indústrias baseadas no gás natural:
+- iii. O fornecimento eficiente para atender às necessidades nacionais de gás natural e seus derivados:
+
+Atendendo que o fornecimento contínuo de gás ao Projecto Angola LNG é condição essencial para a viabilidade do mesmo, bem como para o desenvolvimento do abastecimento doméstico de gás: Tendo em conta a necessidade de alterar o Regime Jurídico aplicável ao Projecto Angola LNG, aprovado pelo Decreto-Lei n.º 10/07, de 3 de Outubro, e alterado pelo Decreto Legislativo Presidencial n.º 4/12, de 10 de Maio, de forma a atribuir incentivos adicionais à prospecção, pesquisa, avaliação, desenvolvimento, produção e fornecimento de gás natural em quantidades necessárias para assegurar que as instalações da fábrica do Projecto Angola LNG funcionem de acordo com a sua capacidade máxima e, ao mesmo tempo, atendam às exigências do mercado doméstico:
+
+A Assembleia Nacional aprova, por mandato do povo, nos termos das disposições combinadas da alínea c) do artigo 161.º, da alínea o) do n.º 1 do artigo 165.º, da alínea e) do n.º 2 do artigo 166.º e do artigo 170.º, todos da Constituição da República de Angola, a seguinte:
+
+LEI DE AUTORIZAÇÃO LEGISLATIVA SOBRE A ALTERAÇÃO DO REGIME JURÍDICO DO PROJECTO ANGOLA LNG
