@@ -1,0 +1,2 @@
+Considerando que no âmbito da digitalização dos serviços públicos urge a necessidade de se adoptar uma estratégia que concorra a efectivação da directiva decorrente do Eixo IV do Plano de Desenvolvimento Nacional (PDN) 2018-2022 relativa à Modernização da Administração Pública: Tendo em conta os desafios que se impõem no actual contexto pelo dinamismo do desenvolvimento sócio-económico:
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
