@@ -1,0 +1,4 @@
+Considerando que a Lei n.º 28/21, de 25 de Outubro, aprova o Estatuto da Autoridade Nacional da Aviação Civil, enquanto entidade administrativa independente e órgão responsável pela supervisão, fiscalização e regulação da aviação civil na República de Angola: Tendo em conta que o artigo 16.º da Lei da Autoridade Nacional da Aviação Civil estabelece que o estatuto remuneratório dos membros do Conselho de Administração da Autoridade Nacional da Aviação Civil é fixado pelo Titular do Poder Executivo, tendo em conta as condições do mercado e a política salarial das Entidades Reguladas:
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
+ESTATUTO REMUNERATÓRIO DOS MEMBROS DO CONSELHO DE ADMINISTRAÇÃO DA AUTORIDADE NACIONAL DA AVIAÇÃO CIVIL - ANAC
+CAPÍTULO I DISPOSIÇÕES GERAIS
