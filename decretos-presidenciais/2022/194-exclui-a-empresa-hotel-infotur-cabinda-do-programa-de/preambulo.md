@@ -1,0 +1,3 @@
+Considerando que, nos termos da Lei n.º 10/19, de 14 de Maio - Lei de Bases das Privatizações, o Programa de Privatizações é um documento vinculativo onde constam a indicação das empresas e/ou activos a privatizar, bem como a definição de modalidades e procedimentos de privatização: Havendo a necessidade de criação de uma Escola de Formação Técnico-Profissional em Cabinda no domínio da hotelaria na Região Norte, exceptuando destarte do Programa de Privatizações denominado (PROPRIV), aprovado pelo Decreto Presidencial n.º 250/19, de 5 de Agosto, o activo do Infotur que se mantém na esfera do Estado:
+
+O Presidente da República decreta, nos termos da alínea l) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
