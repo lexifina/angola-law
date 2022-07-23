@@ -1,0 +1,4 @@
+Havendo a necessidade da adequação das taxas aplicáveis ao mercado de seguros e fundos de pensões devidas pelos serviços prestados pela Agência de Regulação e Supervisão de Seguros - ARSEG aos operadores económicos que actuam neste mercado: Considerando que a criação e aprovação das referidas taxas vai permitir a ARSEG dispor de receitas próprias, que constituem uma importante fonte de financiamento, para o asseguramento da sua autonomia financeira: Em conformidade com o disposto no n.º 2 do artigo 39.º do Regime Geral das Instituições Financeiras, aprovado pela Lei n.º 14/21, de 19 de Maio, e do n.º 1 do artigo 12.º do Regime Geral das Taxas, aprovado pela Lei n.º 7/11, de 16 de Fevereiro;
+O Presidente da República decreta, nos termos da alínea m) do artigo 120.º e do n.º 4 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
+
+CAPÍTULO I DISPOSIÇÕES GERAIS
