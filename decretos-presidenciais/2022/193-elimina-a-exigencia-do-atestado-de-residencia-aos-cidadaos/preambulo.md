@@ -1,0 +1,3 @@
+Considerando que o Projecto SIMPLIFICA 1.0, aprovado no âmbito da Reforma do Estado, através do Decreto Presidencial n.º 161/21, de 21 de Junho, orienta a substituição do Atestado de Residência pelo Cartão de Munícipe, enquanto documento de validade permanente e para todos os efeitos em que se pretenda identificar os dados actualizados do lugar da residência do cidadão: Havendo a necessidade de se materializar a medida acima referenciada:
+
+- O Presidente da República decreta, nos termos das alíneas b) e d) do artigo 120.º e do n.º 1 do artigo 125.º, todos da Constituição da República de Angola, o seguinte:
