@@ -1,0 +1,3 @@
+Considerando que o Sector da Desminagem é no actual contexto, caracterizado pela existência de vários operadores públicos que exercem, de forma sobreposta, a actividade de desminagem, verificando-se, por força dessa circunstância, a dispersão de meios técnicos, humanos, financeiros e patrimoniais: Havendo necessidade de se institucionalizar, no âmbito da Reforma do Estado, uma entidade única de desminagem, de modo a assegurar a adopção de um único centro de comando, bem como a eficiência no exercício da referida actividade:
+
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
