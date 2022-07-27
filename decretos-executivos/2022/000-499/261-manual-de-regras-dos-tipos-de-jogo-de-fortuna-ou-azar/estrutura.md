@@ -1,0 +1,6 @@
+- CAPÍTULO I JOGOS BANCADOS (antes do art-004)
+- SECÇÃO I JOGOS DE ROLETA (antes do art-004)
+- CAPÍTULO II JOGOS DE DADOS (antes do anexo/art-002)
+- SECÇÃO I BLACKJACK/21 (antes do anexo/art-005)
+- CAPÍTULO IV JOGOS CARTEADOS (antes do anexo-2/art-011)
+- CAPÍTULO V MÁQUINAS AUTOMÁTICAS (antes do anexo-2/art-016)

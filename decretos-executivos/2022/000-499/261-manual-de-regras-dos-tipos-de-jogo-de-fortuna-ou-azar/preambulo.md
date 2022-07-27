@@ -1,0 +1,3 @@
+Havendo a necessidade de se aprovar as regras dos tipos de jogos de fortuna ou azar praticados em casinos e/ou salas de jogos, designadamente, roleta americana, roleta francesa, banca francesa, craps, cussec, blackjack/21, póquer sem descarte, bacará ponto e banca, bacará ponto e banca/Macau, bacará chemin de fer, póquer sintético e máquinas automáticas;
+Reputando-se conveniente reunir num único texto normativo as regras de todos os jogos de fortuna ou azar, com vista a facilitar o seu conhecimento e aplicação pelos interessados; conjugado com o artigo 5.º do Estatuto Orgânico do Ministério das Finanças, aprovado pelo
+Decreto Presidencial n.º 264/20, de 14 de Outubro, determino:
