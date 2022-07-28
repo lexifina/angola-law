@@ -1,0 +1,1 @@
+Com a aprovação do Estatuto Orgânico do Ministério da Educação, através do Decreto Presidencial n.º 222/20, de 28 de Agosto, torna-se necessário regulamentar o funcionamento do Gabinete de Estudos, Planeamento e Estatística, nos termos do disposto na alínea c), n.º 3, do
