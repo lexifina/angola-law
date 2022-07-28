@@ -1,0 +1,3 @@
+Convindo aprovar as normas de organização e funcionamento do Conselho Consultivo do Departamento Ministerial responsável pelo Sector da Educação, ao abrigo do disposto no artigo 8.º do Decreto Presidencial n.º 222/20, de 28 de Agosto, que aprova o Estatuto Orgânico do Ministério da Educação;
+
+Em conformidade com os poderes delegados pelo Presidente da República, nos termos do artigo 137.º da Constituição da República de Angola, e de acordo com o estabelecido no n.º 1 do artigo 6.º do Decreto Presidencial n.º 222/20, de 28 de Agosto, que aprova o Estatuto Orgânico do Ministério da Educação, conjugado com os n.os 3 e 4 do Despacho Presidencial n.º 289/17, de 13 de Outubro, determino:
