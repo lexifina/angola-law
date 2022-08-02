@@ -1,0 +1,5 @@
+O Edifício denominado Cine Estúdio, em Moçâmedes, constitui uma das mais representativas criações do «Modernismo Tropical», existente em toda Angola, permitindo compreender a evolução tipológica das salas de cinema, desde o seu surgimento, a partir dos anos 1930.
+
+Reconhecendo a necessidade de se promover o seu reconhecimento como um importante lugar de memória da Cidade de Moçâmedes;
+
+Em conformidade com os poderes delegados pelo Presidente da República, nos termos do artigo 137.º da Constituição da República de Angola, e de acordo com n.º 1 do Despacho Presidencial n.º 289/17, de 13 de Outubro, e no uso das faculdades que me são conferidas pelo n.º 4 do artigo 12.º da Lei n.º 14/05, de 7 de Outubro, do Património Cultural, n.º 1 do artigo 19.º do Decreto Presidencial n.º 53/13, de 6 de Junho, que aprova o Regulamento do Património Cultural Imóvel, combinado com a alínea m) do n.º 1 e n.º 2 do artigo 5.º do Decreto Presidencial n.º 162/20, de 8 de Junho, que aprova o Estatuto Orgânico do Ministério da Cultura, Turismo e Ambiente, determino:
