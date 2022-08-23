@@ -1,0 +1,3 @@
+A Convenção-Quadro das Nações Unidas sobre as Alterações Climáticas de 1992 e a Convenção sobre o Combate à Desertificação têm como objectivo a protecção do ambiente e o uso sustentável dos recursos naturais. Considerando que a República de Angola aderiu às referidas Convenções e ratificou o Acordo de Paris com vista a fortalecer a resposta global às ameaças das alterações climáticas: Havendo a necessidade de se articular a política de mitigação e a adaptação aos efeitos das alterações climáticas, considerando a vulnerabilidade do País às alterações climáticas e seus efeitos nocivos:
+
+O Presidente da República decreta, nos termos da alínea b) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
