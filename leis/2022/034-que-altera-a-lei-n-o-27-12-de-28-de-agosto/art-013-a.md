@@ -1,0 +1,3 @@
+# Artigo 13.º-A (Serviço de Segurança de Navios e Instalações Portuárias)
+1. O Serviço de Segurança de Navios e Instalações Portuárias (SS-ISPS) é um serviço que, a nível nacional, coordena, fiscaliza, implementa e supervisiona a aplicação das medidas de protecção previstas no Código de Protecção dos Navios de Comércio do Tráfego Internacional e das Instalações Portuárias a que eles se destinam, incluindo as instalações portuárias offshore, fixas ou flutuantes usadas para o armazenamento, carga e descarga de navios, conforme estabelecidas no Código ISPS, aprovado pela OMI.
+2. O SS-ISPS é coordenado pela Entidade Reguladora do Sector Marítimo e Portuário.
