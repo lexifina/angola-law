@@ -1,0 +1,3 @@
+Tendo em conta que o Vice-Presidente da República é o Órgão Auxiliar do Presidente da República no exercício da função executiva, cuja actividade é apoiada por um corpo administrativo e serviços de assistência, assessoria, apoio técnico e administrativo directo e imediato; Havendo a necessidade de definir o regime de organização e funcionamento, bem como a estrutura orgânica de apoio ao Vice-Presidente da República para o desempenho das suas funções constitucionais, legais e regulamentares;
+
+O Presidente da República decreta, nos termos da alínea m) do artigo 120.º e do n.º 4 do artigo 125.º, ambos da Constituição da República de Angola, conjugados com o artigo 8.º do Decreto Legislativo Presidencial n.º 9/22, de 16 de Setembro, o seguinte:
