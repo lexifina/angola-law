@@ -1,0 +1,7 @@
+O Presidente da República, JOÃO MANUEL GONÇALVES LOURENÇO.
+
+ANEXO
+
+TABELA DE ÍNDICES E DE VENCIMENTOS BASE DAS FORÇAS ARMADAS ANGOLANAS
+
+(a que se refere o artigo 1.º)O Presidente da República, JOÃO MANUEL GONÇALVES LOURENÇO.
