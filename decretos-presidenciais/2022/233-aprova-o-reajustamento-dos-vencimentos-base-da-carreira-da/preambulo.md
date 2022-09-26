@@ -1,0 +1,3 @@
+Convindo reajustar os vencimentos-base da Carreira da Polícia Nacional de Angola: Havendo a necessidade de serem observados os princípios da igualdade salarial e da equidade, interna e externa, em todas as Carreiras do Regime Geral e Especial da Administração Pública, com base no Decreto Legislativo Presidencial n.º 3/22, de 12 de Maio - sobre a Estrutura Indiciária das Tabelas Salariais e dos Subsídios ou Suplementos Remuneratórios da Função Pública:
+
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
