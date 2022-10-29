@@ -1,0 +1,3 @@
+Considerando que o processo de reestruturação da organização do Executivo em curso, decorrente do novo mandato, recomenda que se proceda a um ajustamento do órgão competente para superintender a ANAGERO em conformidade com o seu enquadramento institucional na estrutura da Administração Pública: Havendo a necessidade de se continuar a capitalizar a gestão e a utilização mais racional dos recursos turísticos existentes na Bacia do Okavango, bem como assegurar o alcance das metas preconizadas no Subsector do Ecoturismo:
+
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República, o seguinte:
