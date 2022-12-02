@@ -1,0 +1,3 @@
+Havendo a necessidade de se assegurar a elaboração da Conta Geral do Estado do Exercício Financeiro de 2022, em harmonia com o disposto no artigo 58.º da Lei n.º 15/10, de 14 de Julho - Lei-Quadro do Orçamento Geral do Estado;
+
+Em conformidade com os poderes delegados pelo Presidente da República, nos termos do artigo 137.º da Constituição da República de Angola, conjugado com o n.º 1 do artigo 77.º da Lei n.º 15/10, de 14 de Julho - Lei- Quadro do Orçamento Geral do Estado, e as alíneas b) e n) do Artigo 2.º do Decreto Presidencial n.º 264/20, de 14 de Outubro, que aprova o Estatuto Orgânico do Ministério das Finanças, determino:
