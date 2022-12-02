@@ -1,0 +1,3 @@
+Havendo a necessidade de se proceder à extinção e liquidação da Empresa Pública denominada CAFANGOL-U.E.E. - Empresa de Rebenefício e Exportação de Café de Angola, constituída ao abrigo do Decreto n.º 84/83, de 13 de Maio, em virtude da mesma ter deixado de cumprir o seu objecto social, consequentemente, revelando não existirem razões estratégicas para a sua manutenção no Sector Empresarial Público:
+
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, conjugados com o n.º 3 do artigo 60.º da Lei n.º 11/13, de 3 de Setembro - Lei de Bases do Sector Empresarial Público, o seguinte:
