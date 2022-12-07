@@ -1,0 +1,3 @@
+O Decreto Legislativo Presidencial n.º 9/22, de 16 de Setembro, aprovou um novo Regime de Organização e Funcionamento dos Órgãos Auxiliares do Presidente da República, criando o Ministério da Agricultura e Florestas; Havendo a necessidade de se definir a orgânica e o funcionamento do Ministério da Agricultura e Florestas, dotando-o de maior capacidade institucional e de um modelo organizacional mais flexível e moderno, com vista a alcançar os objectivos e metas preconizadas pelo Sector;
+
+O Presidente da República decreta, nos termos da alínea g) do artigo 120.º e do n.º 4 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
