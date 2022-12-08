@@ -1,0 +1,3 @@
+Considerando a necessidade de se actualizar a lista dos trabalhos proibidos ou condicionados a menores, tendo em conta que estes só podem ser parte de Contratos de Trabalho para o exercício de actividades que não envolvam grande esforço físico e que não sejam susceptíveis de prejudicar a sua saúde e o seu desenvolvimento físico e mental para que lhes sejam garantidas condições de aprendizagem e de formação: Atendendo o disposto na alínea d) do artigo 3.º e no artigo 4.º da Convenção 182 da OIT e no n.º 3 do artigo 256.º da Lei n.º 7/15, de 15 de Junho - Lei Geral do Trabalho:
+
+O Presidente da República decreta, nos termos da alínea m) do artigo 120.º dos n.os 1 e 4 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
