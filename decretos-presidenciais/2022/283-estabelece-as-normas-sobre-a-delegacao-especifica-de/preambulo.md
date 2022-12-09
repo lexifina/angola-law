@@ -1,0 +1,3 @@
+Considerando que a eficiência e a eficácia da actividade do Executivo reflectida na Política Geral do País e da Administração Pública, definida pelo Titular do Poder Executivo, exige na sua execução, mecanismos administrativos desconcentrados para a sua concretização: Havendo a necessidade de articular os procedimentos de coordenação e assegurar a relação institucional entre o Poder Executivo e o Poder Legislativo no domínio da produção e tramitação legislativa:
+
+O Presidente da República decreta, nos termos das disposições combinadas do artigo 137.º e da alínea m) do artigo 120.º e do n.º 4 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
