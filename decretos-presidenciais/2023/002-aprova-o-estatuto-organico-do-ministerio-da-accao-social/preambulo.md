@@ -1,0 +1,3 @@
+Havendo a necessidade de se proceder à adequação do Estatuto Orgânico do Ministério da Acção Social, Família e Promoção da Mulher, em conformidade com o paradigma definido pelo Decreto Legislativo Presidencial n.º 9/22, de 16 de Setembro, que aprova a Organização e o Funcionamento dos Órgãos Auxiliares do Presidente da República, dotando-o de estruturas adequadas para o alcance do progresso nacional, bem-estar social e a melhoria das condições de vida;
+
+O Presidente da República decreta, nos termos da alínea g) do artigo 120.º e do n.º 4 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
