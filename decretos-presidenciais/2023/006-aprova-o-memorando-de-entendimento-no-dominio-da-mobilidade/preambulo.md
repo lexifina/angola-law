@@ -1,0 +1,3 @@
+Considerando que a República de Angola pretende desenvolver, com o Governo da República Árabe do Egipto, cooperação no domínio da Mobilidade Juvenil: Havendo a necessidade de estabelecer, com o Governo da República Árabe do Egipto, um Memorando de Entendimento sobre a Mobilidade Juvenil, em conformidade com os entendimentos bilaterais alcançados entre os dois Estados: Atendendo o disposto na Lei n.º 4/11, de 14 de Janeiro, sobre os Tratados Internacionais:
+
+O Presidente da República decreta, nos termos da alínea c) do artigo 121.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
