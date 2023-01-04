@@ -1,0 +1,3 @@
+Considerando as relações de cooperação existentes entre a República de Angola e a República do Congo, baseadas no respeito mútuo, e nos princípios e objectivos da Carta das Nações Unidas: Havendo a necessidade de estabelecer o quadro jurídico-legal para facilitar a mobilidade dos cidadãos nacionais de cada um dos Países, mediante a isenção recíproca de vistos de entrada para os portadores de passaportes diplomáticos e de serviço: Atendendo o disposto na Lei n.º 4/11, de 14 de Janeiro, sobre os Tratados Internacionais:
+
+O Presidente da República decreta, nos termos da alínea c) do artigo 121.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
