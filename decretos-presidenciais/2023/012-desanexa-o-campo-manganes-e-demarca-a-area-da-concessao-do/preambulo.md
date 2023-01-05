@@ -1,0 +1,3 @@
+Considerando que o Campo Manganês é parte da Concessão do Bloco 18/15, localizada a Sul do Bloco 17 e atribuída à Concessionária Nacional, nos termos do Decreto Presidencial n.º 5/16, de 6 de Janeiro: Tendo em conta que o Bloco 18/15 não dispõem de infra-estruturas que permitam o desenvolvimento económico do Campo Manganês: Havendo a necessidade de se desenvolver os recursos petrolíferos do referido Campo, por meio da utilização das infra-estruturas existentes nos blocos adjacentes: Atendendo o disposto no artigo 50.º da Lei n.º 10/04, de 12 de Novembro - Lei das Actividades Petrolíferas:
+
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
