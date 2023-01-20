@@ -1,0 +1,3 @@
+O Decreto Presidencial n.º 143/15, de 30 de Junho, concede à Concessionária Nacional os direitos mineiros para desenvolver e produzir hidrocarbonetos gasosos na área de concessão do Bloco 3/15 - ALG:
+A Concessionária Nacional identificou novos projectos de aproveitamento e monetização de gás que passam pela concentração numa única concessão das diversas zonas marítimas de Angola com potencial de gás natural e requereu a extinção da concessão: Atendendo o disposto no artigo 52.º da Lei n.º 10/04, de 12 de Novembro - Lei das Actividades Petrolíferas:
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
