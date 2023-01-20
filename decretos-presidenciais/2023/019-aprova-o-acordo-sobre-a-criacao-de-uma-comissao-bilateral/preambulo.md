@@ -1,0 +1,3 @@
+Considerando as relações de cooperação existentes entre a República de Angola e a República do Senegal, baseadas no respeito mútuo, nos princípios de igualdade e reciprocidade entre as Partes: Desejosos em criar um mecanismo de consulta entre as Partes que permita e facilite o desenvolvimento das relações bilaterais e a cooperação sobre assuntos internacionais de acordo com os princípios da Carta das Nações Unidas e as normas universalmente aceites do Direito Internacional: Atendendo o disposto na alínea b) do artigo 5.º da Lei n.º 4/11, de 14 de Janeiro, sobre os Tratados Internacionais:
+
+O Presidente da República decreta, nos termos da alínea c) do artigo 121.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
