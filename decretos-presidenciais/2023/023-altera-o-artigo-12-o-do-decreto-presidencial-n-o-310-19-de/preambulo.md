@@ -1,0 +1,2 @@
+Considerando que o Decreto Presidencial n.º 310/19, de 23 de Outubro, determina que as agendas das reuniões do Grupo Técnico de Apoio à Comissão para a Política Social do Conselho de Ministros são estabelecidas em função da agenda da Comissão para a Política Social: Havendo a necessidade de se alterar a periodicidade das reuniões do referido Grupo Técnico, conferindo-lhe uma melhor funcionalidade:
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
