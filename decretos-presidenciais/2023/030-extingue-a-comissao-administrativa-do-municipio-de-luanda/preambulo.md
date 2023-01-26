@@ -1,0 +1,3 @@
+Considerando que a experiência prática resultante da criação e implementação da Comissão Administrativa ao nível do Município de Luanda não tem garantido a desejável harmonia na gestão do referido Município: Havendo a necessidade de se garantir a estabilidade da acção governativa e clarificar as competências dos órgãos e serviços que intervêm na Administração do Município de Luanda, à luz das normas sobre organização e funcionamento dos Órgãos da Administração Local do Estado:
+
+O Presidente da República decreta, nos termos da alínea m) do artigo 120.º e do n.º 4 do artigo 125.º, ambos da Constituição da República de Angola, conjugado com o n.º 1 do artigo 10.º da Lei n.º 15/16, de 12 de Setembro, o seguinte:
