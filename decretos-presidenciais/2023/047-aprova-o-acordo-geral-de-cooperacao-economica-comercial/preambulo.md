@@ -1,0 +1,3 @@
+Considerando as relações de cooperação existentes entre a República de Angola e a República do Burundi, baseadas no respeito mútuo, nos princípios e objectivos da Carta das Nações Unidas: Considerando ainda a necessidade de criar um quadro jurídico para regular e consolidar, cada vez mais, as relações de amizade e de cooperação bilateral existentes entre os dois Estados: Tendo em conta a importância que a República de Angola atribui aos Tratados Internacionais como instrumento de aproximação e entendimento entre Governos e Povos:
+
+O Presidente da República decreta, nos termos da alínea c) do artigo 121.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
