@@ -1,0 +1,3 @@
+Considerando as alterações introduzidas pelo Decreto Legislativo Presidencial n.º 9/22, de 16 de Setembro, sobre a Organização e o Funcionamento dos Órgãos Auxiliares do Presidente da República, e a Directiva do Comandante-Em-Chefe das Forças Armadas Angolanas sobre a Reestruturação, Redimensionamento e Reequipamento do Sector da Defesa Nacional: Havendo a necessidade de se adequar a orgânica do Ministério da Defesa Nacional, Antigos Combatentes e Veteranos da Pátria à nova estrutura dos serviços da Administração Central do Estado:
+
+O Presidente da República decreta, nos termos da alínea g) do artigo 120.º e do n.º 4 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
