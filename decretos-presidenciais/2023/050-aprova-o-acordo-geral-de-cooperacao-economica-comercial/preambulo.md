@@ -1,0 +1,2 @@
+Considerando o desejo de consolidar e reforçar as relações de amizade e de cooperação existentes entre a República de Angola e a República Bolivariana da Venezuela: Havendo a necessidade de se criar uma base de cooperação nos domínios económico, comercial, científico, técnico e cultural, de acordo com as normas e princípios do Direito Internacional e da legislação de ambos os Países:
+O Presidente da República decreta, nos termos da alínea c) do artigo 121.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
