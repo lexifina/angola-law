@@ -1,0 +1,3 @@
+Havendo a necessidade de se adequar a estrutura orgânica do Instituto Nacional de Emprego e Formação Profissional ao Sistema Nacional de Qualificações, e considerando os desafios que se colocam nos domínios de emprego e formação profissional: Atendendo às alterações introduzidas pela Lei n.º 18/21, de 16 de Agosto - Lei de Revisão Constitucional, conjugado com o artigo 18.º do Decreto Legislativo Presidencial n.º 2/20, de 19 de Fevereiro:
+
+O Presidente da República decreta, nos termos da alínea m) do artigo 120.º e do n.º 4 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
