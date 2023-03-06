@@ -1,0 +1,3 @@
+Havendo a necessidade de se melhorar a coordenação de todas as iniciativas públicas e privadas que visam a redução dos níveis de desemprego e tendo em conta que existe actualmente uma sobreposição de atribuições entre o Órgão de Superintendência e o Instituto Nacional de Emprego e Formação Profissional; Considerando o disposto nos n.os 1 e 2 do artigo 36.º do Decreto Legislativo Presidencial n.º 9/22, de 16 de Setembro, que aprova o Regime de Organização e Funcionamento dos Órgãos Auxiliares do Presidente da República;
+
+O Presidente da República decreta, nos termos da alínea g) do artigo 120.º e do n.º 4 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
