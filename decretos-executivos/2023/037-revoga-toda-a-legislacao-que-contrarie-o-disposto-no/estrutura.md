@@ -1,0 +1,8 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-005)
+- SECÇÃO I OBJECTO, ÂMBITO E GRUPO TÉCNICO (antes do art-005)
+- SECÇÃO II PRINCÍPIOS E ATRIBUIÇÕES (antes do anexo/art-003)
+- CAPÍTULO II ORGANIZAÇÃO (antes do anexo/art-005)
+- SECÇÃO I ORGANIZAÇÃO EM GERAL (antes do anexo/art-005)
+- SECÇÃO II ORGANIZAÇÃO EM ESPECIAL (antes do anexo/art-006)
+- CAPÍTULO III TRAMITAÇÃO PROCESSUAL (antes do anexo/art-011)
+- CAPÍTULO IV DISPOSIÇÕES FINAIS (antes do anexo/art-022)
