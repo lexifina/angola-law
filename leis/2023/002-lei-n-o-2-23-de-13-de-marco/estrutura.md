@@ -1,0 +1,8 @@
+- CAPÍTULO! (antes do art-001)
+- CAPÍTULO II (antes do art-004)
+- CAPÍTULO III (antes do art-005)
+- CAPÍTULO IV (antes do art-008)
+- CAPÍTULO V (antes do art-010)
+- parte do Presidente da República, enquanto Titular do Poder (antes do art-012)
+- CAPÍTULO VI (antes do art-015)
+- CAPÍTULO VII (antes do art-026)
