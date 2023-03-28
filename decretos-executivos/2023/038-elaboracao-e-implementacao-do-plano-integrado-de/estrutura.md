@@ -1,0 +1,4 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-003)
+- CAPÍTULO II ORGANIZAÇÃO (antes do anexo/art-002)
+- CAPÍTULO III FUNCIONAMENTO (antes do anexo/art-006)
+- CAPÍTULO IV DISPOSIÇÕES FINAIS (antes do anexo/art-012)
