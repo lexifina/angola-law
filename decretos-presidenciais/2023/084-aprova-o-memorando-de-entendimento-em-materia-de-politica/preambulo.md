@@ -1,0 +1,3 @@
+Considerando as excelentes relações de cooperação existentes entre a República de Angola e o Reino de Espanha, baseadas no respeito mútuo, nos princípios e objectivos da Carta das Nações Unidas: Havendo a necessidade de reforçar a cooperação institucional em matérias de política industrial, mediante o intercâmbio de informações e conhecimento, materializáveis através de programas, projectos e acções concretas identificadas pelas Partes: Atendendo o disposto na Lei n.º 4/11, de 14 de Janeiro, sobre os Tratados Internacionais:
+
+O Presidente da República decreta, nos termos da alínea c) do artigo 121.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
