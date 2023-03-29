@@ -1,0 +1,3 @@
+Considerando a necessidade de se observar o disposto no artigo 133.º da Lei n.º 26/22, de 22 de Agosto - Lei de Bases da Função Publica: Tendo em conta que esta previsão legal visa promover o bem-estar profissional e social do pessoal identificado na Lei acima referida, que se encontram numa situação de precariedade de vínculo jurídico-laboral na Função Pública, garantindo a estabilidade no emprego, zelando pela motivação e contínuo desenvolvimento profissional:
+
+O Presidente da República decreta, nos termos do disposto na alínea m) do artigo 120.º e do n.º 4 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
