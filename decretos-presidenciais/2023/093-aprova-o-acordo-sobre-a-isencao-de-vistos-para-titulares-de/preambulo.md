@@ -1,0 +1,3 @@
+Considerando a necessidade de se consolidar, cada vez mais, as relações de amizade e de cooperação existentes entre a República de Angola e a República da Índia: Tendo em conta que o Acordo sobre Isenção de Vistos para Titulares de Passaportes Diplomáticos e de Serviço ou Oficial, entre o Governo da República de Angola e o Governo da República da Índia, constitui um instrumento jurídico de grande importância para o aprofundamento das relações de cooperação bilaterais entre os respectivos Países: Atendendo o disposto na Lei n.º 4/11, de 14 de Janeiro, sobre os Tratados Internacionais:
+
+O Presidente da República decreta, nos termos da alínea c) do artigo 121.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
