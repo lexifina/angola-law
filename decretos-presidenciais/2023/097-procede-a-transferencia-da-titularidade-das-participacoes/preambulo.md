@@ -1,0 +1,3 @@
+Considerando que, através do Decreto Presidencial n.º 258/22, de 28 de Outubro, foi apropriada, por via da nacionalização, a participação social detida pela LL International Holding BV no capital social da Sociedade Mineira de Catoca, Limitada, correspondente a 18% do capital social; Havendo a necessidade de se proceder à regulação jurídica da titularidade da participação social detida pelo Estado na Sociedade Mineira de Catoca, Limitada;
+
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, conjugados com o n.º 3 do artigo 13.º da Lei n.º 13/22, de 25 de Maio - Lei da Apropriação Pública, o seguinte:
