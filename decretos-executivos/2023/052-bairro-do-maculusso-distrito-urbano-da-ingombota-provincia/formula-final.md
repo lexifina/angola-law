@@ -1,0 +1,3 @@
+Publique-se.
+Luanda, aos 19 de Abril de 2023.
+O Ministro, Filipe Silvino de Pina Zau.
