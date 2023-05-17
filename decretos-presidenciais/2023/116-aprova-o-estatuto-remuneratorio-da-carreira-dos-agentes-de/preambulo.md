@@ -1,0 +1,3 @@
+Havendo a necessidade de se ajustar a Tabela Salarial Indiciária de Docentes, Educadores de Infância, Técnicos Pedagógicos e Especialistas da Educação, bem como a respectiva Tabela de Subsídios ou Suplementos Remuneratórios constantes do Estatuto Remuneratório da Carreira dos Agentes de Educação, aprovado pelo Decreto Presidencial n.º 129/22, de 7 de Junho: Atendendo o disposto no n.º 2 do artigo 95.º da Lei n.º 17/16, de 7 de Outubro:
+
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
