@@ -1,0 +1,5 @@
+Havendo a necessidade de se adequar a regulamentação das Sociedades de Microcrédito e Cooperativas de Crédito, visando simplificar os requisitos mínimos de constituição e funcionamento destas Instituições, por força do disposto no artigo 4.º do Regulamento das Sociedades de Microcrédito e Operadores de Microcrédito, aprovado pelo Decreto Presidencial n.º 89/23, de 31 de Março, e no artigo 6.º do Regulamento das Sociedades Cooperativas de Crédito, aprvado pelo Decreto Presidencial n.º 91/23, de 5 de Abril, conjugado com o artigo 100.º da Lei n.º 14/21, de 19 de Maio - Lei do Regime Geral das Instituições Financeiras, bem como o registo dos Operadores de Microcrédito:
+
+- Nos termos do disposto nas alíneas d) e h) do n.º 3 do artigo 7.º da Lei n.º 14/21, de 19 de Maio - Lei do Regime Geral das Instituições Financeiras, da alínea f) do n.º 1 do artigo 31.º e do artigo 98.º, ambos da Lei n.º 24/21, de 18 de Outubro - Lei do Banco Nacional de Angola, determino:
+
+CAPÍTULO I DISPOSIÇÕES GERAIS
