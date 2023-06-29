@@ -1,0 +1,5 @@
+- CAPÍTULO I DEFINIÇÕES E DISPOSIÇÕES GERAIS (antes do art-004)
+- CAPÍTULO II PROCESSO DE CONTRAVENÇÕES (antes do anexo/art-005)
+- CAPÍTULO III CONTRAVENÇÕES E SANÇÕES (antes do anexo/art-025)
+- CAPÍTULO IV DISPENSA OU REDUÇÃO DA MULTA EM PROCESSOS DE CONTRAVENÇÃO (antes do anexo/art-035)
+- CAPÍTULO V RECURSOS (antes do anexo/art-040)
