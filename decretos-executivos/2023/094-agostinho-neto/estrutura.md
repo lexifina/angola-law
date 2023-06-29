@@ -1,0 +1,7 @@
+- CAPÍTULO II ESPAÇOS DO MEMORIAL (antes do art-002)
+- CAPÍTULO III ACESSO E UTILIZAÇÃO DOS ESPAÇOS DO MEMORIAL (antes do art-014)
+- SECÇÃO I ACESSO AOS ESPAÇOS (antes do art-014)
+- SECÇÃO II CEDÊNCIA DOS ESPAÇOS (antes do art-018)
+- SECÇÃO III UTILIZAÇÃO DOS ESPAÇOS (antes do art-023)
+- SECÇÃO IV SANÇÕES APLICÁVEIS (antes do art-030)
+- CAPÍTULO IV DISPOSIÇÕES FINAIS (antes do art-033)
