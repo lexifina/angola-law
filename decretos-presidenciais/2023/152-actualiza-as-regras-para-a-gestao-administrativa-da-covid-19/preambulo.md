@@ -1,0 +1,3 @@
+Considerando a evolução favorável da situação epidemiológica da COVID-19 no País, com a redução significativa dos casos activos, dos óbitos e das hospitalizações: Visando dar continuidade ao processo de retoma das actividades económicas, sociais e culturais, respeitando as Medidas de Prevenção e Controlo da COVID-19: Tendo em conta a recomendação da Organização Mundial da Saúde de manter a vigilância sanitária:
+
+O Presidente da República decreta, nos termos da alínea m) do artigo 120.º e do n.º 4 do artigo 125.º, ambos da Constituição da República de Angola, conjugados com os artigos 5.º e 19.º da Lei n.º 5/87, de 23 de Fevereiro, e com o n.º 1 do artigo 4.º da Lei n.º 28/03, de 7 de Novembro, com as alterações introduzidas pela Lei n.º 14/20, de 22 de Maio, o seguinte:
