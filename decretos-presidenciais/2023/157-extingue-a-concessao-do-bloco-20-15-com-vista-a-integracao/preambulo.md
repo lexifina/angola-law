@@ -1,0 +1,2 @@
+O Decreto Presidencial n.º 212/15, de 2 de Dezembro, outorga à Concessionária Nacional uma Concessão exclusiva para o exercício dos direitos mineiros de pesquisa, prospecção, avaliação, desenvolvimento e produção de hidrocarbonetos líquidos e gasosos na Área de Concessão do Bloco 20/15. Havendo a necessidade de extinguir a Concessão do Bloco 20/15, com vista à integração da sua área no Bloco 20/11:
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
