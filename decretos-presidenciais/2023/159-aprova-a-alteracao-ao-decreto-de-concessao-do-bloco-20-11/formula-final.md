@@ -1,0 +1,19 @@
+Luanda, aos 20 de Julho de 2023.
+O Presidente da República, JOÃO MANUEL GONÇALVES LOURENÇO.
+ANEXO A
+Descrição da Área do Contrato
+ANEXO B DESCRIÇÃO DA ÁREA DA CONCESSÃO DO BLOCO 20/11
+1. A Área da Concessão apresentada no Anexo B é a descrita no número seguinte, definidas pelos pontos de 1 a 16.
+2. Começando com o ponto de intercepção entre o Paralelo 9º 15’ 04.44’’ S e o Meridiano 12º 04’ 49.28’’ E, temos o ponto 1 com as Coordenadas de Latitude 9º 15’ 04.44’’ S e Longitude 12º 04’ 49.28’’ E. Partindo deste ponto para a direção Este, até interceptar o Paralelo 9º 15’ 04.46’’ S e o Meridiano 12º 39’ 49.32’’E, temos o ponto 2 com as Coordenadas de Latitude 9º 15’ 04.46’’ S e Longitude 12º 39’ 49.32’’ E. Seguindo o Meridiano 12º 39’49.30’’ E em direcção Sul até interceptar o Paralelo 9º 48’ 30.28’’S, temos o ponto 3 com as Coordenadas de Latitude 9º 48’ 30.28’’ S e Longitude 12º 39’ 49.30’’E.
+
+Partindo deste ponto para a direção Sul, até interceptar o Paralelo 10º 05’ 04.19’’ S e o Meridiano 12º 39’ 49.29’’ E, temos o ponto 4 com as Coordenadas de Latitude 10º 05’ 04.19’’ S e Longitude 12º 39’ 49.29’’ E. Partindo deste ponto para a direção Este, até interceptar o Paralelo 10º 05’ 04.20’’ S e o Meridiano 12º 54’ 49.31’’ E, temos o ponto 5 com as Coordenadas de Latitude 10º 05’ 04.20’’ S e Longitude 12º 54’ 49.31’’ E. Partindo deste ponto para a direção Sul, até interceptar o Paralelo 10º 25’ 04.09’’ S e o Meridiano 12º 54’ 49.30’’ E, temos o ponto 6 com as Coordenadas de Latitude 10o 25’ 04.09’’ S e Longitude 12o 54’ 49.30’’ E. Seguindo o Paralelo 10o 25’ 04.09’’ S em direcção Este, até interceptar o Meridiano 12o 59’ 49.30’’ E, temos o ponto 7 com as Coordenadas de Latitude 10º 25’ 04.09’’ S e Longitude 12º 59’ 49.30’’ E.
+
+Partindo deste ponto para a direcção Sul, até interceptar o Paralelo 10º 30’ 04.06’’ S e o Meridiano 12º 59’ 49.30’’ E, temos o ponto 8 com as Coordenadas de Latitude 10º 30’ 04.06’’ S e Longitude 12º 59’ 49.30’’ E. Partindo deste ponto para a direção Oeste, até interceptar o Paralelo 10º 30’ 04.04’’ S e o Meridiano 12º 09’ 49.24’’ E, temos o ponto 9 com as Coordenadas de Latitude 10º 30’ 04.04’’S e Longitude 12º 09’ 49.24’’ E. Partindo deste ponto para a direcção Norte, até interceptar o Paralelo 9º 48’ 30.26’’ S e o Meridiano 12º 09’ 49.26’’ E, temos o temos o ponto 10 com as Coordenadas de Latitude 9º 48’ 30.26’’ S e Longitude 12º 09’ 49.26’’ E. Partindo deste ponto para a direcção Norte, até interceptar o Paralelo 9º 45’ 04.28’’S e o Meridiano 12º 09’ 49.27’’ E, temos o ponto 11 com as Coordenadas de Latitude 9º 45’ 04.28’’ S e Longitude 12º 09’ 49.27’’E. Seguindo o Paralelo 9º 45’ 04.28’’ S em direcção Oeste, até interceptar o Meridiano 12º 04’ 49.26’’ E, temos o ponto 12 com as Coordenadas de Latitude 9o 45’ 04.28’’ S e Longitude 12º 04’ 49.26’’ E.
+
+Seguindo o Meridiano 12º 04’ 49.26’’ E em direcção Norte, até interceptar o Paralelo 9º 40’ 04.31’’ S, temos o ponto 13 com as Coordenadas de Latitude 9o 40’ 04.31’’ S e Longitude 12º 04’ 49.26’’E.
+
+Partindo este ponto para a direcção Oeste, até interceptar o Paralelo 9º 40’ 04.30’’ S e o Meridiano 11º 59’ 49.26’’ E, temos o ponto 14 com as Coordenadas de Latitude Paralelo 9º 40’ 04.30’’ S e Longitude 11º 59’ 49.26’’ E. Partindo deste ponto para a direção Norte, até interceptar o Paralelo 9º 20’ 04.41’’ S e o Meridiano 11º 59’ 49.27’’ E, temos o ponto 15 com as Coordenadas de Latitude 9º 20’ 04.41’’ S e Longitude 11º 59’ 49.27’’E.
+
+Partindo deste ponto para a direcção Este, até interceptar o Paralelo 9º 20’ 04.42’’ S e o Meridiano 12º 04’ 49.27’’ E, temos o ponto 16 com as Coordenadas de Latitude 9º 20’ 04.42’’ S e Longitude 12º 04’ 49.27’’ E. Finalmente deste ponto segue-se para a direcção Norte, até atingir o ponto 1.
+3. As coordenadas acima citadas referem-se ao Datum RSAO13.
+O Presidente da República, JOÃO MANUEL GONÇALVES LOURENÇO.
