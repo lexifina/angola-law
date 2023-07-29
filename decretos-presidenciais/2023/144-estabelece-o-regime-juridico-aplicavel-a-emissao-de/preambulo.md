@@ -1,0 +1,5 @@
+Considerando que as razões que fundamentaram a aprovação do Regime Jurídico da Auto- Facturação se mantêm, na medida em que o Sector Informal continua a exercer um papel significativo na economia nacional, e as dificuldades dos operadores do circuito formal em adquirir a totalidade dos bens e serviços para o exercício da sua actividade dentro do respectivo circuito se mantêm, e demandam a continuidade da vigência de um Regime de Auto-Facturação: Havendo a necessidade de se garantir a continuidade da vigência do Regime Jurídico da Auto- Facturação, de forma a possibilitar a redução dos níveis e segmentos de informalidade, integrando, no segmento formal da economia nacional, sectores económicos e sociais cruciais, bem como facilitar a comprovação dos custos que os operadores económicos suportam nas transações comerciais dos respectivos bens e serviços, bem como de se introduzir alterações ligeiras ao mesmo:
+
+O Presidente da República decreta, nos termos da alínea m) do artigo 120.º e do n.º 4 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
+
+REGIME JURÍDICO DA AUTO-FACTURAÇÃO CAPÍTULO I DISPOSIÇÕES GERAIS
