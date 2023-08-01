@@ -1,0 +1,3 @@
+Considerando que a Lei n.º 32/20, de 12 de Agosto, que altera a Lei n.º 17/16, de 7 de Outubro - Lei de Bases do Sistema de Educação, prevê os princípios, os objectivos gerais e específicos do Subsistema de Ensino Geral: Convindo estabelecer os princípios orientadores da organização do Subsistema de Ensino Geral, da organização e gestão escolar, bem como da gestão curricular do Ensino Primário e do I e II Ciclos do Ensino Secundário, nos termos da Lei n.º 32/20, de 12 de Agosto, que altera a Lei n.º 17/16, de 7 de Outubro - Lei de Bases do Sistema de Educação e Ensino:
+
+O Presidente da República decreta, nos termos da alínea m) do artigo 120.º e do n.º 4 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
