@@ -1,0 +1,4 @@
+- CAPÍTULO II CRÉDITO À HABITAÇÃO (antes do art-006)
+- CAPÍTULO III CRÉDITO À CONSTRUÇÃO (antes do art-008)
+- CAPÍTULO IV RESERVAS OBRIGATÓRIAS (antes do art-010)
+- CAPÍTULO V DISPOSIÇÕES FINAIS (antes do art-012)
