@@ -1,0 +1,7 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-004)
+- CAPÍTULO II MODALIDADES, CATEGORIAS E CRITÉRIOS DO PRÉMIO (antes do anexo/art-005)
+- CAPÍTULO III ESPECIFICAÇÃO E PREMIAÇÃO (antes do anexo/art-008)
+- CAPÍTULO IV TERMOS E CONDIÇÕES (antes do anexo/art-010)
+- CAPÍTULO V JÚRI (antes do anexo/art-016)
+- CAPÍTULO VI ATRIBUIÇÃO E DIVULGAÇÃO (antes do anexo/art-023)
+- CAPÍTULO VII DISPOSIÇÕES FINAIS (antes do anexo/art-026)
