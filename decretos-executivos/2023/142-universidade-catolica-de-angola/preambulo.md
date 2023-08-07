@@ -1,0 +1,5 @@
+Considerando que, no âmbito do Programa UNIÃO, foi criado na Universidade Católica de Angola o Curso de Especialização em Gestão do Ensino Superior, bem como aprovado o respectivo Plano de Estudos, por via do Decreto Executivo n.º 108/22, de 16 de Fevereiro;
+
+Tendo em conta que o relatório e a avaliação da 1.ª Edição do curso acima referido, realizada no Ano Académico 2021/2022, recomendaram a realização de alguns ajustes ao seu Plano de Estudos, urge proceder às alterações pontuais ao conteúdo programático do Curso de Especialização em Gestão do Ensino Superior da Universidade Católica de Angola;
+
+Em conformidade com os poderes delegados pelo Presidente da República, nos termos do artigo 137.º da Constituição da República de Angola, e de acordo com o Ponto n.º 3 do Despacho Presidencial n.º 289/17, de 13 de Outubro, e com a alínea e) do artigo 19.º do Decreto Presidencial n.º 310/20, de 7 de Dezembro, conjugado com o disposto no n.º 1 do artigo 34.º do Decreto Executivo n.º 337/22, de 10 de Agosto, determino:
