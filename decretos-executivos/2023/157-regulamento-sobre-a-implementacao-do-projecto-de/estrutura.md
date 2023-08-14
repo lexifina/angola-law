@@ -1,0 +1,7 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-003)
+- CAPÍTULO II ORGANIZAÇÃO EM GERAL (antes do anexo/art-003)
+- SECÇÃO I ÓRGÃOS DE COORDENAÇÃO (antes do anexo/art-003)
+- SECÇÃO II COMITÉ DIRECTIVO (antes do anexo/art-005)
+- SECÇÃO III COMITÉ TÉCNICO-OPERACIONAL (antes do anexo/art-009)
+- SECÇÃO IV UNIDADE DE IMPLEMENTAÇÃO DO PROJECTO (antes do anexo/art-013)
+- CAPÍTULO III COORDENADORES DAS UNIDADES REGIONAIS (antes do anexo/art-020)
