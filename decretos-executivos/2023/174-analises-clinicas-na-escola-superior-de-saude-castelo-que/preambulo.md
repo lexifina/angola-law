@@ -1,0 +1,5 @@
+Considerando que a Escola Superior de Saúde Castelo é uma Instituição de Ensino Superior Privada, criada pelo Decreto Presidencial n.º 97/18, de 19 de Abril, que está vocacionada para desenvolver acções de formação académica, de investigação científica e de extensão universitária na área das Ciências da Saúde;
+
+Considerando que, após apreciação do processo documental inerente à criação de Curso de Licenciatura e consequente vistoria às instalações da Escola Superior de Saúde Castelo, constatou-se que esta Instituição de Ensino Superior preenche os pressupostos legais para ministrar cursos de licenciatura.
+
+Em conformidade com os poderes delegados pelo Presidente da República, nos termos do artigo 137.º da Constituição da República de Angola, e de acordo com o n.º 3 do Despacho Presidencial n.º 289/17, de 13 de Outubro, e com a alínea e) do artigo 19.º do Decreto Presidencial n.º 310/20, de 7 de Dezembro, conjugado com o disposto no artigo 20.º do Decreto Executivo n.º 337/22, de 10 de Agosto, determino:
