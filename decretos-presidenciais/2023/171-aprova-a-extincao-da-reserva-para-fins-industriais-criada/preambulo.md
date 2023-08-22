@@ -1,0 +1,3 @@
+Tendo em conta a estratégia do Executivo para o desenvolvimento socioeconómico da Província de Cabinda, alicerçada na construção de Aeroporto Internacional na referida província para atender ao aumento do tráfego: Havendo a necessidade de constituição de uma reserva fundiária para a efectivação da referida construção, incluindo as respectivas áreas de protecção e expansão:
+
+O Presidente da República decreta, nos termos da alínea m) do artigo 120.º e do n.º 4 do artigo 125.º, ambos da Constituição da República de Angola, conjugados com os n.os 2 e 6 do artigo 27.º da Lei n.º 9/04, de 9 de Novembro, e a alínea g) do artigo 27.º do Decreto n.º 58/07, de 13 de Julho, o seguinte:
