@@ -1,0 +1,3 @@
+Havendo a necessidade de se alterar o procedimento para a construção e exploração de postos de abastecimento de combustíveis, em conformidade com as medidas definidas no Acto n.º 14 do Projecto SIMPLIFICA 2.0, aprovado, no âmbito da Reforma do Estado, pelo Decreto Presidencial n.º 182/22, de 22 de Julho; Atendendo o disposto na Lei n.º 28/11, de 1 de Setembro - Lei sobre a Refinação de Petróleo Bruto, Armazenamento, Transporte, Distribuição e Comercialização de Produtos Petrolíferos;
+
+O Presidente da República decreta, nos termos da alínea m) do artigo 120.º e n.º 4 do artigo 125.º da Constituição da República de Angola, o seguinte:
