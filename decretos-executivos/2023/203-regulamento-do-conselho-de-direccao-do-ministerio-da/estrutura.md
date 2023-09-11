@@ -1,0 +1,6 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-004)
+- CAPÍTULO II SECRETARIADO DO CONSELHO DE DIRECÇÃO (antes do anexo/art-007)
+- CAPÍTULO III REALIZAÇÃO DAS SESSÕES (antes do anexo/art-010)
+- SECÇÃO I PREPARAÇÃO DA REUNIÃO (antes do anexo/art-010)
+- SECÇÃO II REALIZAÇÃO DA REUNIÃO (antes do anexo/art-014)
+- CAPÍTULO IV DISPOSIÇÕES FINAIS (antes do anexo/art-020)
