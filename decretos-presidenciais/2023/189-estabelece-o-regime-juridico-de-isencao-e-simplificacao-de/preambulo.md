@@ -1,0 +1,3 @@
+Considerando que a Lei n.º 13/19, de 23 de Maio, sobre o Regime Jurídico dos Cidadãos Estrangeiros na República de Angola, determina que o Executivo pode estabelecer, unilateralmente, a isenção de vistos de entrada para estadias inferiores a 90 dias por ano: Havendo a imperiosa necessidade de se proceder à aprovação de um novo regime jurídico sobre isenção e simplificação dos procedimentos para concessão do visto de turismo: Atendendo as disposições combinadas do n.º 5 do artigo 14.º e do n.º 4 do artigo 51.º, ambos da Lei n.º 13/19, de 23 de Maio:
+
+O Presidente da República decreta, nos termos da alínea m) do artigo 120.º e do n.º 4 do artigo 125.º ambos da Constituição da República de Angola, o seguinte:
