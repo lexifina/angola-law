@@ -1,0 +1,6 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-005)
+- CAPÍTULO II ORGANIZAÇÃO E FUNCIONAMENTO (antes do anexo/art-004)
+- SECÇÃO I COMITÉ NACIONAL (antes do anexo/art-005)
+- SECÇÃO II COMITÉ PROVINCIAL (antes do anexo/art-012)
+- SECÇÃO III COMITÉS MUNICIPAIS (antes do anexo/art-014)
+- CAPÍTULO III DISPOSIÇÕES FINAIS (antes do anexo/art-016)
