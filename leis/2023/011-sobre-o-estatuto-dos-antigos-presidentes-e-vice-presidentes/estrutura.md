@@ -1,0 +1,4 @@
+- CAPÍTULO II Antigos Presidentes da República (antes do art-002)
+- CAPÍTULO III ANTIGOS VICE-PRESIDENTES DA REPÚBLICA (antes do art-005)
+- CAPÍTULO IV DISPOSIÇÕES COMUNS (antes do art-008)
+- CAPÍTULO V DISPOSIÇÕES FINAIS (antes do art-015)
