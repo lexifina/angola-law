@@ -1,0 +1,17 @@
+# Decreto Legislativo Presidencial n.º 7/23 de 20 de outubro
+
+Deduz o Prémio de Investimento de 40% em sede do Imposto sobre o Rendimento do Petróleo do Bloco 47.
+
+- Publicação: Diário da República Iª Série n.º 200 de 20 de Outubro de 2023 (Pág. 5555)
+- Entrada em vigor: 2023-10-20
+- Texto: LEX.AO, https://lex.ao/docs/presidente-da-republica/2023/decreto-legislativo-presidencial-n-o-7-23-de-20-de-outubro/
+- PDF do Diário da República (via LEX.AO): https://files.lex.ao/presidente-da-republica/2023/decreto-legislativo-presidencial-n-o-7-23-de-20-de-outubro/download/decreto-legislativo-presidencial-n-o-7-23-de-20-de-outubro_presidente-da-republica_lex-ao.pdf
+
+| Ficheiro | Disposição |
+| --- | --- |
+| [preambulo](preambulo.md) | O Decreto Presidencial n.º 57/19, de 18 de Fevereiro, concede à Concessionária Nacional os direitos mineiros para a pros |
+| [art-001](art-001.md) | Artigo 1.º (Objecto) |
+| [art-002](art-002.md) | Artigo 2.º (Prémio de Investimento) |
+| [art-003](art-003.md) | Artigo 3.º (Dúvidas e Omissões) |
+| [art-004](art-004.md) | Artigo 4.º (Entrada em Vigor) |
+| [formula-final](formula-final.md) | O Presidente da República, JOÃO MANUEL GONÇALVES LOURENÇO. |
