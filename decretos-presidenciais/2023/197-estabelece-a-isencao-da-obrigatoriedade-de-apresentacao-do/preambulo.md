@@ -1,0 +1,3 @@
+Considerando que, em certos países, a febre-amarela não constitui ameaça à saúde pública, nem têm o risco de transmissão da doença, mas mantêm relações de diversa natureza com o Estado Angolano: Havendo a necessidade de estabelecer medidas que, por um lado, visam a prevenção contra a febre-amarela e, por outro, a desburocratização da entrada e saída de cidadãos desses países:
+
+O Presidente da República decreta, nos termos da alínea m) do artigo 120.º e do n.º 4 do artigo 125.º, ambos da Constituição da República de Angola, conjugados com o artigo 10.º da Lei n.º 21-B/92, de 28 de Agosto, o seguinte:
