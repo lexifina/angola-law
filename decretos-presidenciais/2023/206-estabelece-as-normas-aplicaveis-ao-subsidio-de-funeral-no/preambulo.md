@@ -1,0 +1,4 @@
+O Sistema de Protecção Social Obrigatória das Forças Armadas Angolanas estabelece várias modalidades de protecção social do militar integrado no seu âmbito de aplicação, das quais se destaca a compensação de encargos familiares em caso de morte do segurado ou de seus familiares: Havendo a necessidade de se ajustar as normas regulamentares que regem a prestação de subsídio de funeral em caso de morte do militar integrado no Sistema de Protecção Social Obrigatória nas Forças Armadas Angolanas, ao novo contexto constitucional, legislativo, económico e social, com vista a garantir uma protecção social mais eficaz e correspondente às legítimas expectativas dos seus beneficiários:
+
+O Presidente da República decreta, nos termos da alínea m) do artigo 120.º e do n.º 4 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
+REGULAMENTO SOBRE O SUBSÍDIO DE FUNERAL PARA OS MILITARES
