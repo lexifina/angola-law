@@ -1,0 +1,3 @@
+Considerando os laços de amizade e de cooperação existentes entre a República de Angola e a República de Cuba, com base nos princípios da igualdade e da reciprocidade: Havendo a necessidade de reforçar e encorajar o desenvolvimento das relações bilaterais no domínio do reconhecimento de certificados, diplomas, títulos e graus académicos do Ensino Superior: Atendendo ao disposto na Lei n.º 4/11, de 14 de Janeiro, sobre os Tratados Internacionais:
+
+O Presidente da República decreta, nos termos da alínea c) do artigo 121.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
