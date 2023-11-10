@@ -1,0 +1,6 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-004)
+- CAPÍTULO II CATEGORIAS E CRITÉRIOS DE ATRIBUIÇÃO DO PRÉMIO (antes do anexo/art-005)
+- CAPÍTULO III PROCESSO DE CANDIDATURA (antes do anexo/art-009)
+- CAPÍTULO IV COORDENAÇÃO E COMISSÃO DE AVALIAÇÃO (antes do anexo/art-013)
+- CAPÍTULO V PROCESSO DE ATRIBUIÇÃO DO PRÉMIO (antes do anexo/art-015)
+- CAPÍTULO V DISPOSIÇÕES FINAIS (antes do anexo/art-017)
