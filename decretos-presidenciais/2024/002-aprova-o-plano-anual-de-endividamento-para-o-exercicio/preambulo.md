@@ -1,0 +1,3 @@
+Tendo sido definida a estratégia de financiamento do Orçamento Geral do Estado para o Exercício Económico-Financeiro de 2024: Havendo a necessidade de se materializar a referida estratégia, no âmbito do processo de execução do Orçamento Geral do Estado, tendo em conta as fontes de financiamento internas e externas para o exercício económico de 2024: Convindo estabelecer o nível de endividamento dentro dos limites considerados sustentáveis:
+
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
