@@ -1,0 +1,2 @@
+Considerando imperioso proceder à alteração pontual ao Estatuto Orgânico da Casa Civil e da Secretaria-Geral do Presidente da República: Tendo em conta a necessidade de se efectuar um reajustamento ao Cerimonial do Presidente da República:
+- O Presidente da República decreta, nos termos das alíneas g) e m) do artigo 120.º e do n.º 4 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
