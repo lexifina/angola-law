@@ -1,0 +1,2 @@
+Considerando que através do Decreto Presidencial n.º 310/19, de 23 de Outubro, foi aprovado o Regimento das Comissões Especializadas do Conselho de Ministros; Havendo a necessidade de se proceder à alteração da composição da Comissão para a Política Social do Conselho de Ministros;
+- O Presidente da República decreta, nos termos das alíneas g) e m) do artigo 120.º e do n.º 4 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
