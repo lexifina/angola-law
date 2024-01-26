@@ -1,0 +1,3 @@
+O Decreto Presidencial n.º 85/22, de 12 de Abril, concede à Concessionária Nacional os direitos mineiros para a prospecção, pesquisa, desenvolvimento e produção de hidrocarbonetos líquidos e gasosos na área de concessão do Bloco 24: Considerando que, ao abrigo da Lei n.º 10/04, de 12 de Novembro - Lei das Actividades Petrolíferas, a Concessionária Nacional pode celebrar o Contrato de Serviços com Risco para a exploração e produção de hidrocarbonetos líquidos e gasosos: Havendo a necessidade de fixar o Prémio de Investimento da referida concessão:
+
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
