@@ -1,0 +1,3 @@
+Considerando a necessidade de se assegurar a racionalização e a eficácia dos serviços da Administração Indirecta do Estado, a fim de materializar os objectivos que nortearam o Programa da Reforma do Estado, visando a adopção de estruturas flexíveis e simplificadas, que privilegiam a prossecução dos serviços eficientes e modernos: Havendo a necessidade de se proceder ao ajustamento da actual estrutura orgânica do Centro de Formação dos Jornalistas às regras de criação, organização, avaliação e extinção dos Institutos Públicos, aprovado por Decreto Legislativo Presidencial n.º 2/20, de 19 de Fevereiro:
+
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 4 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
