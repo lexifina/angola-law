@@ -1,0 +1,6 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-003)
+- CAPÍTULO II ORGANIZAÇÃO GERAL (antes do anexo/art-004)
+- CAPÍTULO III ORGANIZAÇÃO ESPECÍFICA (antes do anexo/art-005)
+- SECÇÃO I ÓRGÃO DE DIRECÇÃO (antes do anexo/art-005)
+- SECÇÃO II SERVIÇO DE APOIO TÉCNICO (antes do anexo/art-006)
+- SECÇÃO III SERVIÇO DE APOIO ADMINISTRATIVO (antes do anexo/art-007)
