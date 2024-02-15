@@ -1,0 +1,2 @@
+Tendo em conta que a reformulação e implementação da Estratégia de Endividamento constitui um dos pilares das melhores práticas de gestão da Dívida Pública: Considerando o balanço positivo das medidas encetadas na Estratégia de Endividamento de Médio Prazo 2022-2024, aprovadas pelo Decreto Presidencial n.º 254/22, de 24 de Outubro, e havendo a necessidade de garantir a sua continuidade:
+O Presidente da República decreta, nos termos da alínea b) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
