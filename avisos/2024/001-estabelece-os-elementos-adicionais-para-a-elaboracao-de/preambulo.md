@@ -1,0 +1,3 @@
+Havendo a necessidade de se estabelecer os elementos adicionais que as Instituições Financeiras Bancárias devem observar na elaboração de Planos de Recuperação, a periodicidade e os procedimentos relativos à sua apresentação, manutenção e revisão, visando assegurar que as mesmas estejam preparadas para corrigir, tempestivamente, situações de desequilíbrio financeiro: Nos termos das disposições combinadas do artigo 217.º da Lei n.º 14/21, de 19 de Maio - Lei do Regime Geral das Instituições Financeiras, da alínea f) do n.º 1 do artigo 31.º e do n.º 1 do artigo 98.º, ambos da Lei n.º 24/21, de 18 de Outubro - Lei do Banco Nacional de Angola, determino:
+
+CAPÍTULO I DISPOSIÇÕES GERAIS
