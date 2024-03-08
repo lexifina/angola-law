@@ -1,0 +1,3 @@
+Considerando que através do Decreto Presidencial n.º 132/23, de 1 de Junho, foram aprovadas as medidas para a mitigação da remoção parcial da subvenção ao preço da gasolina, devido ao impacto deste derivado do petróleo bruto nos rendimentos das famílias, dos trabalhadores e na estrutura de custos das empresas: Havendo a necessidade de se salvaguardar os fins e efeitos da reforma dos preços dos combustíveis, prevenir distorções na formação dos preços e garantir a sustentabilidade das finanças públicas:
+
+O Presidente da República decreta, nos termos da alínea m) do artigo 120.º e do n.º 4 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
