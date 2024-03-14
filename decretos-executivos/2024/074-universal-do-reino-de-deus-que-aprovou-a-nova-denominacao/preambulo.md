@@ -1,0 +1,5 @@
+Considerando que, no dia 8 de Fevereiro de 2024, se realizou uma reunião extraordinária do Conselho de Direcção da Igreja Universal do Reino de Deus (IURD), confissão religiosa reconhecida em Angola pelo Decreto Executivo n.º 31-B/92, de 17 de Julho, que aprovou a alteração da denominação, logotipos, símbolos, estatutos e regulamentos internos;
+
+Tendo sido observados os requisitos constantes dos artigos 38.º, 39.º, 40.º, 42.º e 44.º da Lei n.º 12/19, de 14 de Maio . sobre a Liberdade de Religião e de Culto;
+
+Em conformidade com os poderes delegados pelo Presidente da República, nos termos do artigo 137.º da Constituição da República de Angola, e de acordo com o n.º 1 do Despacho Presidencial n.º 289/17, de 13 de Outubro, e no uso das faculdades que me são conferidas pelo Artigo 20.º do Decreto Presidencial n.º 51/20, de 28 de Fevereiro, que aprova o Regulamento da Lei sobre a Liberdade de Religião e de Culto, combinado com as alíneas b) e l) do n.º 1 e n.º 2, ambos do Artigo 5.º do Decreto Presidencial n.º 280/22, de 7 de Dezembro, que aprova o Estatuto Orgânico do Ministério da Cultura e Turismo, determino:
