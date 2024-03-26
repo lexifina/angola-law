@@ -1,0 +1,5 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-005)
+- CAPÍTULO II ORGANIZAÇÃO E FUNCIONAMENTO (antes do anexo/art-002)
+- SECÇÃO I ESTRUTURA E FUNÇÃO (antes do anexo/art-002)
+- SECÇÃO II FUNCIONAMENTO (antes do anexo/art-006)
+- SECÇÃO III COMITÉ NACIONAL DE GESTÃO DA BIENAL DE LUANDA (antes do anexo/art-009)
