@@ -1,0 +1,5 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-004)
+- CAPÍTULO II ORGANIZAÇÃO EM GERAL (antes do anexo/art-006)
+- SECÇÃO I PRESSUPOSTOS DA AVALIAÇÃO (antes do anexo/art-006)
+- SECÇÃO II CLASSIFICAÇÃO DOS ALUNOS E PROCEDIMENTOS DE PREMIAÇÃO (antes do anexo/art-011)
+- CAPÍTULO III DISPOSIÇÕES FINAIS (antes do anexo/art-015)
