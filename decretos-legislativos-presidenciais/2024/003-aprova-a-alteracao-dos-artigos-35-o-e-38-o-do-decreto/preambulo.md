@@ -1,0 +1,2 @@
+Tendo em conta que o Decreto Legislativo Presidencial n.º 9/22, de 16 de Setembro, aprova o Regime de Organização e Funcionamento dos Órgãos Auxiliares do Presidente da República, estabelecendo a composição dos Departamentos Ministeriais: Havendo a necessidade de se proceder à reconfiguração dos Departamentos Ministeriais Auxiliares do Presidente da República:
+- O Presidente da República decreta, nos termos das alíneas e) e f) do artigo 120.º e do n.º 2 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
