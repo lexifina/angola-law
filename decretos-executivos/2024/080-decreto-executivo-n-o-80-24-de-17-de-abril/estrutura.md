@@ -1,0 +1,3 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-003)
+- CAPÍTULO II CANDIDATURAS (antes do anexo/art-007)
+- CAPÍTULO III REGIME DO BOLSEIRO (antes do anexo/art-012)
