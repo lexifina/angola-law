@@ -1,0 +1,4 @@
+Considerando a necessidade de formação contínua para a melhoria constante da qualidade de prestação de serviço no Serviço Nacional de Saúde;
+Considerando a necessidade de qualificação dos técnicos do Serviço Nacional de Saúde e de implementação de um amplo programa de formação de recursos humanos em saúde;
+Considerando a disponibilidade do Banco Mundial em financiar o projecto de formação massiva de recursos humanos em saúde para a cobertura universal da saúde em Angola;
+Havendo a necessidade de se estabelecer procedimento e critérios para a atribuição de bolsas de estudo interna e externa aos funcionários e agentes administrativos dos Regimes Especial e Geral do Serviço Nacional de Saúde para a formação em saúde, no âmbito do Projecto de Formação de Recursos Humanos para a cobertura universal da saúde em Angola;
