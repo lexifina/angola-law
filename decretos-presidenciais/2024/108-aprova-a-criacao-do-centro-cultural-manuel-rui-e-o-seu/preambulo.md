@@ -1,0 +1,3 @@
+Havendo a necessidade de se criar o Centro Cultural Manuel Rui, nos termos do disposto na alínea b) do artigo 4.º e artigo 18.º do Decreto Legislativo Presidencial n.º 2/20, de 19 de Fevereiro, que estabelece as Regras de Criação, Organização, Funcionamento, Avaliação e Extinção dos Institutos Públicos; Considerando que o Centro Cultural Manuel Rui visa promover e assegurar a cultura, na publicação, preservação, valorização e divulgação, assim na salvaguarda do Património Cultural Local e Nacional;
+
+O Presidente da República decreta, nos termos da alínea m) do artigo 120.º e do n.º 4 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
