@@ -1,0 +1,2 @@
+Tendo sido criado o Conselho Económico e Social, mediante Decreto Presidencial n.º 33/23, de 6 de Fevereiro, o qual aprova o correspondente Regimento: Havendo a necessidade de proceder à alteração pontual ao correspondente Regimento:
+- O Presidente da República decreta, nos termos das alíneas b) e m) do artigo 120.º e do n.º 4 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
