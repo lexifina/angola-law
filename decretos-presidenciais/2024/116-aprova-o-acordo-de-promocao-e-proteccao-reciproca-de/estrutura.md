@@ -1,0 +1,3 @@
+- SECÇÃO A (antes do art-003)
+- SECÇÃO B (antes do anexo/art-022)
+- SECÇÃO C (antes do anexo/art-032)
