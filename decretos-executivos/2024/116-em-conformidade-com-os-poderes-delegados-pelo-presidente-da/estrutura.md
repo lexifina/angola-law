@@ -1,0 +1,6 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-003)
+- CAPÍTULO II PRÉMIO (antes do anexo/art-005)
+- CAPÍTULO III ORGANIZAÇÃO DO PRÉMIO (antes do anexo/art-019)
+- CAPÍTULO IV CANDIDATURAS (antes do anexo/art-022)
+- CAPÍTULO V SELECÇÃO, AVALIAÇÃO E ATRIBUIÇÃO DO PRÉMIO (antes do anexo/art-025)
+- CAPÍTULO VI DISPOSIÇÃO FINAL (antes do anexo/art-030)
