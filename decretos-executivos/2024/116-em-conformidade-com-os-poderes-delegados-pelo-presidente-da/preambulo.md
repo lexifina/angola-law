@@ -1,0 +1,3 @@
+Considerando que o Decreto Presidencial n.º 47/24, de 1 de Fevereiro, que cria os Prémios de Ciência, Tecnologia e Inovação e aprova o Regulamento para a sua atribuição, estabelece que a Ciência, Tecnologia e Inovação;
+
+Havendo a necessidade de se estimular e reconhecer a contribuição dos investigadores científicos, inventores e inovadores angolanos e estrangeiros residentes em território nacional, que se têm destacado na Ciência, Tecnologia e Inovação para o desenvolvimento sustentável de Angola, impõe-se a institucionalização de Prémios Nacionais nestes domínios, bem como aprovar o respectivo instrumento jurídico regulamentar, nos termos do disposto nos n.os 2 e 3 do
