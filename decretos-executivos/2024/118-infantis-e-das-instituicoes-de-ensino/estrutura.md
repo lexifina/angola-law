@@ -1,0 +1,6 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-004)
+- CAPÍTULO II ORGANIZAÇÃO DA COMISSÃO (antes do anexo/art-005)
+- SECÇÃO I ORGANIZAÇÃO EM GERAL (antes do anexo/art-005)
+- SECÇÃO II ORGANIZAÇÃO EM ESPECIAL (antes do anexo/art-011)
+- CAPÍTULO III DIREITOS E DEVERES DOS MEMBROS (antes do anexo/art-016)
+- CAPÍTULO IV DISPOSIÇÕES FINAIS (antes do anexo/art-018)
