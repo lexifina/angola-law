@@ -1,0 +1,4 @@
+- CAPÍTULO I INVESTIMENTO (antes do art-003)
+- CAPÍTULO II RESOLUÇÃO DE LITÍGIOS (antes do anexo/art-022)
+- CAPÍTULO III COMITÉ CONJUNTO (antes do anexo/art-025)
+- CAPÍTULO IV DISPOSIÇÕES FINAIS (antes do anexo/art-026)
