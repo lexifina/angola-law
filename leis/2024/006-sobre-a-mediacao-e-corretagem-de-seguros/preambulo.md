@@ -1,0 +1,4 @@
+Havendo a necessidade de se redefinir o regime jurídico aplicável à mediação e corretagem de seguros, com vista a adequá-lo ao actual estado de evolução do mercado segurador: Tendo em conta a relevância capital da actividade de mediação e corretagem de seguros e resseguros para o desenvolvimento do mercado dos seguros, em razão do seu papel facilitador das relações entre o segurado e as empresas de seguros: Considerando a preocupação de se garantir que tais relações sejam presididas, designadamente, pelos princípios da harmonia, equidade, especialização e transparência, para responder às exigências de aumento da confiança no mercado de seguros:
+A Assembleia Nacional aprova, por mandato do povo, nos termos da alínea j) do artigo 120.º, da alínea e) do n.º 1 do artigo 165.º e do n.º 4 do artigo 167.º, todos da Constituição da República de Angola, a seguinte:
+LEI SOBRE A MEDIAÇÃO E CORRETAGEM DE SEGUROS
+CAPÍTULO I DISPOSIÇÕES GERAIS
