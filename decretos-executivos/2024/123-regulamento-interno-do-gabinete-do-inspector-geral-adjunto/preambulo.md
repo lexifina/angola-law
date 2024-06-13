@@ -1,0 +1,3 @@
+O presente Diploma estabelece a organização e funcionamento do Gabinete dos Inspectores Gerais-Adjuntos da Inspecção Geral da Administração do Estado, nos termos das disposições combinadas dos artigos 27.º e 38.º do Estatuto Orgânico da IGAE, aprovado pelo Decreto Presidencial n.º 242/20, de 28 de Setembro;
+
+Em conformidade com os poderes delegados pelo Presidente da República, nos termos do artigo 137.º da Constituição da República de Angola, do Decreto Presidencial n.º 43/24, de 29 de Janeiro, e de acordo com o artigo 12.º do Estatuto Orgânico da Inspecção Geral da Administração do Estado, aprovado pelo Decreto Presidencial n.º 242/20, de 28 de Setembro, conjugado com os n.os 1 e 3 do Despacho Presidencial n.º 289/17, de 13 de Outubro, determino:
