@@ -1,0 +1,3 @@
+O Plano de Desenvolvimento Nacional 2023-2027, no âmbito das medidas de fomento da produção agro-pecuária, prevê, como um dos objectivos o apoio aos produtores agro-pecuários que se dedicam à produção familiar de alimentos, através do aumento da disponibilidade e melhoria do acesso aos factores de produção: Com vista a garantir o aumento da produção e da produtividade, com impacto na alteração da situação de vulnerabilidade económico-social:
+
+O Presidente da República decreta, nos termos da alínea b) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
