@@ -1,0 +1,3 @@
+Considerando que, através do Decreto Legislativo Presidencial n.º 3/24, de 27 de Março, foram alterados os artigos 35.º e 38.º do Decreto Legislativo Presidencial n.º 9/22, de 16 de Setembro, que aprova o Regime de Organização e Funcionamento dos Órgãos Auxiliares do Presidente da República: Havendo a necessidade de se estabelecer a organização e funcionamento do Ministério da Cultura, em conformidade com o previsto no Regime de Organização e Funcionamento dos Órgãos Auxiliares do Presidente da República:
+
+O Presidente da República decreta, nos termos da alínea g) do artigo 120.º e do n.º 4 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
