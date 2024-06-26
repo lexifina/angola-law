@@ -1,0 +1,3 @@
+O Governo da República de Angola e o Governo da República Unida da Tanzânia pretendem instituir uma nova parceria e reforçar as tradicionais relações de amizade e de cooperação: Para o cumprimento deste desiderato, foi assinado em Zanzibar, aos 16 de Janeiro de 2024, o Memorando sobre Isenção de Vistos em Passaporte Diplomático e de Serviço/Oficial: Havendo a necessidade de introduzir na ordem jurídica interna as normas constantes do referido Memorando, nos termos do disposto na Lei n.º 4/11, de 14 de Janeiro, sobre os Tratados Internacionais:
+
+O Presidente da República decreta, nos termos da alínea c) do artigo 121.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
