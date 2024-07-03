@@ -1,0 +1,4 @@
+Considerando que a actividade mineira ilegal assumiu proporções que põem em causa o normal funcionamento do Sector dos Recursos Minerais e a estabilidade do sistema económico, causando impactos nocivos ao meio ambiente, à vida humana, à saúde pública, à subsistência das comunidades, à economia e ao desenvolvimento: Havendo a necessidade de adoptar um regime jurídico de combate à actividade mineira ilegal que estabeleça penalidades adequadas às condutas tipificadas e estabelecer procedimentos céleres de perda a favor do Estado dos bens, instrumentos, produtos e vantagens do crime:
+- A Assembleia Nacional aprova, por mandato do povo, nos termos das alíneas c) e e) do artigo 164.º, da alínea d) do n.º 2 do artigo 166.º, ambos da Constituição da República de Angola, a seguinte:
+LEI DE COMBATE À ACTIVIDADE MINEIRA ILEGAL
+CAPÍTULO I DISPOSIÇÕES GERAIS
