@@ -1,0 +1,2 @@
+# Artigo 165.º-A (Protecção da Informação)
+As autoridades nacionais e estrangeiras envolvidas no processo de auxílio mútuo internacional devem assegurar a utilização das informações solicitadas ou fornecidas única e exclusivamente para os fins para os quais foram solicitadas ou fornecidas e pelas autoridades, pessoas ou entidades especificamente autorizadas ou designadas para a respectiva utilização, sendo aplicável, com as necessárias adaptações, o disposto no artigo 31.º-A.»
