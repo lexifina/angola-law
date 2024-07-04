@@ -1,0 +1,9 @@
+# Artigo 54.º-A (Obrigações relativas às pessoas colectivas e entidades sem personalidade jurídica) 1. As autoridades competentes de constituição, registo, licenciamento ou qualquer outro acto de formalização do funcionamento de pessoas colectivas ou de entidades sem personalidade jurídica que operem no território nacional devem assegurar que estas mantêm e conservam a informação básica relativa à organização e funcionamento da pessoa colectiva, incluindo:
+- a)- Informação relativa à denominação, tipo ou natureza e características da pessoa colectiva;
+- b)- Informação relativa ao acto constitutivo e documentação demostrativa da respectiva constituição, registo ou formalização junto das autoridades competentes;
+- c)- Informação sobre a respectiva sede, domicílio e mecanismos de contacto;
+- d)- Informação sobre a natureza e composição dos respectivos órgãos sociais e dos requisitos e mecanismos de tomada de decisão, incluindo direitos de voto e direitos especiais similares;
+- e)- Informação de identificação pessoal dos respectivos membros, sócios, administradores, gestores, controladores e beneficiários efectivos, nos termos previstos no artigo 11.º;
+- f)- Informação relativa às actividades desenvolvidas, incluindo registos contabilísticos e de prestação de contas da respectiva actividade;
+- g)- Demais informações de interesse, nos termos definidos na lei e regulamentação aplicável.
+2. As autoridades referidas no número anterior devem assegurar que os seus sistemas e procedimentos de constituição, registo, licenciamento e qualquer acto de formalização do funcionamento de pessoas colectivas que operem no território nacional asseguram a recolha, tratamento, gestão, verificação, adequação, actualização e conservação da informação referida no número anterior, e a respectiva disponibilização às autoridades e entidades de interesse, observados os termos da lei.
