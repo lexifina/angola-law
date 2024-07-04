@@ -1,0 +1,6 @@
+# Artigo 88.º-C (Perda de vantagens)
+1. Em caso de condenação pela prática de branqueamento de capitais ou dos respectivos crimes subjacentes, e para efeitos de perda de bens a favor do Estado, considera-se vantagem de actividade criminosa toda a recompensa dada ou prometida aos agentes de um facto ilícito típico, para eles ou para outrem, bem como as coisas, direitos ou activos que, através do facto ilícito típico, tiverem sido directamente produzidos, adquiridos, auferidos ou acedidos, para si ou para outrem, pelos agentes ou terceiros, e representem um incremento patrimonial indevido de qualquer espécie.
+2. O disposto nos números anteriores aplica-se às coisas ou direitos obtidos mediante transacção ou troca com as coisas ou direitos directamente conseguidos por meio do facto ilícito típico.
+3. Consideram-se sempre como vantagens de actividade criminosa os juros, lucros e outros benefícios obtidos com bens que estejam nas condições previstas no artigo anterior.
+4. Se a recompensa, os direitos, coisas ou vantagens referidas nos números anteriores não puderem ser apropriados em espécie, a perda é substituída pelo pagamento ao Estado do respectivo valor.
+5. O disposto no presente artigo não prejudica os direitos do ofendido ou de terceiros de boa-fé.
