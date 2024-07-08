@@ -1,0 +1,5 @@
+Considerando que, anualmente, o Departamento Ministerial responsável pela gestão do Subsistema de Ensino Superior deve aprovar o calendário específico respeitante a cada ano académico a vigorar nas Instituições de Ensino Superior Públicas, Público-Privadas e Privadas, conforme previsto no Decreto Presidencial n.º 6/21, de 5 de Janeiro, que estabelece o Calendário Académico Geral a vigorar em todas as Instituições de Ensino Superior integradas no Subsistema de Ensino Superior;
+
+Havendo a necessidade de se fixar o Calendário do Ano Académico 2024/2025, com o propósito de operacionalizar o Calendário Académico do Subsistema de Ensino Superior, em conformidade com o disposto no artigo 16.º do Decreto Presidencial n.º 6/21, de 5 de Janeiro;
+
+Em conformidade com os poderes delegados pelo Presidente da República, nos termos do artigo 137.º da Constituição da República de Angola, e de acordo com o disposto no n.º 3 do Despacho Presidencial n.º 289/17, de 13 de Outubro, conjugado com a alínea k) do n.º 1 do artigo 5.º do Decreto Presidencial n.º 221/20, de 27 de Agosto, determino:
