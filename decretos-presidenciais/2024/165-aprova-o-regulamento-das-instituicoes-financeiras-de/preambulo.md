@@ -1,0 +1,3 @@
+Havendo a necessidade de adequar a regulamentação das instituições, cuja natureza se insere na actividade de microfinanças, endereçada à prestação de serviços financeiros, essencialmente em operações de reduzida e média dimensão, designadamente operações de crédito e/ou a captação de pequenos depósitos, proporcionais aos seus riscos, modelo de negócio, natureza e nível de complexidade, bem como os requisitos mínimos de funcionamento destas instituições:
+
+O Presidente da República decreta, nos termos da alínea m) do artigo 120.º e do n.º 4 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
