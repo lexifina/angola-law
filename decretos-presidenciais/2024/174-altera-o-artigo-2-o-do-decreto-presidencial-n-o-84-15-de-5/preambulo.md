@@ -1,0 +1,3 @@
+Atendendo à pertinência da contínua dinamização e adequação da estrutura orgânica e funcional do Instituto Nacional de Estudos Judiciários, de modo a concretizar, de maneira eficaz, os objectivos definidos no Plano de Formação Permanente sobre o Direito e a Justiça no âmbito da Reforma da Justiça e do Direito, garantindo, deste modo, o alinhamento da sua natureza de instituto, estabelecimento público com especificidades próprias, com as Regras de Criação, Organização, Funcionamento, Avaliação e Extinção dos Institutos Públicos, aprovado pelo Decreto Legislativo Presidencial n.º 2/20, de 19 de Fevereiro:
+
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
