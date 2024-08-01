@@ -1,0 +1,3 @@
+Havendo a necessidade de se regulamentar e definir as normas relacionadas com o Registo e Certificação do Exercício das Actividades de Segurança, Higiene e Saúde no Trabalho: Considerando as Convenções n.º 155, de 22 de Junho de 1981, e n.º 161 de 1985, da Organização Internacional do Trabalho - OIT, e com vista a se materializar as medidas de simplificação do Acto 25 do Projecto SIMPLIFICA 2.0, aprovado pelo Decreto Presidencial n.º 182/22, de 22 de Julho:
+
+O Presidente da República decreta, nos termos da alínea m) do artigo 120.º e do n.º 4 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
