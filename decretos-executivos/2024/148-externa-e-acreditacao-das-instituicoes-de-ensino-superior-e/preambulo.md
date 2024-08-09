@@ -1,0 +1,5 @@
+Considerando que os resultados da avaliação externa da qualidade do ensino superior são enquadrados em níveis de acreditação A, B, C e D, nos termos do Decreto Executivo n.º 109/20, de 10 de Março, que aprova o Regulamento que Estabelece o Processo de Avaliação Externa e Acreditação das Instituições de Ensino Superior e dos respectivos cursos e/ou programas;
+Havendo a necessidade de alterar, pontualmente, o Decreto Executivo n.º 109/20, de 10 de Março, com o objectivo de clarificar os efeitos da avaliação externa, em função do enquadramento nos diferentes níveis da acreditação das Instituições de Ensino Superior;
+Em conformidade com os poderes delegados pelo Presidente da República, nos termos do artigo
+137.º da Constituição da República de Angola, conjugado com o Ponto n.º 3 do Despacho
+Presidencial n.º 289/17, de 13 de Outubro, com o artigo 47.º do Decreto Presidencial n.º 203/18, de 30 de Agosto, e com o n.º 2 do artigo 5.º do Decreto Presidencial n.º 221/20, de 27 de Agosto, determino:
