@@ -1,0 +1,3 @@
+O relançamento das relações bilaterais entre o Governo da República de Angola e o Governo da República do Malawi permitiu o desenvolvimento da cooperação global entre as Partes, com base na igualdade, reciprocidade e benefício mútuo: Considerando as vantagens e a importância das relações de cooperação e de amizade nos domínios económico, social, técnico, científico, cultural e político, e atendendo o disposto na Lei n.º 4/11, de 14 de Janeiro, sobre os Tratados Internacionais:
+
+O Presidente da República decreta, nos termos da alínea c) do artigo 121.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
