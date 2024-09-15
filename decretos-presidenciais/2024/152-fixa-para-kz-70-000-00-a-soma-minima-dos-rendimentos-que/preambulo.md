@@ -1,0 +1,3 @@
+Havendo a necessidade de se proceder à fixação do Salário Mínimo Nacional, com o objectivo de actualizar a remuneração dos trabalhadores em contrapartida dos serviços prestados: Tendo em atenção a necessidade de garantir a promoção da dignidade da pessoa humana à luz das actuais condições económicas e sociais: Convindo assegurar o aumento do nível de produtividade, do emprego e da formalização dos agentes e unidades económicas: Atendendo o disposto no n.º 1 do artigo 241.º da Lei n.º 12/23, de 27 de Dezembro - Lei Geral do Trabalho:
+
+O Presidente da República decreta, nos termos da alínea m) do artigo 120.º e do n.º 4 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
