@@ -1,0 +1,5 @@
+Considerando que a Lei n.º 5/16, de 17 de Maio - Lei da Actividade de Jogos, conferiu maior relevância à exploração do jogo de fortuna ou azar praticado nas salas de jogos de base territorial, ignorando aspectos substanciais e relevantes de outros jogos, como os jogos sociais e o jogo online: Considerando que a actividade de exploração de jogos em Angola carece de normas mais eficientes de modo a torná-la mais desenvolvida e ajustada aos padrões internacionais: Havendo a necessidade de se definir um sistema fiscal especial, mais justo, equilibrado e adequado à realidade económico-financeira do nosso mercado, associado às boas práticas internacionais, salvaguardando o equilíbrio entre os interesses do Estado, as necessidades dos jogadores, apostadores e dos investidores do sector:
+A Assembleia Nacional aprova, por mandato do povo, nos termos do n.º 2 do artigo 165.º, conjugado com o n.º 4 do artigo 167.º, ambos da Constituição da República de Angola, a seguinte:
+LEI DA ACTIVIDADE DE JOGOS
+CAPÍTULO I DISPOSIÇÕES GERAIS
+SECÇÃO I OBJECTO, ÂMBITO, DEFINIÇÕES, REGULAÇÃO E PRINCÍPIOS ORIENTADORES
