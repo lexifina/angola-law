@@ -1,0 +1,5 @@
+Considerando que os edifícios do antigo Colégio das Beiras tiveram um importante papel na formação de milhares de angolanos, muitos dos quais, hoje se destacam na nossa sociedade, por terem, no contexto da história recente de Angola, jogado um importante papel intervencionistas e na formação da consciência nacionalista;
+
+Considerando, ainda, que o Chalet é uma edificação que representa um modelo e uma época específica no contexto da evolução urbana e arquitectural da Cidade de Luanda;
+
+Em conformidade com os poderes delegados pelo Presidente da República, nos termos do artigo 137.º da Constituição da República de Angola, e de acordo com o n.º 1 do Despacho Presidencial n.º 289/17, de 13 de Outubro, e no uso das faculdades que me são conferidas pelo n.º 4 do artigo 12.º da Lei n.º 14/05, de 7 de Outubro, do Património Cultural, combinado com as alíneas b) e l) do n.º 1 do artigo 5.º e n.º 1 do artigo 6.º, ambos do Decreto Presidencial n.º 133/24, de 25 de Junho, que aprova o Estatuto Orgânico do Ministério da Cultura, determino:
