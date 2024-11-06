@@ -1,0 +1,3 @@
+Considerando que o aumento acentuado das doenças relacionadas com o estilo de vida ou Doenças Não Transmissíveis está a exercer pressão sobre o Sistema de Saúde, já sobrecarregado pelo peso das doenças infecciosas e epidémicas, e ameaçar os progressos recentes: Havendo a necessidade de se promover e garantir as medidas necessárias para assegurar o acesso à prevenção, assistência médica, tratamento e controlo adequados das pessoas vivendo com as Doenças Não Transmissíveis:
+
+O Presidente da República decreta, nos termos da alínea b) do artigo 120.º e do n.º 4 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
