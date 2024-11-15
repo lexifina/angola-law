@@ -1,0 +1,5 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-003)
+- CAPÍTULO II ESTRUTURA INTERNA (antes do anexo/art-003)
+- SECÇÃO I ÓRGÃOS (antes do anexo/art-004)
+- SECÇÃO II SERVIÇO DE APOIO ADMINISTRATIVO (antes do anexo/art-006)
+- CAPÍTULO III QUADRO DE PESSOAL (antes do anexo/art-007)
