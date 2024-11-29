@@ -1,0 +1,4 @@
+- Considerando que a Lei n.º 14/24, de 5 de Setembro, aprovou a Divisão Político-Administrativa do País, estabelecendo 21 (vinte e uma) Províncias, 326 (trezentos e vinte e seis) Municípios e 378 (trezentos e setenta e oito) Comunas: Havendo a necessidade de se aprovar um conjunto de tarefas essenciais que devem ser implementadas de modo integrado e encadeado com vista a preparar e organizar as condições administrativas, humanas e materiais indispensáveis ao funcionamento dos órgãos e serviços da Administração Local do Estado em cada nível:
+- Tornando-se necessário efectuar a instalação gradual das novas estruturas administrativas, sem prejuízo do exercício da actividade administrativa e da prestação de serviço público de forma ininterrupta:
+
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
