@@ -1,0 +1,3 @@
+# Artigo 124.º-A (Arrecadação de Receitas e Harmonização dos dados do titular nos Documentos Electronicamente Emitidos no Portal do Munícipe)
+1. A arrecadação das receitas dos Órgãos da Administração Local do Estado é feita no Portal do Munícipe, mediante o pagamento da RUPE (Referência Única de Pagamento ao Estado).
+2. Sempre que ocorrer exoneração e nomeação do Titular do Órgão da Administração Local do Estado, devem ser informados atempadamente os dados do novo titular à Delegação Provincial de Finanças, para harmonização dos documentos electronicamente emitidos no Portal do Munícipe, e proceder a operacionalização dos mecanismos de electrónicos de validação dos documentos.
