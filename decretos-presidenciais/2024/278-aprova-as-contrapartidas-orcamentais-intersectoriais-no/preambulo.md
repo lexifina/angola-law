@@ -1,0 +1,3 @@
+Considerando a necessidade de se ajustar as dotações das Unidades Orçamentais com vista a suplementar despesas necessárias para a execução de projectos de investimento público com financiamento assegurado e visando a acomodação de despesas prementes dos órgãos do sistema orçamental, bem como a plena execução dos princípios e regras orçamentais, mormente a unicidade e a universalidade: À luz das autorizações concedidas pela Assembleia Nacional ao Titular do Poder Executivo plasmadas no artigo 4.º da Lei n.º 15/23, de 29 de Dezembro, que aprova o Orçamento Geral do Estado para o Exercício Económico de 2024:
+
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
