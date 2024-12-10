@@ -1,0 +1,3 @@
+Considerando que o Decreto Presidencial n.º 322/20, de 28 de Dezembro, que altera o Estatuto Orgânico do Serviço de Informações e Segurança do Estado, aprovado pelo Decreto Presidencial n.º 114/19, de 22 de Abril, institui o Centro de Formação Especial como órgão incumbido da formação técnico-profissional especializada dos funcionários do SINSE e de outros Órgãos do Sistema de Segurança Nacional: Havendo a necessidade de se regular a organização e o funcionamento deste Centro nos termos da Lei:
+
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
