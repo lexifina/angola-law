@@ -1,0 +1,5 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-004)
+- CAPÍTULO II COMPETÊNCIAS (antes do anexo/art-004)
+- CAPÍTULO III INSTRUÇÃO DO PROCESSO (antes do anexo/art-009)
+- CAPÍTULO IV ALIENAÇÃO DE IMÓVEIS (antes do anexo/art-012)
+- CAPÍTULO V DISPOSIÇÕES FINAIS (antes do anexo/art-014)
