@@ -1,0 +1,5 @@
+Considerando que o Instituto Superior Politécnico Ombaka é uma Instituição de Ensino Superior Privada, criada pelo Decreto Presidencial n.º 184/21, de 2 de Agosto, que está vocacionada para ministrar cursos de formação graduada e pós-graduada académica, atribuindo os graus académicos de Licenciado, Mestre e Doutor, nos termos do disposto na alínea a) do n.º 1 do artigo 21.º do Decreto Presidencial n.º 310/20, de 7 de Dezembro;
+
+Tendo em conta que, após a apreciação do processo documental inerente à criação de cursos de licenciatura e consequente vistoria às instalações do Instituto Superior Politécnico Ombaka, se constatou que esta Instituição de Ensino Superior preenche os pressupostos legais para ministrar cursos de licenciatura;
+
+Em conformidade com os poderes delegados pelo Presidente da República, nos termos do artigo 137.º da Constituição da República de Angola, e de acordo com os n.os 1 e 3 do Despacho Presidencial n.º 289/17, de 13 de Outubro, conjugado com a alínea e) do artigo 19.º do Decreto Presidencial n.º 310/20, de 7 de Dezembro, e com o artigo 20.º do Decreto Executivo n.º 337/22, de 10 de Agosto, determino:
