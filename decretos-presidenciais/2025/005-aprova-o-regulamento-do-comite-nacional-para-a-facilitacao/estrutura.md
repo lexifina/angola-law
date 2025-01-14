@@ -1,0 +1,6 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-004)
+- CAPÍTULO II ORGANIZAÇÃO E FUNCIONAMENTO (antes do anexo/art-005)
+- SECÇÃO I PLENÁRIO (antes do anexo/art-006)
+- SECÇÃO II COMISSÃO EXECUTIVA (antes do anexo/art-009)
+- CAPÍTULO III GESTÃO FINANCEIRA (antes do anexo/art-021)
+- CAPÍTULO IV DISPOSIÇÕES FINAIS (antes do anexo/art-022)
