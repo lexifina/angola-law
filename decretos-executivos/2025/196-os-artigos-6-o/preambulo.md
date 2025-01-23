@@ -1,0 +1,3 @@
+Havendo a necessidade de se ajustar a organização do Comité de Gestão Participativa do Centro Histórico de Mbanza Congo, ao Decreto Presidencial n.º 212/18, de 11 de Setembro;
+
+Em conformidade com os poderes delegados pelo Presidente da República, nos termos das disposições conjugadas do artigo 137.º da Constituição da República de Angola, e de acordo com o n.º 1 do Despacho Presidencial n.º 289/17, de 13 de Outubro, e no uso das faculdades que me são conferidas pelo artigo 5.º do Decreto Presidencial n.º 178/15, de 28 de Setembro, combinado com as alíneas b) e i) do n.º 1 do artigo 5.º e n.º 1 do artigo 6.º, ambos do Decreto Presidencial n.º 133/24, de 25 de Junho, que aprova o Estatuto Orgânico do Ministério da Cultura, determino:
