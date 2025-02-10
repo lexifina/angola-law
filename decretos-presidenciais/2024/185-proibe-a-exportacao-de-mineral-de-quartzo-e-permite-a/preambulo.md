@@ -1,0 +1,3 @@
+O Executivo tem adoptado um conjunto de medidas de políticas que visam, fundamentalmente, a protecção dos recursos minerais, com o objectivo de potencializar a indústria transformadora no País e evitar a exportação de recursos minerais sem valor agregado: Atendendo a crescente demanda do mineral de Quartzo nos mercados nacional e internacional, bem como a pressão exercida sobre a exploração deste, em alguns casos de forma ilegal: Havendo a necessidade de se preservar reservas viáveis do mineral de Quartzo e acautelar que no futuro o País não tenha de importar o referido mineral:
+
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
