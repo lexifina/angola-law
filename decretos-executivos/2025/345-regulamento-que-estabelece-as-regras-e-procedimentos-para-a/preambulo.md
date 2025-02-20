@@ -1,0 +1,7 @@
+Considerando que o Decreto Presidencial n.º 221/23, de 10 de Novembro, que cria o Prémio às Micro, Pequenas e Médias Empresas, e aprova o Regulamento para a sua atribuição, estabelece a instituição do Prémio às Micro, Pequenas e Médias Empresas, tendo em conta que o Sector Empresarial desempenha um papel relevante no desenvolvimento do País, através de iniciativas como o aproveitamento de recursos, a transformação de produtos, a criação de postos de trabalho e a geração de rendimentos para as famílias;
+
+Havendo a necessidade de se estimular e reconhecer o prestígio da actividade empresarial, criando um prémio para dar visibilidade pública a quem contribui para o desenvolvimento do instrumento jurídico regulamentar, nos termos do disposto nos n.os 2 e 3 do artigo 6.º do Decreto Presidencial n.º 221/23, de 10 de Novembro.
+
+Tendo em conta a elaboração do cinquentenário da Independência Nacional (1975-2025), bem como a realização em território angolano de diversas iniciativas, o processo de atribuição do Prémio às Micro, Pequenas e Médias Empresas terá um cariz de projeto-piloto e realizar-se-á considerando exclusivamente candidaturas a nível nacional num número de três por cada província recepcionadas num período mais reduzido;
+
+Em conformidade com os poderes delegados pelo Presidente da República, nos termos do artigo 137.º da Constituição da República de Angola, e de acordo com o Decreto Presidencial n.º 221/23, de 10 de Novembro, determino:
