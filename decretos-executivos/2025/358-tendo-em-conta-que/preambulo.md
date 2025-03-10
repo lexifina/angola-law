@@ -1,0 +1,1 @@
+Considerando que o Instituto Superior Politécnico Católico de Benguela é uma Instituição Privada de Ensino Superior, criada pelo Decreto Presidencial n.º 168/12, de 24 de Julho, vocacionada para ministrar cursos de formação graduada e pós graduada, atribuindo os graus académicos de Licenciado, Mestre e Doutor, nos termos do disposto na alínea a) do n.º 1 do
