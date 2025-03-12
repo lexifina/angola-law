@@ -1,0 +1,4 @@
+Havendo a necessidade de rever a Lei n.º 27/20, de 20 de Julho, que aprova a Lei da Provedoria de Justiça, de modo a adequá-la ao previsto pelo artigo 212.º-A da Constituição da República de Angola, aditado pela Lei de Revisão Constitucional, aprovada pela Lei n.º 18/21, de 16 de Agosto: Convindo ajustar a Lei da Provedoria de Justiça aos Princípios de Veneza sobre as instituições do Provedor de Justiça, bem como às demais convenções e tratados internacionais de que Angola é parte: Tendo em conta que o modelo de organização e funcionamento da Provedoria de Justiça se encontra desajustado face à actual realidade interna e internacional:
+A Assembleia Nacional aprova, por mandato do povo, nos termos das disposições combinadas da alínea b) do artigo 161.º e da alínea d) do n.º 2 do artigo 166.º, ambos da Constituição da República de Angola, a seguinte:
+
+LEI DA PROVEDORIA DE JUSTIÇA CAPÍTULO I DISPOSIÇÕES GERAIS
