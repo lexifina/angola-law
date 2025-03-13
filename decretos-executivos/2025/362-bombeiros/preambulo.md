@@ -1,0 +1,2 @@
+Considerando a necessidade de se dotar o Comando Provincial do Serviço de Protecção Civil e Bombeiros de um instrumento jurídico que defina as regras de organização e funcionamento e que confira legitimidade aos seus órgãos de praticar actos administrativos;
+Em conformidade com os poderes delegados pelo Presidente da República, nos termos das disposições combinadas do artigo 137.º da Constituição da República de Angola, do n.º 1 do
