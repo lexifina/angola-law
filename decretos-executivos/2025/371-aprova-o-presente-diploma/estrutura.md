@@ -1,0 +1,5 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-003)
+- CAPÍTULO II TERMOS E CONDIÇÕES (antes do anexo/art-010)
+- CAPÍTULO III JÚRI (antes do anexo/art-015)
+- CAPÍTULO IV DIVULGAÇÃO E ATRIBUIÇÃO (antes do anexo/art-022)
+- CAPÍTULO V DISPOSIÇÕES FINAIS (antes do anexo/art-024)
