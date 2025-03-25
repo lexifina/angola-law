@@ -1,0 +1,4 @@
+Ao abrigo do disposto no n.º 4 do artigo 105.º da Lei n.º 32/20, de 12 de Agosto, que altera a Lei n.º 17/16, de 7 de Outubro, que aprova as Bases do Sistema de Educação e Ensino, conjugado com as disposições combinadas na alínea b) do n.º 1 do artigo 8.º e o n.º 1 do artigo 14.º do Decreto Presidencial n.º 167/23, de 8 de Agosto, que aprova o Regime Jurídico do Subsistema de Ensino Secundário Técnico-Profissional;
+Em conformidade com os poderes delegados pelo Presidente da República, nos termos do artigo
+137.º da Constituição da República de Angola, e de acordo com as disposições combinadas nas alíneas e) e f) do n.º 2 do artigo 5.º e o n.º 1 do artigo 6.º, ambos do Decreto Presidencial n.º
+222/20, de 28 de Agosto, que aprova o Estatuto Orgânico do Ministério da Educação, conjugado com os n.os 3 e 4 do Despacho Presidencial n.º 289/17, de 13 de Outubro, determino:
