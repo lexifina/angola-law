@@ -1,0 +1,3 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-003)
+- CAPÍTULO II PARTILHA DE RENDIMENTOS NO ÂMBITO DA ZIC-14/23 (antes do anexo/art-003)
+- CAPÍTULO III DISPOSIÇÕES FINAIS (antes do anexo/art-009)
