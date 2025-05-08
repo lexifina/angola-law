@@ -1,0 +1,5 @@
+Considerando que, com a aprovação do Decreto Presidencial n.º 213/23, de 30 de Outubro, foi aprovado o Regime Jurídico de Incentivo à Produção Nacional, como instrumento de política económica que visa promover e aumentar significativamente a oferta interna de bens de amplo consumo, com consequente redução gradual das importações e diversificação das exportações;
+
+Havendo a necessidade de definir a lista de bens de amplo consumo, cujo processo de produção local goza, nos termos do referido diploma legal, de apoio institucional do Estado;
+
+Em conformidade com os poderes delegados pelo Presidente da República, nos termos do artigo 137.º da Constituição da República de Angola, combinados com o n.º 2 do artigo 2.º do Regime Jurídico de Incentivo à Produção Nacional, aprovado pelo Decreto Presidencial n.º 213/23, de 30 de Outubro, bem como o n.º 1 do artigo 6.º do Estatuto Orgânico do Ministério da Indústria e Comércio, aprovado pelo Decreto Presidencial n.º 99/24, de 26 de Abril, determino:
