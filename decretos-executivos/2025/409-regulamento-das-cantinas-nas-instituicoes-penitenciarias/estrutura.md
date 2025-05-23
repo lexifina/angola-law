@@ -1,0 +1,5 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-003)
+- CAPÍTULO II CLASSIFICAÇÃO DAS CANTINAS (antes do anexo/art-006)
+- SECÇÃO I CANTINA PARA O RECLUSO (antes do anexo/art-007)
+- SECÇÃO II CANTINA PARA O EFECTIVO (antes do anexo/art-015)
+- SECÇÃO III CONDIÇÃO DE GESTÃO DAS CANTINAS (antes do anexo/art-018)
