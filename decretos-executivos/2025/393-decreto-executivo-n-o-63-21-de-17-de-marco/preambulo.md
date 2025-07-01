@@ -1,0 +1,9 @@
+Tendo em conta a preocupação do Executivo na materialização das políticas constantes do Plano Nacional do Desenvolvimento 2022-2027 que visa, essencialmente, um crescimento estrutural e sustentado que promova o desenvolvimento económico e social, com base na criação de um Sector Industrial competitivo capaz de impulsionar o Sector Primário de Produção intensiva de matérias-primas;
+
+Considerando que a implementação de uma política baseada na produção industrial que coloque a competitividade empresarial como preocupação transversal da intervenção do Estado na economia, deve ser prioridade máxima do Sector;
+
+Tendo em conta que, por meio do Decreto Presidencial n.º 105/14, de 16 de Maio, o Executivo aprovou a Política Nacional do Comércio, na base da qual, e visando garantir um maior valor acrescentado bruto no circuito comercial interno, introduziu-se, como medida de política, a restrição progressiva da importação de produtos pré-embalados, em particular a pequena embalagem em benefício da importação de produtos em Big Bags;
+
+Havendo a necessidade de criarem-se mecanismos que definam o leque de produtos a serem importados em Big Bags com o objectivo de aumentar a produção dos mesmos a nível nacional, a criação de emprego, a geração de riqueza, o fomento da agricultura em grande escala, o aumento da competitividade da indústria nacional e, consequentemente, a criação de maior valor acrescentado bruto;
+
+Em conformidade com os poderes delegados pelo Presidente da República, nos termos do artigo 137.º da Constituição da República de Angola, e de acordo com o disposto nos n.os 1 e 3 do Despacho Presidencial n.º 289/17, de 13 de Outubro, conjugado com o n.º 1 do artigo 6.º do Estatuto Orgânico do Ministério da Indústria e Comércio, aprovado pelo Decreto Presidencial n.º 99/24, de 26 de Abril, determino o seguinte:
