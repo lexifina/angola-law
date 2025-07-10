@@ -1,0 +1,7 @@
+O Presidente da República, JOÃO MANUEL GONÇALVES LOURENÇO.
+
+ANEXO
+A que se refere o n.º 1 do artigo 2.º
+
+FICHA DE PRÉ-CANDIDATO À MEDALHA COMEMORATIVA DOS 50 ANOS DA INDEPENDÊNCIA NACIONAL
+O Presidente da República, JOÃO MANUEL GONÇALVES LOURENÇO.
