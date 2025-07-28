@@ -1,0 +1,4 @@
+Tendo em conta que a alínea d) do artigo 18.º da Lei n.º 7/04, de 15 de Outubro, de Bases da Protecção Social, prevê a protecção social na invalidez resultante de doenças ou acidentes não relacionados com o exercício da actividade laboral: Havendo a necessidade de se materializar a situação incapacitante, de causa não profissional, resultante de incapacidade física, sensorial ou mental total e permanente para toda e qualquer profissão ou trabalho, devidamente certificada por entidade competente: Atendendo o estatuído no artigo 59.º da Lei de Bases da Protecção Social:
+O Presidente da República decreta, nos termos da alínea m) do artigo 120.º e do n.º 4 do artigo 125.º, ambos da Constituição da República, o seguinte:
+
+REGIME JURÍDICO DA PROTECÇÃO NA INVALIDEZ ABSOLUTA RESULTANTE DE DOENÇAS OU ACIDENTES NÃO PROFISSIONAIS NO ÂMBITO DA PROTECÇÃO SOCIAL OBRIGATÓRIA
