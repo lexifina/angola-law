@@ -1,0 +1,7 @@
+Havendo a necessidade de se aprovarem as regras de funcionamento do Serviço de Avaliação e Verificação de Incapacidades (SAVI), no âmbito da Protecção Social Obrigatória:
+- A Lei n.º 7/04, de 15 de Outubro, de Bases da Protecção Social, prevê, no n.º 2 do artigo 10.º, a Protecção Social Obrigatória nas situações de falta ou diminuição da capacidade de trabalho, o que será regulamentado por legislação própria. E prevê, ainda, no âmbito da sua aplicação material, nas alíneas a) e d) do n.º 1 do artigo 18.º da referida Lei, a Protecção Social Obrigatória, nas situações de incapacidade temporária ou permanente, parcial ou absoluta:
+A avaliação e verificação médica de incapacidades para o trabalho são, nos termos da alínea u) do n.º 2 e alínea c) do n.º 4 do artigo 34.º do Estatuto Orgânico do Instituto Nacional de Segurança Social (INSS), aprovado pelo Decreto Presidencial n.º 232/21, de 22 de Setembro, uma competência do Centro de Verificação de Incapacidades (CVI) da Direcção de Segurança Social do INSS;
+- Atendendo ao disposto no n.º 2 do artigo 10.º e alíneas a) e d) do n.º 1 do artigo 18.º da Lei n.º 7/04, de 15 de Outubro, alínea u) do n.º 2 e alínea c) do n.º 4, ambos do artigo 34.º do Estatuto Orgânico do INSS;
+O Presidente da República decreta, nos termos da alínea m) do artigo 120.º e do n.º 4 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
+
+REGULAMENTO DO SERVIÇO DE AVALIAÇÃO E VERIFICAÇÃO DE INCAPACIDADES, NO ÂMBITO DA PROTECÇÃO SOCIAL OBRIGATÓRIA
