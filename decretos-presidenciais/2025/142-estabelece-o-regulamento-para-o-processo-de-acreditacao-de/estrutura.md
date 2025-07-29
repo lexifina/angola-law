@@ -1,0 +1,2 @@
+- CAPÍTULO II ACREDITAÇÃO DE CURSO (antes do art-004)
+- CAPÍTULO III DISPOSIÇÕES FINAIS (antes do art-010)
