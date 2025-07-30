@@ -1,0 +1,6 @@
+- CAPÍTULO II PROCEDIMENTO DE ALIENAÇÃO E REGULARIZAÇÃO (antes do art-002)
+- SECÇÃO I ANDAMENTO (antes do art-002)
+- SECÇÃO II AVALIAÇÃO PARA ALIENAÇÃO (antes do art-007)
+- SECÇÃO III REGULARIZAÇÃO (antes do art-009)
+- SECÇÃO IV REGISTO (antes do art-010)
+- CAPÍTULO III DISPOSIÇÕES FINAIS (antes do art-011)
