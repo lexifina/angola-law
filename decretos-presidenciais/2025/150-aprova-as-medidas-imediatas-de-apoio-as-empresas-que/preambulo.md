@@ -1,0 +1,2 @@
+Considerando os danos sofridos pelas empresas resultantes dos actos de vandalismo ocorridos entre os dias 28 a 30 de Julho de 2025: Tendo em conta a necessidade de recuperação das referidas empresas, de modo a permitir a retoma da sua actividade comercial e a manutenção dos respectivos postos de trabalho:
+O Presidente da República decreta, nos termos da alínea m) do artigo 120.º e do n.º 4 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
