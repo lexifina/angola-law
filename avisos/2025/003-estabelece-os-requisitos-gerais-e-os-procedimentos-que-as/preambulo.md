@@ -1,0 +1,4 @@
+Havendo a necessidade de se definir as regras e os procedimentos que as Instituições Financeiras devem observar para a participação no Sistema de Liquidação Bruta em Tempo Real da Comunidade de Desenvolvimento da África Austral - SADC-RTGS e no Sistema de Transacções a Crédito de Baixo Valor, Compensadas numa Base Imediata - TCIB:
+ - Nos termos das disposições combinadas do Protocolo sobre Finanças e Investimento da SADC, de 18 de Agosto de 2006, do artigo 36.º da Lei n.º 14/21, de 19 de Maio - Lei do Regime Geral das Instituições Financeiras, das alíneas a) e d) do artigo 6.º da Lei n.º 40/20, de 16 de Dezembro - Lei do Sistema de Pagamentos de Angola, com o artigo 21.º e os n.os 1 e 3 do artigo 98.º, ambos da Lei n.º 24/21, de 18 de Outubro - Lei do Banco Nacional de Angola, determino:
+
+CAPÍTULO I DISPOSIÇÕES GERAIS
