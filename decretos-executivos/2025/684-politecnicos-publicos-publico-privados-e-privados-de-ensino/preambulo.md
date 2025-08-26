@@ -1,0 +1,3 @@
+Havendo a necessidade de se estabelecer regras para a admissão de alunos dos Institutos Técnicos e Politécnicos Públicos, Público-Privados e Privados de Ensino, visando promover a melhoria do perfil do profissional formado nas Instituições Públicas, Público-Privadas e Privadas de Ensino;
+
+Em conformidade com os poderes delegados pelo Presidente da República, nos termos do artigo 137.º da Constituição da República de Angola, e de acordo com o estabelecido nas disposições combinadas na alínea e) do n.º 2 do artigo 5.º e no n.º 1 do artigo 6.º do Decreto Presidencial n.º 222/20, de 28 de Agosto, que aprova o Estatuto Orgânico do Ministério da Educação, conjugado com os n.os 3 e 4 do Despacho Presidencial n.º 289/17, de 13 de Outubro, determino:
