@@ -1,0 +1,8 @@
+A Lei n.º 10/04, de 12 de Novembro - Lei das Actividades Petrolíferas, estabelece o dever de pesquisar e produzir petróleo de modo racional e preservar as reservas de petróleo, segundo as regras técnicas e científicas mais apropriadas em uso na prática internacional petrolífera e de acordo com o interesse nacional.
+Havendo a necessidade de maximizar a recuperação nos reservatórios de hidrocarbonetos de forma económica e ambientalmente sustentável, salvaguardando a transparência na comunicação sobre os recursos de hidrocarbonetos em Angola e com a utilização de referências, definições e directrizes comuns, segundo as melhores práticas internacionais, bem como estabelecer os fundamentos necessários ao processo de consolidação e divulgação das informações sobre recursos e reservas de hidrocarbonetos do País;
+Tendo em conta que se afigura necessário se proceder à definição das regras e os procedimentos consistentes para verificar e aprovar as avaliações de recursos e reservas de petróleo e gás natural realizadas pelos Operadores e entidades que prestam serviços de certificação de recursos e reservas em Angola, nos termos previstos na Lei n.º 10/04, de 12 de Novembro - Lei das Actividades Petrolíferas, e do Decreto n.º 1/09, de 27 de Janeiro - Regulamento das Operações
+Petrolíferas;
+Em conformidade com os poderes delegados pelo Presidente da República, nos termos do artigo
+137.º da Constituição da República de Angola, conjugado com os artigos 21.º e 87.º da Lei n.º
+10/04, de 12 de Novembro - Lei das Actividades Petrolíferas, alterada parcialmente pela Lei n.º
+5/19, de 18 de Abril, determino:
