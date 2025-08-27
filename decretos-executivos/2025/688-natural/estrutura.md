@@ -1,0 +1,4 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-003)
+- CAPÍTULO II ESTIMATIVA, CLASSIFICAÇÃO E CATEGORIZAÇÃO DE RECURSOS (antes do anexo/art-004)
+- CAPÍTULO III FISCALIZAÇÃO (antes do anexo/art-006)
+- CAPÍTULO IV DISPOSIÇÕES FINAIS (antes do anexo/art-008)
