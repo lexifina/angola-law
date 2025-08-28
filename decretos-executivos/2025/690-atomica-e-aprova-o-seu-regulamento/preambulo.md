@@ -1,0 +1,3 @@
+Tendo em conta a necessidade de se criar o Fundo de Apoio Social e alterar o Regulamento do Fundo Social dos Trabalhadores da Autoridade Reguladora de Energia Atómica (AREA), aprovado pelo Decreto Executivo n.º 71/13, de 6 de Março, tendo em vista à melhoria paulatina Reguladora de Energia Atómica (AREA), previsto na alínea c) do n.º 2 do artigo 90.º do Decreto Presidencial n.º 12/12, de 25 de Janeiro - Regulamento sobre Radioprotecção;
+
+Em conformidade com o disposto no Despacho Presidencial n.º 289/17, de 13 de Outubro, conjugado com o artigo 137.º da Constituição da República de Angola, determino:
