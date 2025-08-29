@@ -1,0 +1,4 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-003)
+- CAPÍTULO II OBRIGAÇÕES GENÉRICAS (antes do anexo/art-003)
+- CAPÍTULO III PROCEDIMENTOS E DIRECTRIZES (antes do anexo/art-005)
+- CAPÍTULO IV DISPOSIÇÕES FINAIS (antes do anexo/art-023)
