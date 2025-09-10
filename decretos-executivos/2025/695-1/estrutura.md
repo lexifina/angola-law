@@ -1,0 +1,3 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-004)
+- CAPÍTULO II ORGANIZAÇÃO DO JOGO LOTO 5/90 (antes do anexo/art-004)
+- CAPÍTULO III FUNCIONAMENTO DO JOGO LOTO 5/90 (antes do anexo/art-011)
