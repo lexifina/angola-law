@@ -1,0 +1,3 @@
+Havendo a necessidade de criar e regulamentar o Jogo Loto 5/90, estabelecendo as suas regras de organização e funcionamento, nomeadamente no que respeita às condições de participação no concurso, ao regime de prémios, ao preço do bilhete, ao júri e ao escrutínio;
+Atendendo que a regulamentação e a disponibilização desta tipologia de jogo pelo Executivo, de forma segura e controlada, contribui para a defesa do interesse público e para a protecção dos apostadores;
+Em conformidade com os poderes delegados pelo Presidente da República, nos termos do artigo 137.º da Constituição da República de Angola, conjugados com o artigo 36.º do Regulamento sobre a Exploração de Jogos Sociais, aprovado pelo Decreto Presidencial n.º 139/17, de 22 de
