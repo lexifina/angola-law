@@ -1,0 +1,3 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-003)
+- CAPÍTULO II COMITÉ DE DIRECÇÃO DA ZIC (antes do anexo/art-002)
+- CAPÍTULO III DISPOSIÇÕES FINAIS E TRANSITÓRIAS (antes do anexo/art-008)
