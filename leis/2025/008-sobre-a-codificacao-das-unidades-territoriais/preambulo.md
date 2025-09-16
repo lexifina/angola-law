@@ -1,0 +1,4 @@
+Com a aprovação da Lei n.º 14/24, de 5 de Setembro - Lei da Divisão Político-Administrativa, o País passou a comportar 21 (vinte e uma) províncias, 326 (trezentos e vinte e seis) municípios e 378 (trezentos e setenta e oito) comunas: Considerando que a criação, modificação e extinção, por elevação, anexação ou desanexação, das províncias, municípios e comunas impõe a atribuição de códigos sequenciais, alfanuméricos, unívocos ao nível da Codificação Nacional das Unidades Territoriais: Havendo a necessidade de se uniformizar, harmonizar e actualizar a codificação das unidades territoriais face à nova organização administrativa do território:
+A Assembleia Nacional aprova, por mandato do Povo, nos termos da alínea b) do artigo 161.º e da alínea d) do n.º 2 do artigo 166.º, ambos da Constituição da República de Angola, a seguinte Lei:
+
+LEI SOBRE A CODIFICAÇÃO DAS UNIDADES TERRITORIAIS CAPÍTULO I DISPOSIÇÕES GERAIS
