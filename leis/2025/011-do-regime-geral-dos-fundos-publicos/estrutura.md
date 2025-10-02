@@ -1,0 +1,7 @@
+- CAPÍTULO II REGIME GERAL (antes do art-003)
+- SECÇÃO I PRINCÍPIOS (antes do art-003)
+- SECÇÃO II CRIAÇÃO, FUNCIONAMENTO E EXTINÇÃO (antes do art-006)
+- CAPÍTULO III TIPOS DE FUNDOS PÚBLICOS (antes do art-014)
+- SECÇÃO I FUNDOS CONTA (antes do art-015)
+- SECÇÃO II FUNDOS PERSONALIZADOS (antes do art-021)
+- CAPÍTULO IV DISPOSIÇÕES FINAIS E TRANSITÓRIAS (antes do art-027)
