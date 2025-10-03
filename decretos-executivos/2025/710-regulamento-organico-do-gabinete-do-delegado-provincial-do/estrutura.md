@@ -1,0 +1,7 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-004)
+- CAPÍTULO II ORGANIZAÇÃO EM GERAL (antes do anexo/art-004)
+- CAPÍTULO III ORGANIZAÇÃO EM ESPECIAL (antes do anexo/art-005)
+- SECÇÃO I DIRECÇÃO (antes do anexo/art-005)
+- SECÇÃO II ÓRGÃO EXECUTIVO (antes do anexo/art-006)
+- SECÇÃO III ÓRGÃO DE APOIO INSTRUMENTAL (antes do anexo/art-007)
+- CAPÍTULO IV REGIME DE PESSOAL (antes do anexo/art-009)
