@@ -1,0 +1,5 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-003)
+- CAPÍTULO II ESTRUTURA E FUNCIONAMENTO (antes do anexo/art-003)
+- CAPÍTULO III SECRETARIADO (antes do anexo/art-008)
+- SECÇÃO I FUNCIONAMENTO (antes do anexo/art-009)
+- CAPÍTULO III CONSELHO PROVINCIAL DE QUADROS (antes do anexo/art-015)
