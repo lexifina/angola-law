@@ -1,0 +1,4 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-003)
+- CAPÍTULO II PREÇO DE ALIENAÇÃO E FACTORES CORRECTORES (antes do anexo/art-002)
+- CAPÍTULO III AVALIAÇÃO DE IMÓVEIS (antes do anexo/art-008)
+- CAPÍTULO IV DISPOSIÇÕES FINAIS (antes do anexo/art-011)
