@@ -1,0 +1,2 @@
+# Artigo 12.º-A (9)
+Os cidadãos angolanos que se encontram no exterior do País devem promover a actualização do seu registo nas Missões Diplomáticas e Consulares. 2. Efectuada a actualização do registo, a entidade competente emite um boletim ou comprovativo durável que é entregue ao cidadão eleitor. 3. A actualização do registo eleitoral no exterior do País é assegurada pelos órgãos do Executivo, nos termos a regulamentar. CAPÍTULO II BASE DE DADOS DOS CIDADÃOS MAIORES
