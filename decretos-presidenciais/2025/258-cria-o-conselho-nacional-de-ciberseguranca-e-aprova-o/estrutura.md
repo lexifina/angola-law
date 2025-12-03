@@ -1,0 +1,6 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-003)
+- CAPÍTULO II COMPOSIÇÃO (antes do anexo/art-003)
+- CAPÍTULO III ÓRGÃOS (antes do anexo/art-004)
+- CAPÍTULO IV FUNCIONAMENTO (antes do anexo/art-005)
+- CAPÍTULO V DEVERES E CONFLITOS DE INTERESSE (antes do anexo/art-015)
+- CAPÍTULO VI DISPOSIÇÕES FINAIS (antes do anexo/art-019)
