@@ -1,0 +1,2 @@
+Havendo a necessidade de se rever, no âmbito da Reforma do Estado, o actual modelo de organização e funcionamento dos Serviços de Inspecção às actividades económicas, visando a diminuição da carga inspectiva sobre os operadores económicos, a melhoria do ambiente de negócios, a promoção do investimento e da iniciativa privada empresarial:
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
