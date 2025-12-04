@@ -1,0 +1,5 @@
+Considerando que o Guiché Único da Empresa (GUE) é um instituto interorgânico com abrangência nacional, que actualmente conta apenas com uma única conservatória, com âmbito de intervenção nacional, não estando sujeita aos limites de competência territorial impostas às demais conservatórias;
+
+Atendendo que o GUE tem em vigor um sistema de constituição online de sociedades comerciais, igualmente não sujeito à regra de competência territorial e hoje é imperioso fazer corresponder a natureza da entidade competente para proceder ao registo comercial no GUE com o seu volume de trabalho, por um lado, e com o próprio desenvolvimento e expansão do mesmo serviço, por outro, deixando explícita a sua competência e vocação nacional;
+
+Havendo a necessidade de se transformar a 2.ª Secção da Conservatória do Registo Comercial de Luanda em Guiché Único da Empresa, o Ministro da Justiça e dos Direitos Humanos determina, nos termos do n.º 1 do artigo 8.º da Lei n.º 1/97, de 17 de Janeiro, conjugados com o
