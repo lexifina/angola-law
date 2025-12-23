@@ -1,0 +1,6 @@
+Tendo em conta que as Parcerias Público-Privadas constituem um instrumento estratégico para a mobilização de investimento privado, a transferência de conhecimento técnico e a melhoria da qualidade dos serviços públicos e das infra-estruturas;
+Considerando que a Constituição consagra, nos termos dos artigos 89.º e 91.º, os princípios da promoção do desenvolvimento económico sustentável e da valorização da iniciativa privada como factores essenciais para a prossecução do interesse público, cabendo ao Estado criar as condições institucionais e jurídicas para a efectiva participação do sector privado no desenvolvimento nacional;
+Atendendo ao compromisso assumido no âmbito do Acordo de Financiamento do Projecto de Aceleração da Diversificação Económica e da Criação de Emprego (PAD5296), celebrado com o Banco Mundial, que prevê expressamente a criação e capitalização de um mecanismo dedicado à preparação de projectos de PPP, como condição para o desembolso dos recursos financeiros nele consignados para o efeito;
+Nos termos dos poderes delegados pelo Presidente da República, nos termos do artigo 137.º da Constituição da República de Angola, e da alínea e) do artigo 18.º do Decreto Presidencial n.º
+93/24, de 16 de Abril, que aprova o Estatuto do Ministério do Planeamento, determino:
+CAPÍTULO I DISPOSIÇÕES GERAIS
