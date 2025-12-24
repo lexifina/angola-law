@@ -1,0 +1,3 @@
+Havendo a necessidade de se assegurar a elaboração da Conta Geral do Estado do Exercício Financeiro de 2025, em harmonia com o disposto no artigo 58.º da Lei n.º 15/10, de 14 de Julho - Lei do Orçamento Geral do Estado, alterada pela Lei n.º 24/12, de 22 de Agosto;
+
+Em conformidade com os poderes delegados pelo Presidente da República, nos termos do artigo 137.º da Constituição da República de Angola, conjugado com o n.º 1 do artigo 77.º da Lei n.º 15/10, de 14 de Julho - Lei do Orçamento Geral do Estado, o n.º 3 do Despacho Presidencial n.º 289/17, de 13 de Outubro, as alíneas b) e n) do artigo 2.º e o artigo 5.º do Estatuto Orgânico do Ministério das Finanças, aprovado pelo Decreto Presidencial n.º 92/24, de 16 de Abril, determino:
