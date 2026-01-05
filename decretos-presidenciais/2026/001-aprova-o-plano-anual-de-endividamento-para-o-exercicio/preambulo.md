@@ -1,0 +1,3 @@
+Havendo a necessidade de se materializar a Estratégia de Financiamento no âmbito do processo de execução do Orçamento Geral do Estado para o Exercício Económico de 2026: Convindo estabelecer um nível de endividamento dentro dos limites considerados sustentáveis que garanta a estabilidade macroeconómica do País e a confiança dos agentes económicos: Tendo em conta o disposto na alínea a) do n.º 1 do artigo 5.º da Lei n.º 14/25, de 30 de Dezembro, que aprova o Orçamento Geral do Estado para o Exercício Económico de 2026:
+
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
