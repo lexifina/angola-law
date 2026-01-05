@@ -1,0 +1,2 @@
+Tendo em conta que a formulação e implementação da Estratégia de Endividamento é um dos pilares das melhores práticas de gestão da dívida pública: Considerando o balanço positivo das medidas encetadas na Estratégia de Endividamento de Médio Prazo 2024-2026, aprovadas pelo Decreto Presidencial n.º 52/24, de 15 de Fevereiro, e havendo a necessidade de se garantir a sua continuidade:
+O Presidente da República decreta, nos termos da alínea d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
