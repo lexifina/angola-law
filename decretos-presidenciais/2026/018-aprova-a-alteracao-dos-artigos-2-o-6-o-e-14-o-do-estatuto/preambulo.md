@@ -1,0 +1,2 @@
+Considerando que, através do Decreto Presidencial n.º 200/25, de 28 de Outubro, foi criado o Centro de Convenções da Chicala e aprovado o seu Estatuto Orgânico: Havendo a necessidade de alteração da designação do Salão Protocolar para Pavilhão Protocolar do Centro de Convenções da Chicala:
+O Presidente da República decreta, nos termos da alínea m) do artigo 120.º e do n.º 4 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
