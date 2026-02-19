@@ -1,0 +1,8 @@
+- CAPÍTULO I Disposições Gerais «ARTIGO 4.º (Alvará-único) 1. O licenciamento-único para a exploração de actividade de estabelecimentos de restauração e similares é feito mediante emissão do alvará-único. (antes do art-001)
+- CAPÍTULO II Licenciamento dos Estabelecimentos de Restauração e Similares (antes do art-005)
+- SECÇÃO I Licenciamento-Único ARTIGO 8.º (Competência) 1. Compete ao Departamento Ministerial responsável pelo Sector do Turismo emitir o alvará-único de exploração de estabelecimentos de restauração com a classificação de restaurante de luxo e de 1.ª classe, nos termos da classificação definida nas Instruções Técnicas constantes do Anexo I do presente Diploma. (antes do art-005)
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do anexo/art-007)
+- CAPÍTULO II LICENCIAMENTO DOS ESTABELECIMENTOS DE RESTAURAÇÃO E SIMILARES (antes do anexo-2/art-007)
+- SECÇÃO I LICENCIAMENTO-ÚNICO (antes do anexo-2/art-007)
+- CAPÍTULO III CONTRA-ORDENAÇÕES E COIMAS (antes do anexo-2/art-019)
+- CAPÍTULO IV DISPOSIÇÕES TRANSITÓRIAS E FINAIS (antes do anexo-2/art-023)
