@@ -1,0 +1,3 @@
+Havendo a necessidade de ajustar as regras e procedimentos referentes à governação corporativa e controlo interno das Instituições Financeiras, visando a adequação às boas práticas e a estabilidade do Sistema Financeiro Angolano:
+  - Nos termos das disposições combinadas do n.º 2 do artigo 71.º e das alíneas k) e l) do n.º 1 do artigo 166.º da Lei n.º 14/21, de 19 de Maio - Lei do Regime Geral das Instituições Financeiras, da alínea f) do n.º 1 do artigo 31.º e do n.º 1 do artigo 98.º, ambos da Lei n.º 24/21, de 18 de Outubro - Lei do Banco Nacional de Angola, determino:
+CAPÍTULO I DISPOSIÇÕES GERAIS
