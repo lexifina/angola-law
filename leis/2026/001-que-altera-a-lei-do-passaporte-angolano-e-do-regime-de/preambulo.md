@@ -1,0 +1,3 @@
+A Lei n.º 22/21, de 18 de Outubro - Lei do Passaporte Angolano e do Regime de Saída e Entrada dos Cidadãos Nacionais, define que o Passaporte Angolano é electrónico, de leitura óptica por radiofrequência: Considerando a necessidade de se proceder à conformação da referida Lei aos normativos da Organização da Aviação Civil Internacional (OACI), em matéria de segurança de documentos de viagem legíveis por máquina:
+A Assembleia Nacional aprova, por mandato do povo, nos termos dos n.os 1 e 4 do artigo 167.º, do n.º 2 do artigo 165.º e da alínea d) do n.º 2 do artigo 166.º, todos da Constituição da República de Angola, a seguinte:
+LEI QUE ALTERA A LEI DO PASSAPORTE ANGOLANO E DO REGIME DE SAÍDA E ENTRADA DOS CIDADÃOS NACIONAIS
