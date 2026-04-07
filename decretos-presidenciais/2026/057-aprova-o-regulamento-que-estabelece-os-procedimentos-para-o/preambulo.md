@@ -1,0 +1,3 @@
+Havendo a necessidade de se estabelecer normas para o registo e credenciamento de empresas interessadas na realização de estudos técnicos de suporte para certificação de boas práticas agrícolas/agronómicas para as culturas do café, cacau, palmeira de dendém e caju: Visando a valorização das referidas culturas, a qualidade dos produtos, a sustentabilidade da produção agrícola, a viabilidade económica, bem como a preservação do meio ambiente:
+O Presidente da República decreta, nos termos da alínea m) do artigo 120.º e do n.º 4 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
+CAPÍTULO I DISPOSIÇÕES GERAIS
