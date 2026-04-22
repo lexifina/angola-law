@@ -1,0 +1,8 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do anexo/art-005)
+- CAPÍTULO II ORGANIZAÇÃO EM GERAL (antes do anexo-2/art-010)
+- CAPÍTULO III ORGANIZAÇÃO EM ESPECIAL (antes do anexo-2/art-011)
+- SECÇÃO I ÓRGÃOS DE GESTÃO (antes do anexo-2/art-011)
+- SECÇÃO II SERVIÇOS DE APOIO AGRUPADOS (antes do anexo-2/art-027)
+- CAPÍTULO IV GESTÃO ECONÓMICA, FINANCEIRA E PATRIMONIAL (antes do anexo-2/art-042-d)
+- CAPÍTULO V REGIME, QUADRO DE PESSOAL E ORGANIGRAMA (antes do anexo-2/art-047)
+- CAPÍTULO VI DISPOSIÇÕES FINAIS (antes do anexo-2/art-049)
