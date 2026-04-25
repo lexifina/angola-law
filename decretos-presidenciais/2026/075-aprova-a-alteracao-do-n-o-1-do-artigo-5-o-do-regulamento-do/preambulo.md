@@ -1,0 +1,2 @@
+Considerando que através do Decreto Presidencial n.º 18/13, de 15 de Abril, foi criado o Conselho Nacional de Viação e Ordenamento do Trânsito: Havendo a necessidade de se proceder à alteração da presidência do Conselho Nacional de Viação e Ordenamento do Trânsito:
+  - O Presidente da República decreta, nos termos das alíneas g) e m) do artigo 120.º e do n.º 4 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
