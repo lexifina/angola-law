@@ -1,0 +1,2 @@
+Considerando os danos sofridos pelos Agentes e Unidades Económicas resultantes das calamidades naturais, no período de Janeiro a Abril de 2026: Tendo em conta a necessidade de recuperação das actividades económicas dos referidos Agentes e Unidades Económicas, de modo a permitir a retoma das suas operações e a manutenção dos respectivos postos de trabalho:
+O Presidente da República decreta, nos termos da alinha d) do artigo 120.º e do n.º 1 do artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
