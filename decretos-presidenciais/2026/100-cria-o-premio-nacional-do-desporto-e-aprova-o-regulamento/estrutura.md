@@ -1,0 +1,4 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-004)
+- CAPÍTULO II CONDIÇÕES DE PARTICIPAÇÃO (antes do anexo/art-010)
+- CAPÍTULO III JÚRI (antes do anexo/art-015)
+- CAPÍTULO IV ATRIBUIÇÃO E DIVULGAÇÃO (antes do anexo/art-022)
