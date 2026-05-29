@@ -1,0 +1,3 @@
+- CAPÍTULO I DISPOSIÇÕES GERAIS (antes do art-004)
+- CAPÍTULO II MODALIDADE DE PAGAMENTO (antes do anexo/art-005)
+- CAPÍTULO III TAXA (antes do anexo/art-007)
