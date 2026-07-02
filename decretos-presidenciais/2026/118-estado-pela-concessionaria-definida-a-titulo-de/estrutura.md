@@ -1,0 +1,1 @@
+- CAPÍTULO II AFECTAÇÃO DOS RECURSOS (antes do art-002)
