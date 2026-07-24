@@ -1,0 +1,4 @@
+Considerando que a Licença de Publicidade que é actualmente emitida pelos Órgãos da Administração Local para publicitar o nome, o letreiro e o tipo de actividade do estabelecimento comporta esses elementos que constam igualmente de outros documentos autênticos de autorização para o exercício de actividades económicas, nomeadamente os alvarás e outras licenças que habilitam a actividade dos estabelecimentos;
+Convindo eliminar duplicações e redundâncias no procedimento de licenciamento de estabelecimento de qualquer natureza, materializando as medidas que decorrem do Acto 8 do Projecto SIMPLIFICA - 3.0, aprovado pelo Decreto Presidencial n.º 134/25, de 3 de Julho;
+O Presidente da República decreta, nos termos da alínea m) do artigo 120.º e do n.º 4 do artigo
+125.º, ambos da Constituição da República de Angola, o seguinte:
