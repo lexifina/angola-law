@@ -1,0 +1,2 @@
+- CAPÍTULO II COBRANÇA E PAGAMENTO (antes do art-006)
+- CAPÍTULO III ISENÇÕES E DISPOSIÇÕES FINAIS (antes do art-009)
