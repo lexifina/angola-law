@@ -8,6 +8,7 @@ This file is written by the build on 2026-10-28, the day the source data was ret
 | --- | --- | --- | --- |
 | Diário da República de Angola, I Série, n.º 154 (16 August 2021), via the Government of Angola's legislation portal | <https://plataformacipra.gov.ao/public/ficheiros/arquivos/Gov_AngolaConstituição190102230948141675284494.pdf> | 2026-10-28 | Official text of the law (Imprensa Nacional). The portal states no licence. |
 | Tribunal Constitucional de Angola, Constituição da República de Angola, Edição Especial Actualizada (2022) | <https://www.tribunalconstitucional.ao/media/d11gvf0z/edicao-especial-actualizada-2022.pdf> | 2026-10-28 | Official edition of the Tribunal Constitucional; no licence stated. |
+| LEX.AO, free public portal of Angolan legislation (secondary copy of the Diário da República) | <https://lex.ao> (yearly full-text files at <https://lex.ao/llms.txt>, other pages from <https://lex.ao/sitemap.xml>) | from 2026-11-26 | No licence stated; free public access; robots.txt allows automated access. |
 
 Every word of law in this repository comes from these sources. Lexifina reads them and records each act's dated versions, and the laws that made each change, in one corpus file. This repository is built from that file.
 
@@ -70,3 +71,19 @@ The commit messages are written by `build.py` from the source data.
 
 Model use at data-build time:
 - Claude Code (Claude Opus 5.5, claude-opus-5-5) wrote Lexifina's code, chose the sources and wrote the decisions. No model wrote, summarised or transformed legal text.
+
+## Laws, decrees and regulations (from 2026-11-26)
+
+Built by `scripts/angola-law/runner/` (ao_fetch.py, ao_parse.py, ao_build.py):
+
+1. `ao_fetch.py bulk pages` downloads LEX.AO's yearly full-text files (2020 onwards) and every other diploma page in
+   its sitemap, one request at a time about a second apart.
+2. `ao_build.py` reads each diploma: its type and number from the title (Lei n.º 12/23 → `leis/2023/012-<objeto>/`),
+   the Diário da República reference and date, and the act's own entry-into-force clause ("na data da sua
+   publicação", "no dia seguinte", "90 dias após a sua publicação", an explicit day). A diploma with no such clause,
+   no publication date, a clause it cannot date, or no text (PDF only: no OCR) is held, not guessed. Individual
+   administrative acts (appointments, dismissals, spending authorisations, delegations) are not law and are left
+   out.
+3. Each diploma is one commit, as published, dated noon Africa/Luanda on its in-force day, with `In-force`,
+   `In-force-basis`, `Published`, `Gazette`, `Source` and `Source-status` trailers. Commits are appended; a later
+   change in LEX.AO's transcription becomes a `Kind: correction` commit.
