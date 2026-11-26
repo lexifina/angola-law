@@ -11,7 +11,7 @@ O direito de Angola como uma história git: um ficheiro por disposição, um com
 
 Faz parte de [lexifina/global-law](https://github.com/lexifina/global-law), uma única história git do direito de todos os países: este é o direito nacional de Angola, que o global-law lê em `angola/national/acts/`.
 
-**O que contém por agora:** a Constituição (Constituição da República de Angola), numa só versão: a republicação oficial de 16 de agosto de 2021 ordenada pela revisão constitucional da Lei n.º 18/21, com os artigos 1.º a 244.º e os 7 aditados com uma letra (como o 107.º-A), o preâmbulo, os três anexos e a fórmula de aprovação. [`constituicao/README.md`](constituicao/README.md) lista todas as disposições.
+**O que contém por agora:** a Constituição (republicação oficial de 16 de agosto de 2021); o Código Penal e o Código do Processo Penal de 2020 (texto do Diário da República); e, tal como publicados, 2.414 decretos executivos, 1.262 decretos presidenciais, 319 leis, 74 avisos, 62 decretos legislativos presidenciais, 37 instrutivos, 16 normas regulamentares, 5 regulamentos, 1 rectificações, cada um em `<tipo>/<ano>/<número>-<objeto>/`. A organização está em [STRUCTURE.md](STRUCTURE.md).
 
 Cada disposição é um ficheiro em `constituicao/` (`art-076.md` é o artigo 76.º, Direito ao trabalho; `art-107-a.md` é o artigo 107.º-A); as epígrafes das divisões (Título, Capítulo, Secção) estão reunidas em [`constituicao/estrutura.md`](constituicao/estrutura.md), cada uma com a indicação do artigo que a segue.
 
@@ -52,7 +52,7 @@ Cada commit tem a data do meio-dia, hora de Africa/Luanda, do dia em que a vers�
 - o dia resulta da norma de entrada em vigor da lei que fez a versão: a Lei n.º 18/21, artigo 6.º, põe a revisão em vigor na data da sua publicação, 16 de agosto de 2021;
 - `tools/vigente_em.py` escolhe a versão por esse trailer, e não pela data do commit.
 
-A única versão é atribuída ao editor, a Imprensa Nacional (Diário da República de Angola), como a versão mais antiga disponível, e o seu commit indica a Constituição de 2010 e a Lei n.º 18/21 como as leis que produziram o texto. Uma alteração posterior será atribuída à lei que a fez; o committer é sempre a Lexifina.
+A versão da Constituição é atribuída ao editor, a Imprensa Nacional, como a versão mais antiga disponível; cada lei, decreto ou regulamento é atribuído a si próprio (por exemplo "Lei n.º 12/23"), no dia que a sua norma de entrada em vigor indica. O committer é sempre a Lexifina.
 
 ## Como é verificado
 
