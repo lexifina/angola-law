@@ -11,7 +11,7 @@ The law of Angola as a git history: one file per provision, one commit per versi
 
 Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is Angola's national law, which global-law reads at `angola/national/acts/`.
 
-**What is in it now:** the Constitution (Constituição da República de Angola), in one version: the official republication of 16 August 2021 ordered by the constitutional revision Lei n.º 18/21, with its articles 1.º to 244.º and the 7 added with a letter (such as 107.º-A), the preamble, the three annexes and the approval formula. [`constituicao/README.md`](constituicao/README.md) lists every provision.
+**What is in it now:** the Constitution (official republication of 16 August 2021); the 2020 Penal Code and Code of Criminal Procedure (Diário da República text); and, as published, 2,414 executive decrees, 1,262 presidential decrees, 319 laws, 74 notices (avisos), 62 presidential legislative decrees, 37 instructions (instrutivos), 16 regulatory standards, 5 regulations, 1 rectifications, each in `<type>/<year>/<number>-<subject>/`. The layout is in [STRUCTURE.md](STRUCTURE.md).
 
 Each provision is one file in `constituicao/` (`art-076.md` is Article 76, Direito ao trabalho; `art-107-a.md` is Article 107-A); the headings (Título, Capítulo, Secção) are gathered in [`constituicao/estrutura.md`](constituicao/estrutura.md), each naming the article it precedes.
 
@@ -52,7 +52,7 @@ Each commit is dated at noon, Africa/Luanda, on the day the version took effect,
 - the day comes from the in-force clause of the law that made the version: Lei n.º 18/21, artigo 6.º, puts the revision in force on its publication, 16 August 2021;
 - `tools/vigente_em.py` picks the version by that trailer, not by the commit date.
 
-The one version is credited to the publisher, Imprensa Nacional (Diário da República de Angola), as the oldest version available, and its commit names the Constitution of 2010 and Lei n.º 18/21 as the laws that produced the text. A later change will be credited to the law that made it; the committer is always Lexifina.
+The Constitution's version is credited to the publisher, Imprensa Nacional, as the oldest version available; each law, decree or regulation is credited to itself (for example "Lei n.º 12/23") on the day its own entry-into-force clause gives. The committer is always Lexifina.
 
 ## How it is checked
 
