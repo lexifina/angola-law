@@ -1,0 +1,22 @@
+{
+  "corpus": "ao/national/acts",
+  "label": "Angola",
+  "language": "pt",
+  "name": "Angola: the Constitution, the Penal and Criminal Procedure Codes (official Diário da República text) and the laws, decrees and regulations of Angola as published, from LEX.AO",
+  "dates": {
+    "commit": "in-force",
+    "time": "12:00 Africa/Luanda (UTC+1)"
+  },
+  "in_force_trailer": "In-force",
+  "has_future_branch": false,
+  "author": "the act itself (e.g. \"Lei n.º 12/23\"); the Constitution's republication is credited to the Imprensa Nacional",
+  "citation": {
+    "file": "((?:[a-z-]+/[0-9]{4}/(?:[0-9]{3}-[0-9]{3}/)?[^/]+)|(?:codigos/[^/]+)|constituicao)/(?:anexo[^/]*/)?art-0*([0-9]+[a-z-]*)\\.md",
+    "cites": "(^|[^0-9])(artigo|art\\.?) ?{n}\\.?º?\\b"
+  },
+  "sources": [
+    "https://lex.ao",
+    "https://plataformacipra.gov.ao",
+    "https://www.tribunalconstitucional.ao"
+  ]
+}
