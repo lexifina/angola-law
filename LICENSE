@@ -9,6 +9,13 @@ The legal texts come from official publications of the Republic of Angola:
   https://plataformacipra.gov.ao/public/ficheiros/arquivos/Gov_AngolaLegislação982801221101131643367673.pdf,
   retrieved 28 October 2026.
 
+  LEX.AO (https://lex.ao), a free public portal of Angolan legislation run by Pixel Infinito, Lda., Luanda: the text
+  of the laws, decrees and regulations other than the above, as LEX.AO transcribes them from the Diário da República
+  (each commit names the page and LEX.AO's copy of the official PDF), retrieved from 26 November 2026. LEX.AO states
+  free public access and its robots.txt allows automated access; it states no licence. These are secondary copies of
+  official texts, marked in every commit with a "Source-status: secondary copy (LEX.AO, ...)" trailer; the Diário da
+  República prevails.
+
 The Government's portal publishes no licence for these files. They are official legal texts; their copyright
 status is not confirmed here, and they are reproduced with the attribution above.
 
