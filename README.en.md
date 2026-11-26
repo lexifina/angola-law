@@ -11,7 +11,7 @@ The law of Angola as a git history: one file per provision, one commit per versi
 
 Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is Angola's national law, which global-law reads at `angola/national/acts/`.
 
-**What is in it now:** the Constitution (official republication of 16 August 2021); the 2020 Penal Code and Code of Criminal Procedure (Diário da República text); and, as published, 2,414 executive decrees, 1,262 presidential decrees, 319 laws, 74 notices (avisos), 62 presidential legislative decrees, 37 instructions (instrutivos), 16 regulatory standards, 5 regulations, 1 rectifications, each in `<type>/<year>/<number>-<subject>/`. The layout is in [STRUCTURE.md](STRUCTURE.md).
+**What is in it now:** the Constitution (official republication of 16 August 2021); the 2020 Penal Code and Code of Criminal Procedure (Diário da República text); and, as published, 2,414 executive decrees, 1,470 presidential decrees, 319 laws, 74 notices (avisos), 66 presidential legislative decrees, 37 instructions (instrutivos), 16 regulatory standards, 5 regulations, 1 rectifications, each in `<type>/<year>/<number>-<subject>/`. The layout is in [STRUCTURE.md](STRUCTURE.md).
 
 Each provision is one file in `constituicao/` (`art-076.md` is Article 76, Direito ao trabalho; `art-107-a.md` is Article 107-A); the headings (Título, Capítulo, Secção) are gathered in [`constituicao/estrutura.md`](constituicao/estrutura.md), each naming the article it precedes.
 
