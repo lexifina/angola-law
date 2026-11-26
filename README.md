@@ -11,7 +11,7 @@ O direito de Angola como uma história git: um ficheiro por disposição, um com
 
 Faz parte de [lexifina/global-law](https://github.com/lexifina/global-law), uma única história git do direito de todos os países: este é o direito nacional de Angola, que o global-law lê em `angola/national/acts/`.
 
-**O que contém por agora:** a Constituição (republicação oficial de 16 de agosto de 2021); o Código Penal e o Código do Processo Penal de 2020 (texto do Diário da República); e, tal como publicados, 2.414 decretos executivos, 1.262 decretos presidenciais, 319 leis, 74 avisos, 62 decretos legislativos presidenciais, 37 instrutivos, 16 normas regulamentares, 5 regulamentos, 1 rectificações, cada um em `<tipo>/<ano>/<número>-<objeto>/`. A organização está em [STRUCTURE.md](STRUCTURE.md).
+**O que contém por agora:** a Constituição (republicação oficial de 16 de agosto de 2021); o Código Penal e o Código do Processo Penal de 2020 (texto do Diário da República); e, tal como publicados, 2.414 decretos executivos, 1.470 decretos presidenciais, 319 leis, 74 avisos, 66 decretos legislativos presidenciais, 37 instrutivos, 16 normas regulamentares, 5 regulamentos, 1 rectificações, cada um em `<tipo>/<ano>/<número>-<objeto>/`. A organização está em [STRUCTURE.md](STRUCTURE.md).
 
 Cada disposição é um ficheiro em `constituicao/` (`art-076.md` é o artigo 76.º, Direito ao trabalho; `art-107-a.md` é o artigo 107.º-A); as epígrafes das divisões (Título, Capítulo, Secção) estão reunidas em [`constituicao/estrutura.md`](constituicao/estrutura.md), cada uma com a indicação do artigo que a segue.
 
