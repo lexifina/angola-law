@@ -22,11 +22,18 @@ de 500 números (`decretos-executivos/2022/000-499/`, `decretos-executivos/2022/
 
 Each diploma is one commit, as published, dated 12:00 Africa/Luanda on the day it took effect, repeated in its
 `In-force:` trailer; `In-force-basis:` quotes the act's own entry-into-force clause, counted from the Diário da
-República date (`Published:`). Diplomas with no such clause, or one that cannot be dated, are held, not guessed. No
+República date (`Published:`). A diploma published from 26 May 2014 that states no day takes the default of Lei n.º 7/14,
+art. 4.º, n.º 2, a) (in Luanda, the 4th day after publication), quoted in `In-force-basis:`. Any other diploma with no
+such clause, or one that cannot be dated, is held, not guessed. Codes in force before 1970 are committed on
+1970-01-01, the earliest date git holds, with the real day in `In-force:`. No
 date in this repository is the day we downloaded anything.
 
 ## Fontes / Sources
 
 The Constitution and the two 2020 codes are the Diário da República's own text. Everything else is LEX.AO's
 transcription of the Diário da República (https://lex.ao), a secondary copy: every such commit carries
-`Source-status: secondary copy (LEX.AO, <page>)` and, where LEX.AO gives one, `Official-PDF:`.
+`Source-status: secondary copy (LEX.AO, <page>)` and, where LEX.AO gives one, `Official-PDF:`. Where LEX.AO has no
+transcription, the text is read from the Diário da República PDF it links: its own text layer, or local OCR
+(Tesseract, Portuguese) of a scan, marked `Text-source: OCR (tesseract, por)`; such copies may misread words. The
+Código Civil (1966, scan of the Diário do Governo) and the Código Comercial (1888, Collecção Official images of the
+Assembleia da República) are OCR texts of the original publications, without later amendments.
